@@ -2,8 +2,10 @@
 #   1. 盤中每次排程都由本腳本檢查一次報價與進出場（Streamlit 休眠也照跑），只有實際成交才 commit。
 #   2. 盤前川大帝MAGA 早報、收盤結算、新聞 TOP 10 與明日建議買進價。
 #   3. 設有 STREAMLIT_APP_URL 時順便送一次輕量 HTTP GET。
+#   4. 另一個平行工作 wake-streamlit 用 Playwright 無頭瀏覽器真正打開 Streamlit（建立 WebSocket，必要時點休眠喚醒鈕），
+#      不拖慢交易；喚醒失敗也不影響交易。台灣 08:50 那次排程只喚醒、不跑交易。
 # 排程時間是 UTC；台灣時間 = UTC + 8。證交所休市日由 tools/tw_market_calendar.py 判斷，休市日只跑幾秒就結束。
-# 估算用量：每個交易日 12 次 × 約 1–2 分鐘 ≈ 每月 300–550 分鐘（私人 repo 免費額度 2,000 分鐘）。
+# 估算用量：交易 15 次 × 約 1–2 分鐘＋喚醒 16 次 × 約 1–2 分鐘 ≈ 每月 1,000–1,400 分鐘（私人 repo 免費額度 2,000 分鐘）。
 name: tw-market-autopilot
 
 on:
@@ -12,6 +14,7 @@ on:
     # 因此分鐘數錯開整點，收盤另加 3 次備援；收盤流程可重複執行（已結算、已出報告就跳過，不重複 commit）。
     # UTC 星期換算：台灣週一 07:38 = UTC 週日 23:38 → 0-4；台灣 09:00 以後與 UTC 同一天 → 1-5。
     - cron: "38 23 * * 0-4"          # 台灣週一至週五 07:38：川大帝MAGA 美股早報（漏掉時 09:00–16:30 自動補課）
+    - cron: "50 0 * * 1-5"           # 台灣 08:50：只用無頭瀏覽器喚醒 Streamlit，開盤前確保在線
     - cron: "4,34 1,2,3,4 * * 1-5"   # 台灣 09:04、09:34 … 12:34：檢查一次報價與進出場
     - cron: "4,24 5 * * 1-5"         # 台灣 13:04、13:24：同上
     - cron: "41 5 * * 1-5"           # 台灣 13:41：收盤結算、新聞 TOP 10、Potential TOP 20 與明日建議買進價
@@ -27,7 +30,40 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  wake-streamlit:
+    # 真實瀏覽器喚醒 Streamlit Cloud（UptimeRobot 純 HTTP 請求不會建立 WebSocket，App 仍會休眠）
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    continue-on-error: true
+    env:
+      PYTHONUTF8: "1"
+      STREAMLIT_APP_URL: ${{ vars.STREAMLIT_APP_URL || secrets.STREAMLIT_APP_URL }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/wake_streamlit.py
+          sparse-checkout-cone-mode: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 快取 Playwright Chromium
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-1.49.1
+
+      - name: 安裝 Playwright 與 Chromium
+        run: |
+          pip install -q "playwright==1.49.1"
+          python -m playwright install chromium --with-deps
+
+      - name: 無頭瀏覽器喚醒 Streamlit
+        run: python tools/wake_streamlit.py
+
   autopilot:
+    if: github.event.schedule != '50 0 * * 1-5'   # 08:50 那次只喚醒，不跑交易
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
