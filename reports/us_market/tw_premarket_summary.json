@@ -1,31 +1,31 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30 12:32:18",
+  "date": "2026-12-01",
+  "generated_at": "2026-11-30 17:30:48",
   "sox_chg_pct": 4.69,
   "tsm_adr_chg_pct": 3.21,
-  "tsm_premium_pct": 1.85,
+  "tsm_premium_pct": 1.99,
   "us_key_drivers": [
-    "費半指數與記憶體龍頭美光大漲，帶動全球半導體板塊強勢估值修復。",
-    "美股科技股賣壓暫歇，散戶與機構資金重新流入科技巨頭與AI權值股。",
-    "亞馬遜加碼自研晶片商業化，市場預期將增加對台廠代工與ASIC服務的依賴。"
+    "美光與威騰強彈顯示記憶體與儲存產業利空已Priced-in，機構資金逢低大舉補單",
+    "美股四大指數全面強彈，SOX狂飆帶動全球科技股風險偏好快速回升",
+    "800V與液冷等新規格使Vertiv持續獲機構買盤青睞，風報比轉佳刺激相關供應鏈"
   ],
-  "tw_index_forecast": "加權指數下一交易日預計開高衝高，挑戰MA20均線（40861點），關鍵支撐點位為39900點，壓力點位為41150點。",
-  "opening_strategy": "逢高減碼月線乖離過大個股，未持股者切勿盲目追高，等待盤中回檔至開盤價附近且站穩再行加碼，停損價設於跌破轉折紅K低點。",
+  "tw_index_forecast": "預計台股開高走高，指數將挑戰41,500點關卡，下檔關鍵支撐看40,800點",
+  "opening_strategy": "開盤若跳空高開不追高，觀察前日強勢之再生晶圓與ASIC族群，若拉回守住轉折紅K低點再分批布局",
   "holdings_alert": [],
   "top_sector_picks": {
     "favor": [
-      "AI散熱：Vertiv走強與台股強勢族群共振",
-      "ASIC設計服務：亞馬遜自研晶片需求帶動長線訂單"
+      "ASIC設計服務：亞馬遜自研晶片與美股MRVL大漲激勵需求",
+      "再生晶圓與耗材：美光大漲7.6%帶動半導體材料需求共振"
     ],
     "avoid": [
-      "航運：缺乏美股科技股反彈傳導效益且近期動能偏弱"
+      "食品：缺乏美股催化劑且資金明顯流向科技股"
     ]
   },
   "us_top10": [
     {
       "ref": "Q1",
       "title": "費城半導體指數強彈",
-      "point": "SOX大漲4.69%，帶動台股半導體與權值股整體反彈情緒。",
+      "point": "SOX大漲4.69%收9186.71點，帶動台股半導體供應鏈整體估值回升",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
@@ -33,8 +33,8 @@
     },
     {
       "ref": "Q2",
-      "title": "台積電ADR溢價1.85%",
-      "point": "TSM大漲3.21%且呈現溢價，將直接傳導並拉升台積電(2330)開盤表現。",
+      "title": "TSM ADR維持溢價",
+      "point": "TSM ADR上漲3.21%收353.34美元，對台積電(2330)溢價+1.99%，提供權值股開盤支撐",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
@@ -42,8 +42,8 @@
     },
     {
       "ref": "Q3",
-      "title": "輝達股價收高",
-      "point": "NVDA微幅上揚0.80%，有利於台股AI伺服器供應鏈(2317、6669)止跌回穩。",
+      "title": "NVDA股價溫和收紅",
+      "point": "輝達小漲0.8%收150.49美元，止跌回穩有利台股AI伺服器供應鏈(2317、2382)情緒修復",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
@@ -51,8 +51,8 @@
     },
     {
       "ref": "Q7",
-      "title": "美光單日暴漲7.60%",
-      "point": "MU強勢大漲，直接刺激台股記憶體族群(2408、3260)開高走揚。",
+      "title": "美光帶頭大飆",
+      "point": "MU大漲7.60%收646.95美元，強勢推升記憶體族群與再生晶圓/耗材(1560、3680)買氣",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
@@ -60,59 +60,59 @@
     },
     {
       "ref": "Q11",
-      "title": "Vertiv走揚3.08%",
-      "point": "VRT持續上漲，利多傳導至台股AI散熱族群(3017、3324)。",
+      "title": "Vertiv續揚",
+      "point": "VRT大漲3.08%收178.71美元，散熱與液冷需求明確，利多台股重電與散熱次產業(1513、3017)",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
       "pub_date": "2026-11-28 02:00"
     },
     {
-      "ref": "N2",
-      "title": "AI概念股修正後迎來買點",
-      "point": "市場認為先前AI股拉回提供買進機會，對台股ASIC設計與伺服器次產業形成買盤支撐。",
+      "ref": "N1",
+      "title": "亞馬遜擴建第二晶片庫存",
+      "point": "AWS自研晶片需求增加，傳導利多至台股ASIC設計服務(3661、3443)",
       "tag": "利多",
-      "url": "https://www.fool.com/investing/2026/11/29/here-s-why-the-ai-stock-meltdown-has-created-a-generational-buying-opportunity/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-11-30 11:50"
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZDJ3bWhULUZuOW5uZTE0Q0VRRWM2OTVGRmRpcDhZZnM5bXBzS2E2ODZfeXFoT0JuVnNlVFFuSDBtNVk3cjZoNUNHSkQydEhBTGZkbk1tY1VNaUVYSlJMUnMzeVdVbGVIUVBzUVV1dkR2dXdGc2N6SzRHY1FFQmZ5YUpkV2dmeURzMkFYV3N4VTdycWdBRnpz?oc=5",
+      "source": "Money Morning",
+      "pub_date": "2026-11-30 17:21"
+    },
+    {
+      "ref": "N3",
+      "title": "市場逢低承接輝達",
+      "point": "機構資金評估利空已Priced-in並逢低卡位，提振台股AI權值股籌碼穩定度",
+      "tag": "利多",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWl9OQ3NsaEp2WGdJM0FkeVhWQmo2UlVzUkZZRGNKUGZITVBKaXdPdFl2OW02OUMxNzM2OWNFS3pPczVIX0VrcXpWcG5BTG1iM2VyRDRjeFE1UFJVSEY4ZDgtWUFWVElHY1IwVjE1dnhYT1dOZThYYmZVZURvRW1Dd055aFpBYkJRRlMyZ25OUXJUZm9hSEZmS2V6d3JCM3duVWZxckxYa2VMNzQ?oc=5",
+      "source": "Seeking Alpha",
+      "pub_date": "2026-11-30 17:17"
     },
     {
       "ref": "N4",
-      "title": "亞馬遜積極推廣自研AI晶片",
-      "point": "Amazon Trainium晶片外銷帶動自研晶片需求，有利於台股晶圓代工與ASIC服務(3661)。",
+      "title": "800V AI電源規格升級",
+      "point": "高壓電源與散熱需求激增，利多台股重電與電力設備族群(1519、1503)",
       "tag": "利多",
-      "url": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr?.tsrc=rss",
+      "url": "https://finance.yahoo.com/technology/ai/articles/800v-ai-power-expansion-require-091012310.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-30 11:14"
+      "pub_date": "2026-11-30 17:10"
     },
     {
-      "ref": "N10",
-      "title": "美股期貨延續感恩節後反彈",
-      "point": "美股主要指數期貨持續走高，將挹注加權指數明日高開動能。",
+      "ref": "Q6",
+      "title": "邁威爾大幅上揚",
+      "point": "MRVL大漲7.34%收140.54美元，高速傳輸與矽光子需求強勁，利多台股矽光子與網通族群",
       "tag": "利多",
-      "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-11-30 09:51"
-    },
-    {
-      "ref": "Q4",
-      "title": "AMD強勢反彈4.56%",
-      "point": "AMD大漲有利於台股AMD概念股與板卡封測廠表現。",
-      "tag": "利多",
-      "url": "https://finance.yahoo.com/quote/AMD",
+      "url": "https://finance.yahoo.com/quote/MRVL",
       "source": "Yahoo Finance",
       "pub_date": "2026-11-28 02:00"
     },
     {
-      "ref": "Q6",
-      "title": "邁威爾飆漲7.34%",
-      "point": "MRVL大漲反映網通與高速傳輸需求，對台股矽光子與高速傳輸IC有利。",
+      "ref": "Q8",
+      "title": "威騰電子跟漲",
+      "point": "WDC上漲7.22%收292.11美元，顯示儲存市場復甦強勁，傳導利多至台股模組廠",
       "tag": "利多",
-      "url": "https://finance.yahoo.com/quote/MRVL",
+      "url": "https://finance.yahoo.com/quote/WDC",
       "source": "Yahoo Finance",
       "pub_date": "2026-11-28 02:00"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-11-30 12:32:18"
+  "us_top10_updated_at": "2026-11-30 17:30:48"
 }
