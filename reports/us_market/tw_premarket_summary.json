@@ -1,119 +1,118 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-27 17:28:30",
-  "sox_chg_pct": -0.65,
-  "tsm_adr_chg_pct": -1.96,
-  "tsm_premium_pct": 3.44,
+  "generated_at": "2026-11-30 12:32:18",
+  "sox_chg_pct": 4.69,
+  "tsm_adr_chg_pct": 3.21,
+  "tsm_premium_pct": 1.85,
   "us_key_drivers": [
-    "美光(MU-4.53%)與應材(AMAT-3.89%)同步重挫，顯示資本支出與記憶體循環在機構觀點中出現預期差修正。",
-    "科技巨頭 AI CapEx 流向硬體比例低於先前市場極端樂觀預期，擁擠樂觀部位面臨評價去泡沫化壓力。",
-    "費半與台積電 ADR 溢價同步縮減，顯示外資機構在亞股開盤前傾向降低科技股暴險。"
+    "費半指數與記憶體龍頭美光大漲，帶動全球半導體板塊強勢估值修復。",
+    "美股科技股賣壓暫歇，散戶與機構資金重新流入科技巨頭與AI權值股。",
+    "亞馬遜加碼自研晶片商業化，市場預期將增加對台廠代工與ASIC服務的依賴。"
   ],
-  "tw_index_forecast": "預判加權指數低開震盪，上方壓力 39,500 元，下方支撐 38,800 元。基於 MA20 (40,861 元) 依舊走空，反彈應視為修正乖離，未回升前維持偏空防守格局。",
-  "opening_strategy": "開盤若隨美股科技股低開，勿盲目追空；若有反彈至 39,500 元附近，應嚴格進行減碼並提高可用現金比例，嚴禁摸底。",
+  "tw_index_forecast": "加權指數下一交易日預計開高衝高，挑戰MA20均線（40861點），關鍵支撐點位為39900點，壓力點位為41150點。",
+  "opening_strategy": "逢高減碼月線乖離過大個股，未持股者切勿盲目追高，等待盤中回檔至開盤價附近且站穩再行加碼，停損價設於跌破轉折紅K低點。",
   "holdings_alert": [],
   "top_sector_picks": {
     "favor": [
-      "AI散熱：Vertiv 表現相對抗跌，長線需求強勁",
-      "ASIC設計服務：受惠個股自點彈性與籌碼鎖碼"
+      "AI散熱：Vertiv走強與台股強勢族群共振",
+      "ASIC設計服務：亞馬遜自研晶片需求帶動長線訂單"
     ],
     "avoid": [
-      "記憶體模組：受美光重挫影響評價與報價預期",
-      "半導體設備：應材走弱導致設備次產業缺乏買盤"
+      "航運：缺乏美股科技股反彈傳導效益且近期動能偏弱"
     ]
   },
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費城半導體指數下跌 0.65%",
-      "point": "SOX 收 8,774.86 點持續小幅修整，壓制台股半導體供應鏈短期反彈動能。",
-      "tag": "利空",
+      "title": "費城半導體指數強彈",
+      "point": "SOX大漲4.69%，帶動台股半導體與權值股整體反彈情緒。",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-26 06:15"
+      "pub_date": "2026-11-28 03:15"
     },
     {
       "ref": "Q2",
-      "title": "台積電 ADR 修正且溢價收斂至 +3.44%",
-      "point": "TSM 下跌 1.96% 換算台股為 2255.06 元，溢價空間壓縮將限制台積電(2330)現貨開盤表現。",
-      "tag": "利空",
+      "title": "台積電ADR溢價1.85%",
+      "point": "TSM大漲3.21%且呈現溢價，將直接傳導並拉升台積電(2330)開盤表現。",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-26 05:00"
+      "pub_date": "2026-11-28 02:00"
     },
     {
       "ref": "Q3",
-      "title": "輝達(NVDA)重挫 3.91%",
-      "point": "NVDA 跌至 149.30 美元，衝擊台股 AI 伺服器與 ASIC 設計服務概念股的短線評價。",
-      "tag": "利空",
+      "title": "輝達股價收高",
+      "point": "NVDA微幅上揚0.80%，有利於台股AI伺服器供應鏈(2317、6669)止跌回穩。",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-26 05:00"
+      "pub_date": "2026-11-28 02:00"
     },
     {
       "ref": "Q7",
-      "title": "美光(MU)重挫 4.53%",
-      "point": "MU 跌至 601.25 美元，記憶體板塊賣壓釋放恐傳導至台股記憶體與模組廠。",
-      "tag": "利空",
+      "title": "美光單日暴漲7.60%",
+      "point": "MU強勢大漲，直接刺激台股記憶體族群(2408、3260)開高走揚。",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-26 05:00"
+      "pub_date": "2026-11-28 02:00"
     },
     {
       "ref": "Q11",
-      "title": "Vertiv(VRT)小跌 0.26%",
-      "point": "VRT 呈現抗跌高檔震盪，散熱與機櫃需求穩健，利於台股 AI 散熱次產業信心。",
-      "tag": "中性",
+      "title": "Vertiv走揚3.08%",
+      "point": "VRT持續上漲，利多傳導至台股AI散熱族群(3017、3324)。",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-26 05:00"
+      "pub_date": "2026-11-28 02:00"
     },
     {
       "ref": "N2",
-      "title": "AI 恐慌情緒趨穩使指數期貨回升",
-      "point": "美股期貨展現抗跌力道，預期差緩和將減輕台股早盤開低壓力。",
+      "title": "AI概念股修正後迎來買點",
+      "point": "市場認為先前AI股拉回提供買進機會，對台股ASIC設計與伺服器次產業形成買盤支撐。",
       "tag": "利多",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html?.tsrc=rss",
+      "url": "https://www.fool.com/investing/2026/11/29/here-s-why-the-ai-stock-meltdown-has-created-a-generational-buying-opportunity/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-27 17:11"
+      "pub_date": "2026-11-30 11:50"
     },
     {
-      "ref": "N5",
-      "title": "川普表示輝達 CEO 非安全威脅",
-      "point": "消除部分政治監管疑慮，對於台股 AI 代工鏈具備長線情緒支撐。",
+      "ref": "N4",
+      "title": "亞馬遜積極推廣自研AI晶片",
+      "point": "Amazon Trainium晶片外銷帶動自研晶片需求，有利於台股晶圓代工與ASIC服務(3661)。",
       "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHlOZ0Rla29qblc1N0tXOTFDczY4blBuVzJEUTJJckdxVE10VndjSktrUnZ2MVNkRGlJMHhtY2dtZ1lQYUo4NDJ0MjMxUHBqMzV0dm1GN0xORnJqWXl1WWtQUTZZRWdqVEVJZHpYLVRrMmYtd2FxM2JvWkktSlZmdS1Wb0hQOXJkbTFHOFhPRFpsbDFYa3hZd2t4MHR1cjhvY0pZ?oc=5",
-      "source": "Hong Kong Free Press HKFP",
-      "pub_date": "2026-11-27 17:05"
-    },
-    {
-      "ref": "N12",
-      "title": "巨頭 AI 資本支出僅約 25% 注入輝達",
-      "point": "資本支出回報率與比率預期差遭修正，導致美股 AI 權重股拉回，壓制台廠供應鏈評價。",
-      "tag": "利空",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0ZhbkJhQ0VWMVhmSmJ3aV9MS082N2twbDJST28zZGVuejNVM0FpN0lZTlZ2NS1pN2w2ZUo4eG00T1VweWkwb3hTVjFvVjc3QmJsbU9IZkJReHJZWUdZUjVhOW42cjZ1U01zc1JlUlRWU2J0YTlULUotZmgwSHFTQTRhb01PV3I3ejNNcjVjdkplb2VyV1RuZWF3aXlMLUNkeXpqcnQzSVJMOVBPZEJBNEZybWpWbk9mRzByZTNueU9WdVY3c210Y1lkeG8?oc=5",
-      "source": "Trefis",
-      "pub_date": "2026-11-27 16:33"
-    },
-    {
-      "ref": "Q10",
-      "title": "應用材料(AMAT)下跌 3.89%",
-      "point": "半導體設備龍頭走弱，打壓台股半導體設備與廠務工程股的短線走勢。",
-      "tag": "利空",
-      "url": "https://finance.yahoo.com/quote/AMAT",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amazon-prepares-to-sell-its-ai-chips-to-external-customers-here-s-how-trainium-stacks-up-against-google-tp-us-and-nvidia-vera-rubins/cNR4GGOR9nr?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-26 05:00"
+      "pub_date": "2026-11-30 11:14"
     },
     {
-      "ref": "Q12",
-      "title": "美超微(SMCI)強勢反彈 3.05%",
-      "point": "SMCI 低檔反彈，有利台股伺服器組裝與相關機殼供應商短線止跌。",
+      "ref": "N10",
+      "title": "美股期貨延續感恩節後反彈",
+      "point": "美股主要指數期貨持續走高，將挹注加權指數明日高開動能。",
       "tag": "利多",
-      "url": "https://finance.yahoo.com/quote/SMCI",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-11-26 05:00"
+      "pub_date": "2026-11-30 09:51"
+    },
+    {
+      "ref": "Q4",
+      "title": "AMD強勢反彈4.56%",
+      "point": "AMD大漲有利於台股AMD概念股與板卡封測廠表現。",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/quote/AMD",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-11-28 02:00"
+    },
+    {
+      "ref": "Q6",
+      "title": "邁威爾飆漲7.34%",
+      "point": "MRVL大漲反映網通與高速傳輸需求，對台股矽光子與高速傳輸IC有利。",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-11-28 02:00"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-11-27 17:28:30"
+  "us_top10_updated_at": "2026-11-30 12:32:18"
 }
