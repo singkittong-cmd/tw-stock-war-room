@@ -2,20 +2,19 @@
   "last_run_started_at": "2026-11-10 14:11:21",
   "host": "cloud_tick_cli",
   "can_trade": false,
-  "morning_done_date": "2026-11-30",
+  "morning_done_date": "2026-12-02",
   "last_run": {
-    "finished_at": "2026-12-01 20:17:05",
-    "phase": "CLOSE",
-    "elapsed_sec": 323.0,
+    "finished_at": "2026-12-02 07:43:33",
+    "phase": "PREMARKET",
+    "elapsed_sec": 20.5,
     "host": "github_actions",
-    "trades_today": 4,
+    "trades_today": 0,
     "errors": [],
     "log_tail": [
-      "[20:11:41] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
-      "[20:11:42] 💓 Streamlit 輕量 Ping：HTTP 200",
-      "[20:11:42] 🧾 今日已完成收盤結算（sim_nav_history 已有 2026-12-01）",
-      "[20:11:43] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
-      "[20:17:05] 🎯 Potential TOP 20：{'0050核心': 15, '高潛力動能': 5}｜保留模擬持倉 ['2002', '2603', '1216']"
+      "[07:43:11] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🌅 盤前（美股收盤匯報與台股開盤預判）",
+      "[07:43:13] 💓 Streamlit 輕量 Ping：HTTP 200",
+      "[07:43:13] 🦅 川大帝MAGA：抓取美股收盤（費半、TSM ADR 折溢價、NVDA/MU/VRT、美股新聞）",
+      "[07:43:33] ✅ 早報完成：美股 TOP 10（gemini），已鎖定今日早報"
     ]
   },
   "close_reports_date": "2026-12-01"

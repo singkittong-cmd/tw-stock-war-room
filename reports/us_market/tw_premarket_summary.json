@@ -1,118 +1,118 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-01 20:14:49",
-  "sox_chg_pct": 2.74,
-  "tsm_adr_chg_pct": 3.4,
-  "tsm_premium_pct": 5.38,
+  "generated_at": "2026-12-02 07:43:33",
+  "sox_chg_pct": 4.71,
+  "tsm_adr_chg_pct": 3.54,
+  "tsm_premium_pct": 9.18,
   "us_key_drivers": [
-    "美股科技股與SOX回檔後強勢反彈，機構資金在月度修正後重新回補AI與半導體權重。",
-    "記憶體族群（MU、WDC）出現預期差修復，市場對價格下跌與中國競爭的恐慌反應過度後大幅補漲。",
-    "Vertiv等電力與散熱設備大漲，顯示AI資料中心CapEx持續強勁，基礎設施無斷鏈疑慮。"
+    "美股科技股與費半強勢大漲，市場對AI供應鏈獲利預期重估升級。",
+    "機構部位在市場消化政經雜音後重新建立AI權值股多頭頭寸。",
+    "台積電ADR溢價率放大至9.18%，強烈預示台股權值股開盤向上跳空。"
   ],
-  "tw_index_forecast": "下一交易日預計開高震盪，上方壓力42,000點，下方關鍵支撐41,100點。",
-  "opening_strategy": "開盤若跳空開高不追高，待拉回至41,300點附近分批逢低承接，未跌破41,100點前維持偏多操作。",
+  "tw_index_forecast": "台股下一交易日預計開高跳空，關鍵點位看月線40,583支撐與前高42,291突破力度。",
+  "opening_strategy": "開盤若跳空大漲不急於追高，建議等待盤中回檔至41,200支撐確認後分批加碼可用現金。",
   "holdings_alert": [],
   "top_sector_picks": {
     "favor": [
-      "矽晶圓與記憶體：受MU及WDC暴漲強勢拉升帶動",
-      "散熱與重電：受Vertiv大漲帶動AI基礎建設需求"
+      "矽晶圓與晶圓代工：台積電ADR高溢價與半導體強勁反彈帶動",
+      "AI散熱與液冷：Vertiv大漲直接激勵散熱設備龍頭"
     ],
     "avoid": [
-      "金融與航運：資金轉移至電子股，短線面臨資金排擠壓制"
+      "航運與傳產非科技：資金集中流向電子權值，非科技類股動能不足"
     ]
   },
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費城半導體指數強彈",
-      "point": "SOX上漲2.74%止跌回升，帶動台股半導體與電子權值股開高走勢。",
+      "title": "費城半導體指數大漲4.71%",
+      "point": "費半勁揚將全面帶動台股半導體供應鏈補漲動能。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-01 06:15"
+      "pub_date": "2026-12-02 06:15"
     },
     {
       "ref": "Q2",
-      "title": "台積電ADR溢價擴大",
-      "point": "TSM上漲3.40%且溢價達5.38%，直接利多台積電(2330)盤中填息與撐盤。",
+      "title": "台積電ADR上漲3.54%",
+      "point": "溢價達9.18%，直接拉升台積電(2330)開盤漲勢。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-01 05:00"
+      "pub_date": "2026-12-02 05:00"
     },
     {
       "ref": "Q3",
-      "title": "輝達股價續揚",
-      "point": "NVDA上漲1.37%，帶動台股AI伺服器代工廠如鴻海(2317)、廣達(2382)氣勢。",
+      "title": "輝達上漲2.70%",
+      "point": "AI龍頭止跌回升，利好鴻海(2317)與廣達(2382)等AI伺服器代工廠。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-01 05:00"
+      "pub_date": "2026-12-02 05:00"
     },
     {
       "ref": "Q7",
-      "title": "美光帶頭大漲",
-      "point": "MU上漲6.73%，帶動台股記憶體與矽晶圓族群如南亞科(2408)、群聯(8299)反彈。",
+      "title": "美光飆漲5.96%",
+      "point": "記憶體市況火熱，帶動南亞科(2408)與威剛(3260)利基型記憶體族群。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-01 05:00"
+      "pub_date": "2026-12-02 05:00"
     },
     {
       "ref": "Q11",
-      "title": "Vertiv大漲強勢",
-      "point": "VRT大漲5.05%，利多台股散熱與重電能源族群如奇鋐(3017)、雙鴻(3324)。",
+      "title": "Vertiv大漲7.94%",
+      "point": "散熱與液冷需求持續高漲，激勵奇鋐(3017)與雙鴻(3324)股價表現。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-01 05:00"
+      "pub_date": "2026-12-02 05:00"
     },
     {
-      "ref": "N3",
-      "title": "美股科技股反彈強勁",
-      "point": "交易員推升科技股復甦，提升台股整體市場風險偏好與資金回流。",
+      "ref": "Q4",
+      "title": "超微強勢大漲8.40%",
+      "point": "伺服器晶片追趕帶動板卡及載板廠商健策(3653)與欣興(3037)。",
       "tag": "利多",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html?.tsrc=rss",
+      "url": "https://finance.yahoo.com/quote/AMD",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-01 19:59"
+      "pub_date": "2026-12-02 05:00"
     },
     {
-      "ref": "N8",
-      "title": "美光無視中國競爭疑慮",
-      "point": "記憶體大廠美光抗跌勁揚，利好台股記憶體封測與模組次產業。",
+      "ref": "Q6",
+      "title": "邁威爾上漲6.03%",
+      "point": "網通與ASIC需求強勁，嘉惠智邦(2345)與世芯-KY(3661)。",
       "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTE2OVctNTRHTUQzOFF6c1BycngxbTlzNGpUVFRtQmhjUVhXZWp5eHVVNWRTbUE2ODZVZ3ZjVEdIT1RqNmFVenRTQW5yS3lYS2tjdE11QmZQa3JFWjJENWRsWkFwLWJkT3o3TG5DZTZZYzF2N18yNmtoZ2w3TjhwM0NXby1MUQ?oc=5",
-      "source": "Barron's",
-      "pub_date": "2026-12-01 19:53"
+      "url": "https://finance.yahoo.com/quote/MRVL",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-02 05:00"
     },
     {
-      "ref": "N4",
-      "title": "輝達協助太空AI數據中心",
-      "point": "NVDA擴展AI應用領域，激勵台股通訊與低軌衛星供應鏈情緒。",
+      "ref": "N1",
+      "title": "美股期貨清空關鍵關卡，輝達領漲AI反彈",
+      "point": "機構資金重新回流AI板塊，有利台股整體電子權值股信心恢復。",
       "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWhjNklYclVidlRaZDV6RXBkZXg0dS15MGlfZ2t4QjlZUWs0S2VEUnc5c0xUbnpPRjJwZUEwZElTbGotMDZDM2NFMmFCT01YaUZJWkxhYkNaV1lEdnpSSElzeDEwWFFRQWRsN25taDJXd21sM1dwWHpZUVJRZ0d5WE1fYw?oc=5",
-      "source": "Barron's",
-      "pub_date": "2026-12-01 19:55"
+      "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-02 07:33"
     },
     {
-      "ref": "Q9",
-      "title": "ASML逆勢小跌",
-      "point": "ASML跌0.73%，反映半導體設備高階資本支出預期稍微分歧，中性看待設備股。",
+      "ref": "N5",
+      "title": "3檔AI概念股交易價格低於公允價值41%以上",
+      "point": "評價面吸引力浮現，推動資金回補台股AI供應鏈中低估值標的。",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-trading-least-231647149.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-02 07:16"
+    },
+    {
+      "ref": "N11",
+      "title": "黃仁勳就國會質詢進行辯護",
+      "point": "國會聽證政治不確定性暫時消除，減輕輝達產業鏈的沉積賣壓。",
       "tag": "中性",
-      "url": "https://finance.yahoo.com/quote/ASML",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-01 05:00"
-    },
-    {
-      "ref": "Q8",
-      "title": "威騰單日大漲逾10%",
-      "point": "WDC勁揚10.11%，確認儲存設備需求回溫，帶動台股NAND Flash與控制晶片廠。",
-      "tag": "利多",
-      "url": "https://finance.yahoo.com/quote/WDC",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-01 05:00"
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPODFPNnppMTlaWFdLRTAxUy1UUGdBQUN3dzlGOU5IN0ZXalFjemJ5bGhjS3BXX2lsZkhyTkZUR1dSSXFxSENZbmQ3OTBmRHF1Q3VXNC16alhWZi1yRFVSNWluM1g0YlRnZU11UUZSd09IdWloN1l6WmRlblFyV3VkWEY1aGtvYXZPbVBLdVV3RmhURlhGTGRwblhtejRsQjV0VEtlNWktaTJVMGpwbFVoWUxR?oc=5",
+      "source": "Bloomberg.com",
+      "pub_date": "2026-12-02 06:56"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-01 20:14:49"
+  "us_top10_updated_at": "2026-12-02 07:43:33"
 }

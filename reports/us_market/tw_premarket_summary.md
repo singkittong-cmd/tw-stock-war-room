@@ -1,29 +1,29 @@
 # 🌅 今日台股盤前總結與當日走勢預判（2026-12-02）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-日前預期區間盤整但實際出現大波動，已調整策略改依整體趨勢方向進場。
+【覆盤】昨日預判區間盤整但指數強勢大漲，顯現趨勢方向強於預期，已改依趨勢順勢看多。
 
 ## 🦅 美股收盤後 TOP 10
-1. `[2026-12-01 06:15]` **費城半導體指數強彈**（利多）— SOX上漲2.74%止跌回升，帶動台股半導體與電子權值股開高走勢。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
-2. `[2026-12-01 05:00]` **台積電ADR溢價擴大**（利多）— TSM上漲3.40%且溢價達5.38%，直接利多台積電(2330)盤中填息與撐盤。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
-3. `[2026-12-01 05:00]` **輝達股價續揚**（利多）— NVDA上漲1.37%，帶動台股AI伺服器代工廠如鴻海(2317)、廣達(2382)氣勢。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
-4. `[2026-12-01 05:00]` **美光帶頭大漲**（利多）— MU上漲6.73%，帶動台股記憶體與矽晶圓族群如南亞科(2408)、群聯(8299)反彈。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
-5. `[2026-12-01 05:00]` **Vertiv大漲強勢**（利多）— VRT大漲5.05%，利多台股散熱與重電能源族群如奇鋐(3017)、雙鴻(3324)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
-6. `[2026-12-01 19:59]` **美股科技股反彈強勁**（利多）— 交易員推升科技股復甦，提升台股整體市場風險偏好與資金回流。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html?.tsrc=rss)
-7. `[2026-12-01 19:53]` **美光無視中國競爭疑慮**（利多）— 記憶體大廠美光抗跌勁揚，利好台股記憶體封測與模組次產業。 [🔗 來源：Barron's](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQTE2OVctNTRHTUQzOFF6c1BycngxbTlzNGpUVFRtQmhjUVhXZWp5eHVVNWRTbUE2ODZVZ3ZjVEdIT1RqNmFVenRTQW5yS3lYS2tjdE11QmZQa3JFWjJENWRsWkFwLWJkT3o3TG5DZTZZYzF2N18yNmtoZ2w3TjhwM0NXby1MUQ?oc=5)
-8. `[2026-12-01 19:55]` **輝達協助太空AI數據中心**（利多）— NVDA擴展AI應用領域，激勵台股通訊與低軌衛星供應鏈情緒。 [🔗 來源：Barron's](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWhjNklYclVidlRaZDV6RXBkZXg0dS15MGlfZ2t4QjlZUWs0S2VEUnc5c0xUbnpPRjJwZUEwZElTbGotMDZDM2NFMmFCT01YaUZJWkxhYkNaV1lEdnpSSElzeDEwWFFRQWRsN25taDJXd21sM1dwWHpZUVJRZ0d5WE1fYw?oc=5)
-9. `[2026-12-01 05:00]` **ASML逆勢小跌**（中性）— ASML跌0.73%，反映半導體設備高階資本支出預期稍微分歧，中性看待設備股。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/ASML)
-10. `[2026-12-01 05:00]` **威騰單日大漲逾10%**（利多）— WDC勁揚10.11%，確認儲存設備需求回溫，帶動台股NAND Flash與控制晶片廠。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/WDC)
+1. `[2026-12-02 06:15]` **費城半導體指數大漲4.71%**（利多）— 費半勁揚將全面帶動台股半導體供應鏈補漲動能。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
+2. `[2026-12-02 05:00]` **台積電ADR上漲3.54%**（利多）— 溢價達9.18%，直接拉升台積電(2330)開盤漲勢。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
+3. `[2026-12-02 05:00]` **輝達上漲2.70%**（利多）— AI龍頭止跌回升，利好鴻海(2317)與廣達(2382)等AI伺服器代工廠。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
+4. `[2026-12-02 05:00]` **美光飆漲5.96%**（利多）— 記憶體市況火熱，帶動南亞科(2408)與威剛(3260)利基型記憶體族群。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
+5. `[2026-12-02 05:00]` **Vertiv大漲7.94%**（利多）— 散熱與液冷需求持續高漲，激勵奇鋐(3017)與雙鴻(3324)股價表現。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
+6. `[2026-12-02 05:00]` **超微強勢大漲8.40%**（利多）— 伺服器晶片追趕帶動板卡及載板廠商健策(3653)與欣興(3037)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
+7. `[2026-12-02 05:00]` **邁威爾上漲6.03%**（利多）— 網通與ASIC需求強勁，嘉惠智邦(2345)與世芯-KY(3661)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MRVL)
+8. `[2026-12-02 07:33]` **美股期貨清空關鍵關卡，輝達領漲AI反彈**（利多）— 機構資金重新回流AI板塊，有利台股整體電子權值股信心恢復。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss)
+9. `[2026-12-02 07:16]` **3檔AI概念股交易價格低於公允價值41%以上**（利多）— 評價面吸引力浮現，推動資金回補台股AI供應鏈中低估值標的。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/3-ai-stocks-trading-least-231647149.html?.tsrc=rss)
+10. `[2026-12-02 06:56]` **黃仁勳就國會質詢進行辯護**（中性）— 國會聽證政治不確定性暫時消除，減輕輝達產業鏈的沉積賣壓。 [🔗 來源：Bloomberg.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPODFPNnppMTlaWFdLRTAxUy1UUGdBQUN3dzlGOU5IN0ZXalFjemJ5bGhjS3BXX2lsZkhyTkZUR1dSSXFxSENZbmQ3OTBmRHF1Q3VXNC16alhWZi1yRFVSNWluM1g0YlRnZU11UUZSd09IdWloN1l6WmRlblFyV3VkWEY1aGtvYXZPbVBLdVV3RmhURlhGTGRwblhtejRsQjV0VEtlNWktaTJVMGpwbFVoWUxR?oc=5)
 
 ## 美股驅動因素
-- 美股科技股與SOX回檔後強勢反彈，機構資金在月度修正後重新回補AI與半導體權重。
-- 記憶體族群（MU、WDC）出現預期差修復，市場對價格下跌與中國競爭的恐慌反應過度後大幅補漲。
-- Vertiv等電力與散熱設備大漲，顯示AI資料中心CapEx持續強勁，基礎設施無斷鏈疑慮。
+- 美股科技股與費半強勢大漲，市場對AI供應鏈獲利預期重估升級。
+- 機構部位在市場消化政經雜音後重新建立AI權值股多頭頭寸。
+- 台積電ADR溢價率放大至9.18%，強烈預示台股權值股開盤向上跳空。
 
 ## 台股大盤預判
-下一交易日預計開高震盪，上方壓力42,000點，下方關鍵支撐41,100點。
+台股下一交易日預計開高跳空，關鍵點位看月線40,583支撐與前高42,291突破力度。
 
 ## 開盤策略
-開盤若跳空開高不追高，待拉回至41,300點附近分批逢低承接，未跌破41,100點前維持偏多操作。
+開盤若跳空大漲不急於追高，建議等待盤中回檔至41,200支撐確認後分批加碼可用現金。
 
 > 由川大帝MAGA（gemini・gemini-3.5-flash）依 Python 濃縮美股數據產生，出處連結與時間取自 Yahoo Finance／新聞原始資料，0 Claude Token。
