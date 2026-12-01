@@ -742,5 +742,29 @@
     "target_price": 19.7,
     "team_discussion": "籌碼王確認外資大幅法人生意鎖碼，K線技術人指認錘子線守住18.1支撐共識買進。",
     "buffett_verdict": "外資大買2.2萬張且融資大減4057張，錘子線打底明確，風報比1.69，未上漲過高符合買進標準。｜停損 17.75｜目標 19.7｜風報比 1.79"
+  },
+  {
+    "trade_id": "T0032",
+    "timestamp": "2026-12-01 10:37:54",
+    "stock_id": "2603",
+    "name": "長榮",
+    "action": "BUY",
+    "price": 251.5,
+    "shares": 700,
+    "gross_amount": 176050,
+    "board_shares": 0,
+    "board_price": null,
+    "odd_shares": 700,
+    "odd_price": 251.5,
+    "odd_price_source": "零股成交價",
+    "price_note": "【零股價 $251.5（零股成交價）】×700 股",
+    "fee_and_tax": 150,
+    "net_amount": -176200,
+    "realized_pnl": 0,
+    "cash_after": 513957,
+    "stop_loss": 248.0,
+    "target_price": 273.0,
+    "team_discussion": "籌碼王強烈看多，K線技術人認同轉折，新聞達人持中性立場。",
+    "buffett_verdict": "外資急翻 3 次，五檔比 5.20 買氣旺盛。長紅吞噬轉折確立，風報比 1.59 符合標準，單檔金額 17.6 萬未超限。｜停損 248.0｜目標 273.0｜風報比 6.14"
   }
 ]

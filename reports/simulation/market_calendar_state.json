@@ -1,9 +1,9 @@
 {
-  "verified_open": "2026-11-27",
+  "verified_open": "2026-12-01",
   "last_probe": {
-    "at": "2026-11-27 09:11:07",
+    "at": "2026-12-01 09:10:00",
     "closed": false,
-    "evidence": "MIS 2330 量 3793、加權指數量 0",
+    "evidence": "MIS 2330 量 4889、加權指數量 0",
     "source": "mis"
   }
 }
