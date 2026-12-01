@@ -4,20 +4,19 @@
   "can_trade": false,
   "morning_done_date": "2026-11-30",
   "last_run": {
-    "finished_at": "2026-11-30 17:31:01",
+    "finished_at": "2026-12-01 20:17:05",
     "phase": "CLOSE",
-    "elapsed_sec": 110.7,
+    "elapsed_sec": 323.0,
     "host": "github_actions",
-    "trades_today": 0,
+    "trades_today": 4,
     "errors": [],
     "log_tail": [
-      "[17:29:09] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
-      "[17:29:10] 💓 Streamlit 輕量 Ping：HTTP 200",
-      "[17:29:10] 🧾 模擬室收盤結算：更新收盤價、寫入 sim_nav_history、五人準確率對帳",
-      "[17:29:13] ✅ 結算完成：總淨值 1002948（0.29%）",
-      "[17:29:13] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
-      "[17:31:01] 🎯 Potential TOP 20：{'0050核心': 17, '高潛力動能': 3}｜保留模擬持倉 ['2379']"
+      "[20:11:41] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
+      "[20:11:42] 💓 Streamlit 輕量 Ping：HTTP 200",
+      "[20:11:42] 🧾 今日已完成收盤結算（sim_nav_history 已有 2026-12-01）",
+      "[20:11:43] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
+      "[20:17:05] 🎯 Potential TOP 20：{'0050核心': 15, '高潛力動能': 5}｜保留模擬持倉 ['2002', '2603', '1216']"
     ]
   },
-  "close_reports_date": "2026-11-30"
+  "close_reports_date": "2026-12-01"
 }
