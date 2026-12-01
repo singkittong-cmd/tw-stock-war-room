@@ -718,5 +718,29 @@
     "target_price": 834.9,
     "team_discussion": "K線人看好晨星轉折，新聞達人確認基本面韌性，巴董事長拍板符合風報比進場。",
     "buffett_verdict": "出現晨星轉折K線，風報比達3.72。未達當日3%追高限制，買進200股約14.54萬元符合15%單檔上限與70%現金水位鐵律。｜停損 701.0｜目標 834.9｜風報比 4.36"
+  },
+  {
+    "trade_id": "T0031",
+    "timestamp": "2026-12-01 09:04:35",
+    "stock_id": "2002",
+    "name": "中鋼",
+    "action": "BUY",
+    "price": 18.45,
+    "shares": 9000,
+    "gross_amount": 166050,
+    "board_shares": 9000,
+    "board_price": 18.45,
+    "odd_shares": 0,
+    "odd_price": null,
+    "odd_price_source": null,
+    "price_note": "【整張價 $18.45】×9,000 股",
+    "fee_and_tax": 141,
+    "net_amount": -166191,
+    "realized_pnl": 0,
+    "cash_after": 690157,
+    "stop_loss": 17.75,
+    "target_price": 19.7,
+    "team_discussion": "籌碼王確認外資大幅法人生意鎖碼，K線技術人指認錘子線守住18.1支撐共識買進。",
+    "buffett_verdict": "外資大買2.2萬張且融資大減4057張，錘子線打底明確，風報比1.69，未上漲過高符合買進標準。｜停損 17.75｜目標 19.7｜風報比 1.79"
   }
 ]
