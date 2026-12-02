@@ -1,53 +1,35 @@
 {
-  "held_at": "2026-12-01 12:15:40",
+  "held_at": "2026-12-02 09:02:37",
   "mode": "intraday_hunt",
   "trading_allowed": true,
   "engine": "gemini",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-3.5-flash",
   "account_before": {
-    "total_equity": 997142,
-    "cash": 660192
+    "total_equity": 996845,
+    "cash": 663995
   },
   "account_after": {
-    "total_equity": 997010,
-    "cash": 504860,
-    "return_pct": -0.3,
-    "holdings": 3
+    "total_equity": 996845,
+    "cash": 663995,
+    "return_pct": -0.32,
+    "holdings": 2
   },
   "goal": {
     "low_target": 1100000,
     "high_target": 1200000,
-    "gap_to_low": 102293,
-    "gap_to_high": 202293,
+    "gap_to_low": 103155,
+    "gap_to_high": 203155,
     "low_progress_pct": 0.0,
     "high_progress_pct": 0.0,
-    "days_left": 30,
-    "cash_pct": 51.5
+    "days_left": 29,
+    "cash_pct": 66.6
   },
   "candidates": [
-    {
-      "stock_id": "2379",
-      "name": "瑞昱",
-      "held": true,
-      "score": 2,
-      "signal": "🎯 達建議買進價",
-      "zhu_trend": "空頭趨勢",
-      "price": 730.0
-    },
-    {
-      "stock_id": "2002",
-      "name": "中鋼",
-      "held": true,
-      "score": 4,
-      "signal": "⬇️ 低於建議買進價、未破停損價",
-      "zhu_trend": "盤整趨勢",
-      "price": 17.8
-    },
     {
       "stock_id": "2603",
       "name": "長榮",
       "held": true,
-      "score": 5,
+      "score": 2,
       "signal": "🎯 達建議買進價",
       "zhu_trend": "空頭趨勢",
       "price": 254.0
@@ -55,108 +37,96 @@
     {
       "stock_id": "1216",
       "name": "統一",
-      "held": false,
-      "score": 4,
+      "held": true,
+      "score": 3,
       "signal": "🎯 達建議買進價",
       "zhu_trend": "盤整趨勢",
-      "price": 77.6
+      "price": 77.7
     },
     {
-      "stock_id": "2891",
-      "name": "中信金",
+      "stock_id": "2345",
+      "name": "智邦",
       "held": false,
-      "score": 2,
+      "score": 3,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "盤整趨勢",
-      "price": 67.6
+      "price": 1650.0
+    },
+    {
+      "stock_id": "2379",
+      "name": "瑞昱",
+      "held": false,
+      "score": 2,
+      "signal": "🎯 達建議買進價",
+      "zhu_trend": "空頭趨勢",
+      "price": 730.0
     },
     {
       "stock_id": "2357",
       "name": "華碩",
       "held": false,
-      "score": 2,
+      "score": 1,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "盤整趨勢",
       "price": 807.0
     },
     {
-      "stock_id": "2308",
-      "name": "台達電",
+      "stock_id": "2891",
+      "name": "中信金",
       "held": false,
       "score": 1,
       "signal": "⏳ 高於買進價・等待回檔",
-      "zhu_trend": "空頭趨勢",
-      "price": 1175.0
+      "zhu_trend": "盤整趨勢",
+      "price": 67.7
     },
     {
-      "stock_id": "2317",
-      "name": "鴻海",
+      "stock_id": "3711",
+      "name": "日月光投控",
       "held": false,
       "score": 0,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "空頭趨勢",
-      "price": 226.5
+      "price": 571.0
     }
   ],
-  "reflection": "昨日大盤強彈 4.61% 導致空方預判全面失靈，低檔乖離過大時不應過度看空。",
+  "reflection": "昨日預判大盤及長榮方向守住支撐，今日美股SOX大漲4.7%帶動台股走揚，多頭依舊需依趨勢與防守位進行操作。",
   "members": {
-    "maga": "美股費半強彈 4.7%，MU 與 WDC 飆逾 7%，顯示記憶體與半導體設備需求強勁。TSM ADR 溢價 1.99% 支撐台股權值股底氣，MAGA 趨勢重回擴張，有利台股電子權值股補漲。",
-    "news": "大盤站回 MA20，再生晶圓與重電題材轉強。2603 長榮雖投信連賣，但外資急翻 3 次，五檔外盤主動買進，具備運價支撐題材。1216 統一投信連買 6 日達 3.6 萬張，基本面防禦屬性強。",
-    "chips": "2603 長榮外資大買 2 萬張但疑隔日沖，需防開高走低。2379 瑞昱外資急翻 2 次但投信連賣 8 日，籌碼鎖碼度弱。2002 中鋼融資減、投信轉買，但外資單日大買 2.2 萬張疑為一日行情。",
-    "kline": "大盤站上 MA20 但仍屬空頭趨勢。2603 長榮出現長紅吞噬轉折，站上四線糾結區。2379 瑞昱烏雲罩頂且跌破月線，應執行停損。2002 中鋼未見轉折紅 K 且跌破 17.75 關鍵位，應減碼。"
+    "maga": "隔夜美股費半大漲4.7%，AMD暴漲8.4%、TSM ADR換算達2489元溢價9.18%，台積電供應鏈與半導體封測強勢。大盤加權指數大漲1.02%至41540點並站上MA20（40582點），依最新鐵律第11條，最低現金水位放寬至40%。這波科技股反彈強勁，應積極關注具基本面與籌碼共振標的。",
+    "news": "加權指數重返 MA20 均線之上，科技權益催化劑顯著。矽晶圓與再生晶圓族群領漲。目前持股2603長榮與1216統一基本面平穩，但今日盤中並未出現過度追高狀況，大盤大漲帶動市場信心回升，年底衝刺階段題材股具有動能。",
+    "chips": "2603長榮外資近5日買超7.5萬張急翻，融資維持低位，籌碼穩定；1216統一獲投信連買7日達3.7萬張，籌碼鎖碼明確。3711日月光投控獲投信連買5日達2.4萬張，但現價571元已單日上漲，且為空頭趨勢。2345智邦雖投信連買5日，但現價1650元已拉開乖離，無追高空間。",
+    "kline": "2603長榮底底高形成轉折，站穩MA5與MA20，防守位248.0元明確，風報比合規；1216統一股價於均線糾結處築底，防守74.2元。兩檔持股目前皆未破停損位，亦未達+15%停利目標，維持多頭趨勢續抱即可。今日大盤偏強但未達追高標準。"
   },
   "chairman": {
-    "challenge": "點名籌碼王與 K 線技術人近期準確率僅 10%，對 2379 與 2002 的多方判斷應極度審慎。2002 已跌破硬性停損空間，不可因投信轉買而留戀。",
-    "summary": "大盤站上 MA20，現金水位下調至 40%。今日核心任務為汰弱留強：出清轉弱的 2379 與 2002，資金轉向籌碼與技術面共振的 2603 長榮與 1216 統一，維持風報比 > 1.5 準則。"
+    "challenge": "川大帝與新聞達人過度樂觀於美股暴漲，籌碼王與K線人忽視了目前現金水位為66.6%，高於放寬後的40%門檻，但候選名單中多檔個股已大幅拉高或缺乏安全風報比。必須堅守防守位，不盲目追高單日大漲股。",
+    "summary": "大盤站上MA20放寬現金水位至40%，但今日候選標的未達強勢買進之不對稱風報比，且鐵律禁止追高。維持持倉2603長榮與1216統一續抱，緊盯停損與目標價，其餘標的暫時觀望。"
   },
   "decisions": [
     {
-      "stock_id": "2379",
-      "proposed_action": "EXIT_STOP",
-      "proposed_shares": 200,
-      "reason": "股價跌破月線且出現烏雲罩頂轉折，投信連賣 8 日籌碼渙散，依 K 線技術人建議執行停損以保護資金。",
-      "team_view": "K線技術人看空與籌碼王中性共識，技術面轉弱明確。",
+      "stock_id": "2002",
       "action": "EXIT_STOP",
       "status": "executed",
-      "trade_id": "T0033",
-      "shares": 200,
-      "price": 734.0,
-      "stop_loss": null,
-      "target_price": null,
-      "rr": null
-    },
-    {
-      "stock_id": "2002",
-      "proposed_action": "EXIT_STOP",
-      "proposed_shares": 9000,
-      "reason": "現價 17.8 已觸及監控表停損價且低於買價 -3.5% 空間限制，外資急買疑為隔日沖，依鐵律不攤平直接出清。",
-      "team_view": "K線技術人確認觸及停損，巴董事長質疑外資買盤純度。",
-      "status": "rejected",
-      "reject_reason": "【防過度交易】禁止當沖：2002 今日 09:04 才買進，當日不得賣出（虧損達硬性停損 −8% 除外）"
+      "trade_id": "T0035",
+      "shares": 9000,
+      "price": 17.75,
+      "reason": "系統風控：現價 17.75 ≤ 停損 17.75"
     },
     {
       "stock_id": "2603",
-      "proposed_action": "ADD",
-      "proposed_shares": 100,
-      "reason": "長紅吞噬轉折確立，外資急翻 3 次且五檔買氣旺，風報比 1.59 符合標準，小幅加碼至 800 股。",
-      "team_view": "技術面轉強共識，惟籌碼王提醒嚴防外資隔日沖倒貨。",
-      "status": "rejected",
-      "reject_reason": "可用預算 21,628 元（保留 50% 現金、單檔上限 199,428）買不到 100 股"
+      "proposed_action": "HOLD",
+      "proposed_shares": 700,
+      "reason": "外資大舉買超籌碼轉佳，技術面站穩均線，未達+15%停利點且未破停損，續抱衝刺獲利。",
+      "team_view": "川大帝與籌碼王看好外資買盤，K線技術人確認底底高型態守住支撐。",
+      "action": "HOLD",
+      "status": "hold"
     },
     {
       "stock_id": "1216",
-      "proposed_action": "BUY",
+      "proposed_action": "HOLD",
       "proposed_shares": 2000,
-      "reason": "投信連買 6 日鎖碼，股價回測支撐未破，五檔外盤主動買進，作為大盤空頭趨勢下的防禦性配置。",
-      "team_view": "新聞達人與籌碼王看好投信鎖碼，K線技術人提醒上影線壓力。",
-      "action": "BUY",
-      "status": "executed",
-      "trade_id": "T0034",
-      "shares": 2000,
-      "price": 77.6,
-      "stop_loss": 74.2,
-      "target_price": 82.7,
-      "rr": 1.5
+      "reason": "投信連續7日買超鎖碼，均線糾結打底，風險報酬比符合標準，續抱等待攻擊。",
+      "team_view": "新聞達人與籌碼王認同投信籌碼鎖碼，K線技術人確認打底未破線。",
+      "action": "HOLD",
+      "status": "hold"
     }
   ]
 }

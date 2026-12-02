@@ -92278,7 +92278,7 @@
     "reasons": [
      "預測後最新 254（+2.01%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 252.5,
@@ -92289,9 +92289,9 @@
      "gap_pct": -0.79,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -92340,7 +92340,7 @@
      "預測後最新 555（+4.32%）",
      "開盤跳空 +3.20%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 549.0,
@@ -92351,9 +92351,9 @@
      "gap_pct": 3.2,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 463.0,
+     "trust_net": -1.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -92422,7 +92422,7 @@
      "預測後最新 4835（+4.99%）",
      "開盤跳空 -1.09%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 4540.0,
@@ -92433,9 +92433,9 @@
      "gap_pct": -1.09,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -355.0,
+     "trust_net": -12.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -92543,7 +92543,7 @@
     "reasons": [
      "預測後最新 2305（+0.88%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 2270.0,
@@ -92554,9 +92554,9 @@
      "gap_pct": -0.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -1149.0,
+     "trust_net": -491.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -92733,7 +92733,7 @@
     "reasons": [
      "預測後最新 67.6（+0.00%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 68.7,
@@ -92744,9 +92744,9 @@
      "gap_pct": -0.15,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 5362.0,
+     "trust_net": -15491.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -92774,7 +92774,7 @@
     "reasons": [
      "預測後最新 768（+6.67%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 720.0,
@@ -92855,7 +92855,7 @@
     "reasons": [
      "預測後最新 275.5（-0.72%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 275.0,
@@ -92957,7 +92957,7 @@
      "預測後最新 1870（+7.78%）",
      "開盤跳空 +9.80%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 1905.0,
@@ -92968,9 +92968,9 @@
      "gap_pct": 9.8,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 492.0,
+     "trust_net": 1273.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -92999,7 +92999,7 @@
      "預測後最新 77.6（+0.13%）",
      "開盤跳空 -1.42%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 76.5,
@@ -93010,9 +93010,9 @@
      "gap_pct": -1.42,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -5852.0,
+     "trust_net": 7785.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93170,7 +93170,7 @@
      "預測後最新 807（+0.25%）",
      "開盤跳空 -1.22%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 808.0,
@@ -93181,9 +93181,9 @@
      "gap_pct": -1.22,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 1345.0,
+     "trust_net": -1170.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93232,7 +93232,7 @@
      "預測後最新 730（-2.14%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -93243,9 +93243,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93294,7 +93294,7 @@
      "預測後最新 4160（+3.61%）",
      "開盤跳空 +1.88%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 4070.0,
@@ -93305,9 +93305,9 @@
      "gap_pct": 1.88,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 1220.0,
+     "trust_net": 918.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93335,7 +93335,7 @@
     "reasons": [
      "預測後最新 1700（+3.34%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 1635.0,
@@ -93346,9 +93346,9 @@
      "gap_pct": 0.93,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 1040.0,
+     "trust_net": 125.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93376,7 +93376,7 @@
     "reasons": [
      "預測後最新 49.55（+3.66%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 47.6,
@@ -93387,9 +93387,9 @@
      "gap_pct": -0.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -41057.0,
+     "trust_net": 43312.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93494,8 +93494,29 @@
    "target_price": null,
    "rationale": "費半 +4.69%、TSM 溢價 1.99%",
    "target_date": "2026-12-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "CLOSED",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 1.02,
+    "reasons": [
+     "預測後收 41540（+1.02%）"
+    ],
+    "graded_at": "2026-12-02 09:00:14",
+    "actual": {
+     "date": "2026-12-01",
+     "open": null,
+     "high": 42291.2,
+     "low": 41118.57,
+     "last": 41540.04,
+     "close": 41540.04,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 17.61,
+     "trust_net": 245.84,
+     "inst_unit": "億元"
+    }
+   }
   },
   {
    "id": "chairman|TAIEX|premarket|2026-11-30 17:30:48",
@@ -93514,8 +93535,29 @@
    "target_price": null,
    "rationale": "預計台股開高走高，指數將挑戰41,500點關卡，下檔關鍵支撐看40,800點",
    "target_date": "2026-12-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "CLOSED",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 1.02,
+    "reasons": [
+     "預測後收 41540（+1.02%）"
+    ],
+    "graded_at": "2026-12-02 09:00:14",
+    "actual": {
+     "date": "2026-12-01",
+     "open": null,
+     "high": 42291.2,
+     "low": 41118.57,
+     "last": 41540.04,
+     "close": 41540.04,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 17.61,
+     "trust_net": 245.84,
+     "inst_unit": "億元"
+    }
+   }
   },
   {
    "id": "news|TAIEX|news_brief|2026-11-30 17:30:48",
@@ -93534,8 +93576,29 @@
    "target_price": null,
    "rationale": "中立偏多：三大法人大幅回補帶動台股爆發性大漲收復月線，惟需關注美元變化與金融股調節壓力。",
    "target_date": "2026-12-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "CLOSED",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 1.02,
+    "reasons": [
+     "預測後收 41540（+1.02%）"
+    ],
+    "graded_at": "2026-12-02 09:00:14",
+    "actual": {
+     "date": "2026-12-01",
+     "open": null,
+     "high": 42291.2,
+     "low": 41118.57,
+     "last": 41540.04,
+     "close": 41540.04,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 17.61,
+     "trust_net": 245.84,
+     "inst_unit": "億元"
+    }
+   }
   },
   {
    "id": "chairman|2379|sim_committee|2026-12-01 09:03:39",
@@ -93562,7 +93625,7 @@
      "預測後最新 730（-0.82%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -93573,9 +93636,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93604,7 +93667,7 @@
      "預測後最新 17.8（-0.28%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -93615,9 +93678,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93646,7 +93709,7 @@
      "預測後最新 730（-0.82%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -93657,9 +93720,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93690,7 +93753,7 @@
      "建議買進價 18.45 失守（最低 17.75）",
      "觸及停損價 17.75"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -93701,9 +93764,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93732,7 +93795,7 @@
      "預測後最新 730（-0.82%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -93743,9 +93806,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93774,7 +93837,7 @@
      "預測後最新 17.8（-3.52%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -93785,9 +93848,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93816,7 +93879,7 @@
      "預測後最新 730（-0.82%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -93827,9 +93890,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93858,7 +93921,7 @@
      "預測後最新 17.8（-3.52%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -93869,9 +93932,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93900,7 +93963,7 @@
      "預測後最新 17.8（-0.28%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -93911,9 +93974,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93942,7 +94005,7 @@
      "預測後最新 730（-1.08%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -93953,9 +94016,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -93984,7 +94047,7 @@
      "預測後最新 730（-1.48%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -93995,9 +94058,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94026,7 +94089,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94037,9 +94100,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94068,7 +94131,7 @@
      "預測後最新 730（-1.48%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94079,9 +94142,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94110,7 +94173,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94121,9 +94184,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94152,7 +94215,7 @@
      "預測後最新 730（-1.75%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94163,9 +94226,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94194,7 +94257,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94205,9 +94268,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94236,7 +94299,7 @@
      "預測後最新 17.8（-0.84%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94247,9 +94310,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94278,7 +94341,7 @@
      "預測後最新 730（-1.75%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94289,9 +94352,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94320,7 +94383,7 @@
      "預測後最新 730（-1.62%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94331,9 +94394,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94362,7 +94425,7 @@
      "預測後最新 17.8（-0.84%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94373,9 +94436,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94404,7 +94467,7 @@
      "預測後最新 730（-1.75%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94415,9 +94478,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94446,7 +94509,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94457,9 +94520,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94488,7 +94551,7 @@
      "預測後最新 730（-1.62%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94499,9 +94562,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94530,7 +94593,7 @@
      "預測後最新 17.8（-0.84%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94541,9 +94604,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94572,7 +94635,7 @@
      "預測後最新 730（-1.35%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94583,9 +94646,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94614,7 +94677,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94625,9 +94688,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94656,7 +94719,7 @@
      "預測後最新 730（-1.48%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94667,9 +94730,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94698,7 +94761,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94709,9 +94772,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94740,7 +94803,7 @@
      "預測後最新 730（-1.22%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94751,9 +94814,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94782,7 +94845,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94793,9 +94856,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94824,7 +94887,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94835,9 +94898,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94866,7 +94929,7 @@
      "預測後最新 730（-1.48%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -94877,9 +94940,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94908,7 +94971,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -94919,9 +94982,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94950,7 +95013,7 @@
      "預測後最新 77.6（-0.51%）",
      "開盤跳空 -1.42%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 76.5,
@@ -94961,9 +95024,9 @@
      "gap_pct": -1.42,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -5852.0,
+     "trust_net": 7785.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -94992,7 +95055,7 @@
      "預測後最新 730（-1.08%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -95003,9 +95066,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95034,7 +95097,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -95045,9 +95108,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95076,7 +95139,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -95087,9 +95150,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95118,7 +95181,7 @@
      "預測後最新 730（-1.35%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -95129,9 +95192,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95160,7 +95223,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -95171,9 +95234,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95201,7 +95264,7 @@
     "reasons": [
      "預測後最新 254（+0.99%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 252.5,
@@ -95212,9 +95275,9 @@
      "gap_pct": -0.79,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95243,7 +95306,7 @@
      "預測後最新 77.6（-0.89%）",
      "開盤跳空 -1.42%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 76.5,
@@ -95254,9 +95317,9 @@
      "gap_pct": -1.42,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -5852.0,
+     "trust_net": 7785.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95285,7 +95348,7 @@
      "預測後最新 730（-1.22%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -95296,9 +95359,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95327,7 +95390,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -95338,9 +95401,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95368,7 +95431,7 @@
     "reasons": [
      "預測後最新 254（+1.40%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 252.5,
@@ -95379,9 +95442,9 @@
      "gap_pct": -0.79,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95410,7 +95473,7 @@
      "預測後最新 730（-1.35%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -95421,9 +95484,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95452,7 +95515,7 @@
      "預測後最新 77.6（-0.77%）",
      "開盤跳空 -1.42%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 76.5,
@@ -95463,9 +95526,9 @@
      "gap_pct": -1.42,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -5852.0,
+     "trust_net": 7785.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95494,7 +95557,7 @@
      "預測後最新 17.8（-0.28%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -95505,9 +95568,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95536,7 +95599,7 @@
      "預測後最新 730（-1.22%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -95547,9 +95610,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95577,7 +95640,7 @@
     "reasons": [
      "預測後最新 254（+1.40%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 252.5,
@@ -95588,9 +95651,9 @@
      "gap_pct": -0.79,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95619,7 +95682,7 @@
      "預測後最新 17.8（-0.56%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -95630,9 +95693,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95661,7 +95724,7 @@
      "預測後最新 77.6（-0.77%）",
      "開盤跳空 -1.42%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 76.5,
@@ -95672,9 +95735,9 @@
      "gap_pct": -1.42,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -5852.0,
+     "trust_net": 7785.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95702,7 +95765,7 @@
     "reasons": [
      "預測後最新 254（+0.79%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 252.5,
@@ -95713,9 +95776,9 @@
      "gap_pct": -0.79,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95744,7 +95807,7 @@
      "預測後最新 730（-0.82%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -95755,9 +95818,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95786,7 +95849,7 @@
      "預測後最新 17.8（+0.28%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -95797,9 +95860,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95828,7 +95891,7 @@
      "預測後最新 730（-0.14%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -95839,9 +95902,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95869,7 +95932,7 @@
     "reasons": [
      "預測後最新 254（+0.99%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 252.5,
@@ -95880,9 +95943,9 @@
      "gap_pct": -0.79,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95911,7 +95974,7 @@
      "預測後最新 730（-0.54%）",
      "開盤跳空 +1.63%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 748.0,
@@ -95922,9 +95985,9 @@
      "gap_pct": 1.63,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95953,7 +96016,7 @@
      "預測後最新 17.8（+0.00%）",
      "開盤跳空 -2.44%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 18.0,
@@ -95964,9 +96027,9 @@
      "gap_pct": -2.44,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -95994,7 +96057,7 @@
     "reasons": [
      "預測後最新 254（+0.00%）"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 252.5,
@@ -96005,9 +96068,9 @@
      "gap_pct": -0.79,
      "open_below_vwap": false,
      "close_at_low": false,
-     "foreign_net": null,
-     "trust_net": null,
-     "inst_unit": null
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
     }
    }
   },
@@ -96036,7 +96099,7 @@
      "預測後最新 77.6（+0.00%）",
      "開盤跳空 -1.42%"
     ],
-    "graded_at": "2026-12-01 12:15:40",
+    "graded_at": "2026-12-02 09:02:37",
     "actual": {
      "date": "2026-12-01",
      "open": 76.5,
@@ -96045,6 +96108,5682 @@
      "last": 77.6,
      "close": null,
      "gap_pct": -1.42,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -5852.0,
+     "trust_net": 7785.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2379|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 736.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 730.0,
+   "stop_loss": 701.0,
+   "target_price": 785.0,
+   "rationale": "跌破月線回測季線",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.82,
+    "reasons": [
+     "預測後最新 730（-0.82%）",
+     "開盤跳空 +1.63%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 748.0,
+     "high": 751.0,
+     "low": 728.0,
+     "last": 730.0,
+     "close": null,
+     "gap_pct": 1.63,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2379|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 736.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（4 日）｜外資 5 日 +4,496 張、投信 5 日 -3,515 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.82,
+    "reasons": [
+     "預測後最新 730（-0.82%）",
+     "開盤跳空 +1.63%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 748.0,
+     "high": 751.0,
+     "low": 728.0,
+     "last": 730.0,
+     "close": null,
+     "gap_pct": 1.63,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 2140.0,
+     "trust_net": -1697.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2603|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2603",
+   "name": "長榮",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 254.5,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 247.5,
+   "stop_loss": 238.0,
+   "target_price": 273.0,
+   "rationale": "多頭拉回守月線低接",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": -0.2,
+    "reasons": [
+     "預測後最新 254（-0.20%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 252.5,
+     "high": 255.5,
+     "low": 250.0,
+     "last": 254.0,
+     "close": null,
+     "gap_pct": -0.79,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2603|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2603",
+   "name": "長榮",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 254.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（7 日）｜外資 5 日 +58,457 張、投信 5 日 -58,403 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.2,
+    "reasons": [
+     "預測後最新 254（-0.20%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 252.5,
+     "high": 255.5,
+     "low": 250.0,
+     "last": 254.0,
+     "close": null,
+     "gap_pct": -0.79,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 17311.0,
+     "trust_net": -18421.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2891|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2891",
+   "name": "中信金",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 68.8,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 60.8,
+   "stop_loss": 58.4,
+   "target_price": 71.1,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": -1.74,
+    "reasons": [
+     "預測後最新 67.6（-1.74%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 68.7,
+     "high": 68.8,
+     "low": 67.3,
+     "last": 67.6,
+     "close": null,
+     "gap_pct": -0.15,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 5362.0,
+     "trust_net": -15491.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2891|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2891",
+   "name": "中信金",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 68.8,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（3 日）｜外資 5 日 +45,961 張、投信 5 日 -55,265 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": -1.74,
+    "reasons": [
+     "預測後最新 67.6（-1.74%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 68.7,
+     "high": 68.8,
+     "low": 67.3,
+     "last": 67.6,
+     "close": null,
+     "gap_pct": -0.15,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 5362.0,
+     "trust_net": -15491.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2886|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2886",
+   "name": "兆豐金",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 47.9,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 46.55,
+   "stop_loss": 44.65,
+   "target_price": 51.8,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 3.44,
+    "reasons": [
+     "預測後最新 49.55（+3.44%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 47.6,
+     "high": 51.1,
+     "low": 47.6,
+     "last": 49.55,
+     "close": null,
+     "gap_pct": -0.63,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -41057.0,
+     "trust_net": 43312.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2886|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2886",
+   "name": "兆豐金",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 47.9,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（7 日）｜外資 5 日 -153,984 張、投信 5 日 +136,472 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 3.44,
+    "reasons": [
+     "預測後最新 49.55（+3.44%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 47.6,
+     "high": 51.1,
+     "low": 47.6,
+     "last": 49.55,
+     "close": null,
+     "gap_pct": -0.63,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -41057.0,
+     "trust_net": 43312.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2330|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2330",
+   "name": "台積電",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 2280.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 1950.0,
+   "stop_loss": 1870.0,
+   "target_price": 2215.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 1.1,
+    "reasons": [
+     "預測後最新 2305（+1.10%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 2270.0,
+     "high": 2335.0,
+     "low": 2270.0,
+     "last": 2305.0,
+     "close": null,
+     "gap_pct": -0.44,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -1149.0,
+     "trust_net": -491.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2330|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2330",
+   "name": "台積電",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 2280.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（6 日）｜外資 5 日 -54,251 張、投信 5 日 +9,039 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 1.1,
+    "reasons": [
+     "預測後最新 2305（+1.10%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 2270.0,
+     "high": 2335.0,
+     "low": 2270.0,
+     "last": 2305.0,
+     "close": null,
+     "gap_pct": -0.44,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -1149.0,
+     "trust_net": -491.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2454|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2454",
+   "name": "聯發科",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 3995.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 3700.0,
+   "stop_loss": 3585.0,
+   "target_price": 4235.0,
+   "rationale": "強勢整理回測10日線",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 4.13,
+    "reasons": [
+     "預測後最新 4160（+4.13%）",
+     "開盤跳空 +1.88%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 4070.0,
+     "high": 4200.0,
+     "low": 3995.0,
+     "last": 4160.0,
+     "close": null,
+     "gap_pct": 1.88,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 1220.0,
+     "trust_net": 918.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2454|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2454",
+   "name": "聯發科",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 3995.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（4 日）｜外資 5 日 -3,399 張、投信 5 日 +1,944 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 4.13,
+    "reasons": [
+     "預測後最新 4160（+4.13%）",
+     "開盤跳空 +1.88%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 4070.0,
+     "high": 4200.0,
+     "low": 3995.0,
+     "last": 4160.0,
+     "close": null,
+     "gap_pct": 1.88,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 1220.0,
+     "trust_net": 918.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2357|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2357",
+   "name": "華碩",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 818.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 734.0,
+   "stop_loss": 704.0,
+   "target_price": 837.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -1.34,
+    "reasons": [
+     "預測後最新 807（-1.34%）",
+     "開盤跳空 -1.22%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 808.0,
+     "high": 821.0,
+     "low": 804.0,
+     "last": 807.0,
+     "close": null,
+     "gap_pct": -1.22,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 1345.0,
+     "trust_net": -1170.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2357|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2357",
+   "name": "華碩",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 818.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（3 日）｜外資 5 日 +2,416 張、投信 5 日 -4,153 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -1.34,
+    "reasons": [
+     "預測後最新 807（-1.34%）",
+     "開盤跳空 -1.22%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 808.0,
+     "high": 821.0,
+     "low": 804.0,
+     "last": 807.0,
+     "close": null,
+     "gap_pct": -1.22,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 1345.0,
+     "trust_net": -1170.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2002|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2002",
+   "name": "中鋼",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 18.45,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 18.35,
+   "stop_loss": 17.75,
+   "target_price": 19.7,
+   "rationale": "跌破月線回測季線",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": -3.52,
+    "reasons": [
+     "預測後最新 17.8（-3.52%）",
+     "開盤跳空 -2.44%",
+     "建議買進價 18.35 失守（最低 17.65）",
+     "觸及停損價 17.75"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 18.0,
+     "high": 18.45,
+     "low": 17.65,
+     "last": 17.8,
+     "close": null,
+     "gap_pct": -2.44,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2002|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2002",
+   "name": "中鋼",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 18.45,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（3 日）｜外資 5 日 +26,343 張、投信 5 日 -2,984 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "WRONG",
+    "return_pct": -3.52,
+    "reasons": [
+     "預測後最新 17.8（-3.52%）",
+     "開盤跳空 -2.44%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 18.0,
+     "high": 18.45,
+     "low": 17.65,
+     "last": 17.8,
+     "close": null,
+     "gap_pct": -2.44,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2317|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2317",
+   "name": "鴻海",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 227.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 201.5,
+   "stop_loss": 193.5,
+   "target_price": 227.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.44,
+    "reasons": [
+     "預測後最新 226.5（-0.44%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 226.0,
+     "high": 228.5,
+     "low": 224.0,
+     "last": 226.5,
+     "close": null,
+     "gap_pct": -0.66,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2317|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2317",
+   "name": "鴻海",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 227.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（3 日）｜外資 5 日 -12,532 張、投信 5 日 +2,598 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.44,
+    "reasons": [
+     "預測後最新 226.5（-0.44%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 226.0,
+     "high": 228.5,
+     "low": 224.0,
+     "last": 226.5,
+     "close": null,
+     "gap_pct": -0.66,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|1216|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "1216",
+   "name": "統一",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 77.6,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 76.4,
+   "stop_loss": 73.4,
+   "target_price": 82.7,
+   "rationale": "多頭拉回守月線低接",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 77.6（+0.00%）",
+     "開盤跳空 -1.42%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 76.5,
+     "high": 78.5,
+     "low": 76.2,
+     "last": 77.6,
+     "close": null,
+     "gap_pct": -1.42,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -5852.0,
+     "trust_net": 7785.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|1216|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "1216",
+   "name": "統一",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 77.6,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（6 日）｜外資 5 日 -28,891 張、投信 5 日 +36,032 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 77.6（+0.00%）",
+     "開盤跳空 -1.42%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 76.5,
+     "high": 78.5,
+     "low": 76.2,
+     "last": 77.6,
+     "close": null,
+     "gap_pct": -1.42,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -5852.0,
+     "trust_net": 7785.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|1560|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 720.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 478.0,
+   "stop_loss": 458.5,
+   "target_price": 668.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 6.67,
+    "reasons": [
+     "預測後最新 768（+6.67%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 720.0,
+     "high": 792.0,
+     "low": 720.0,
+     "last": 768.0,
+     "close": null,
+     "gap_pct": 0.0,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|1560|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 720.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（4 日）｜外資 5 日 -3,943 張、投信 5 日 +3,175 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 6.67,
+    "reasons": [
+     "預測後最新 768（+6.67%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 720.0,
+     "high": 792.0,
+     "low": 720.0,
+     "last": 768.0,
+     "close": null,
+     "gap_pct": 0.0,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2308|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2308",
+   "name": "台達電",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 1165.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 855.0,
+   "stop_loss": 820.0,
+   "target_price": 1130.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.86,
+    "reasons": [
+     "預測後最新 1175（+0.86%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 1155.0,
+     "high": 1210.0,
+     "low": 1135.0,
+     "last": 1175.0,
+     "close": null,
+     "gap_pct": -0.86,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2308|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2308",
+   "name": "台達電",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 1165.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（4 日）｜外資 5 日 -9,831 張、投信 5 日 +3,083 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.86,
+    "reasons": [
+     "預測後最新 1175（+0.86%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 1155.0,
+     "high": 1210.0,
+     "low": 1135.0,
+     "last": 1175.0,
+     "close": null,
+     "gap_pct": -0.86,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2345|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2345",
+   "name": "智邦",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 1620.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 1185.0,
+   "stop_loss": 1140.0,
+   "target_price": 1455.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 4.94,
+    "reasons": [
+     "預測後最新 1700（+4.94%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 1635.0,
+     "high": 1715.0,
+     "low": 1595.0,
+     "last": 1700.0,
+     "close": null,
+     "gap_pct": 0.93,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 1040.0,
+     "trust_net": 125.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|2345|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2345",
+   "name": "智邦",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 1620.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（4 日）｜外資 5 日 -6,069 張、投信 5 日 +4,638 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 4.94,
+    "reasons": [
+     "預測後最新 1700（+4.94%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 1635.0,
+     "high": 1715.0,
+     "low": 1595.0,
+     "last": 1700.0,
+     "close": null,
+     "gap_pct": 0.93,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 1040.0,
+     "trust_net": 125.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|3008|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "3008",
+   "name": "大立光",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 4590.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 3365.0,
+   "stop_loss": 3230.0,
+   "target_price": 4545.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 5.34,
+    "reasons": [
+     "預測後最新 4835（+5.34%）",
+     "開盤跳空 -1.09%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 4540.0,
+     "high": 4930.0,
+     "low": 4530.0,
+     "last": 4835.0,
+     "close": null,
+     "gap_pct": -1.09,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -355.0,
+     "trust_net": -12.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|3008|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "3008",
+   "name": "大立光",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 4590.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "土洋合買｜外資 5 日 +74 張、投信 5 日 +181 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 5.34,
+    "reasons": [
+     "預測後最新 4835（+5.34%）",
+     "開盤跳空 -1.09%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 4540.0,
+     "high": 4930.0,
+     "low": 4530.0,
+     "last": 4835.0,
+     "close": null,
+     "gap_pct": -1.09,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -355.0,
+     "trust_net": -12.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|3231|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "3231",
+   "name": "緯創",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 167.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 141.5,
+   "stop_loss": 135.5,
+   "target_price": 164.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.9,
+    "reasons": [
+     "預測後最新 165.5（-0.90%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 166.0,
+     "high": 170.5,
+     "low": 165.0,
+     "last": 165.5,
+     "close": null,
+     "gap_pct": -0.6,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|3231|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "3231",
+   "name": "緯創",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 167.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人多空分歧｜外資 5 日 -5,727 張、投信 5 日 +2,180 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.9,
+    "reasons": [
+     "預測後最新 165.5（-0.90%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 166.0,
+     "high": 170.5,
+     "low": 165.0,
+     "last": 165.5,
+     "close": null,
+     "gap_pct": -0.6,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3711|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "3711",
+   "name": "日月光投控",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 563.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 446.0,
+   "stop_loss": 428.0,
+   "target_price": 549.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 3.55,
+    "reasons": [
+     "預測後最新 583（+3.55%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 565.0,
+     "high": 595.0,
+     "low": 561.0,
+     "last": 583.0,
+     "close": null,
+     "gap_pct": 0.36,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -4694.0,
+     "trust_net": 8728.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|3711|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "3711",
+   "name": "日月光投控",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 563.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（4 日）｜外資 5 日 -18,611 張、投信 5 日 +15,921 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 3.55,
+    "reasons": [
+     "預測後最新 583（+3.55%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 565.0,
+     "high": 595.0,
+     "low": 561.0,
+     "last": 583.0,
+     "close": null,
+     "gap_pct": 0.36,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -4694.0,
+     "trust_net": 8728.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|6488|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "6488",
+   "name": "環球晶",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 562.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 406.0,
+   "stop_loss": 389.5,
+   "target_price": 554.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 9.96,
+    "reasons": [
+     "預測後最新 618（+9.96%）",
+     "開盤跳空 +9.96%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 618.0,
+     "high": 618.0,
+     "low": 562.0,
+     "last": 618.0,
+     "close": null,
+     "gap_pct": 9.96,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|6488|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "6488",
+   "name": "環球晶",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 562.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人調節中｜外資 5 日 -1,124 張、投信 5 日 -363 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "WRONG",
+    "return_pct": 9.96,
+    "reasons": [
+     "預測後最新 618（+9.96%）",
+     "開盤跳空 +9.96%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 618.0,
+     "high": 618.0,
+     "low": 562.0,
+     "last": 618.0,
+     "close": null,
+     "gap_pct": 9.96,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|8299|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "8299",
+   "name": "群聯",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 1735.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 1245.0,
+   "stop_loss": 1195.0,
+   "target_price": 1585.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 7.78,
+    "reasons": [
+     "預測後最新 1870（+7.78%）",
+     "開盤跳空 +9.80%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 1905.0,
+     "high": 1905.0,
+     "low": 1735.0,
+     "last": 1870.0,
+     "close": null,
+     "gap_pct": 9.8,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 492.0,
+     "trust_net": 1273.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|8299|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "8299",
+   "name": "群聯",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 1735.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（4 日）｜外資 5 日 -6,435 張、投信 5 日 +8,948 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 7.78,
+    "reasons": [
+     "預測後最新 1870（+7.78%）",
+     "開盤跳空 +9.80%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 1905.0,
+     "high": 1905.0,
+     "low": 1735.0,
+     "last": 1870.0,
+     "close": null,
+     "gap_pct": 9.8,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 492.0,
+     "trust_net": 1273.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|1519|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "1519",
+   "name": "華城",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 532.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 386.5,
+   "stop_loss": 370.5,
+   "target_price": 480.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 4.32,
+    "reasons": [
+     "預測後最新 555（+4.32%）",
+     "開盤跳空 +3.20%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 549.0,
+     "high": 569.0,
+     "low": 532.0,
+     "last": 555.0,
+     "close": null,
+     "gap_pct": 3.2,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 463.0,
+     "trust_net": -1.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "chips|1519|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "1519",
+   "name": "華城",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 532.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "土洋合買｜外資 5 日 +74 張、投信 5 日 +778 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 4.32,
+    "reasons": [
+     "預測後最新 555（+4.32%）",
+     "開盤跳空 +3.20%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 549.0,
+     "high": 569.0,
+     "low": 532.0,
+     "last": 555.0,
+     "close": null,
+     "gap_pct": 3.2,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": 463.0,
+     "trust_net": -1.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|2382|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2382",
+   "name": "廣達",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 277.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 245.0,
+   "stop_loss": 235.0,
+   "target_price": 280.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.72,
+    "reasons": [
+     "預測後最新 275.5（-0.72%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 275.0,
+     "high": 277.5,
+     "low": 274.5,
+     "last": 275.5,
+     "close": null,
+     "gap_pct": -0.9,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2382|standby|2026-11-30 17:30:59",
+   "timestamp": "2026-11-30 17:30:59",
+   "session": "收盤後",
+   "stock_id": "2382",
+   "name": "廣達",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 277.5,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人多空分歧｜外資 5 日 -11,587 張、投信 5 日 +3,673 張",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.72,
+    "reasons": [
+     "預測後最新 275.5（-0.72%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 275.0,
+     "high": 277.5,
+     "low": 274.5,
+     "last": 275.5,
+     "close": null,
+     "gap_pct": -0.9,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2615|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2615",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 97.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 91.4,
+   "stop_loss": 91.4,
+   "target_price": 120.5,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜位於月線之下（乖離 -8.1%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3711|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3711",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 563.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 548.0,
+   "stop_loss": 539.0,
+   "target_price": 652.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +2.6%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "WRONG",
+    "return_pct": 3.55,
+    "reasons": [
+     "預測後最新 583（+3.55%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 565.0,
+     "high": 595.0,
+     "low": 561.0,
+     "last": 583.0,
+     "close": null,
+     "gap_pct": 0.36,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -4694.0,
+     "trust_net": 8728.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|3324|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3324",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 872.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 715.0,
+   "stop_loss": 715.0,
+   "target_price": 1445.0,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜葛蘭碧④負乖離過大（-14.6%）｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2884|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2884",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 39.55,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 37.5,
+   "stop_loss": 37.5,
+   "target_price": 49.3,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜葛蘭碧④負乖離過大（-10.4%）｜烏雲罩頂、長黑吞噬",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|6442|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6442",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1040.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 1030.0,
+   "stop_loss": 1033.35,
+   "target_price": 1225.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3529|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3529",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 2050.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 1705.0,
+   "stop_loss": 1705.0,
+   "target_price": 2425.0,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜葛蘭碧⑥反彈不過賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3034|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3034",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 456.5,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 406.0,
+   "stop_loss": 406.0,
+   "target_price": 570.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -2.2%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2609|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2609",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 55.7,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 52.0,
+   "stop_loss": 52.1,
+   "target_price": 64.6,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜位於月線之下（乖離 -3.9%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|6223|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6223",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 4320.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 4070.0,
+   "stop_loss": 4070.5,
+   "target_price": 5100.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +6.1%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2308|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2308",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1165.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 1125.0,
+   "stop_loss": 1150.0,
+   "target_price": 1355.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +3.3%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.86,
+    "reasons": [
+     "預測後最新 1175（+0.86%）",
+     "觸及停損價 1150"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 1155.0,
+     "high": 1210.0,
+     "low": 1135.0,
+     "last": 1175.0,
+     "close": null,
+     "gap_pct": -0.86,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3131|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3131",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1605.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 1555.0,
+   "stop_loss": 1555.25,
+   "target_price": 1920.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +3.2%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3583|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3583",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 432.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 324.5,
+   "stop_loss": 419.0,
+   "target_price": 555.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜跳空向上缺口",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|6187|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6187",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 762.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 576.0,
+   "stop_loss": 576.0,
+   "target_price": 1155.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -9.6%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|1503|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "1503",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 168.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 164.0,
+   "stop_loss": 164.12,
+   "target_price": 184.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +2.4%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2317|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2317",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 227.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 226.5,
+   "stop_loss": 226.97,
+   "target_price": 250.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.44,
+    "reasons": [
+     "預測後最新 226.5（-0.44%）",
+     "觸及停損價 226.97"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 226.0,
+     "high": 228.5,
+     "low": 224.0,
+     "last": 226.5,
+     "close": null,
+     "gap_pct": -0.66,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2303|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2303",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 91.6,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 79.4,
+   "stop_loss": 79.4,
+   "target_price": 109.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -3.2%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|4979|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "4979",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 296.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 239.5,
+   "stop_loss": 239.5,
+   "target_price": 410.5,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜位於月線之下（乖離 -8.9%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2344|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2344",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 114.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 88.1,
+   "stop_loss": 107.0,
+   "target_price": 158.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -2.0%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|5274|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "5274",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 10560.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 7295.0,
+   "stop_loss": 9920.0,
+   "target_price": 15800.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -2.1%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3231|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3231",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 167.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 163.5,
+   "stop_loss": 163.82,
+   "target_price": 182.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.9,
+    "reasons": [
+     "預測後最新 165.5（-0.90%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 166.0,
+     "high": 170.5,
+     "low": 165.0,
+     "last": 165.5,
+     "close": null,
+     "gap_pct": -0.6,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2881|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2881",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 141.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 125.0,
+   "stop_loss": 125.0,
+   "target_price": 163.5,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜位於月線之下（乖離 -4.7%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2408|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2408",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 338.5,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 255.5,
+   "stop_loss": 327.5,
+   "target_price": 442.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜跳空向上缺口",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|8046|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "8046",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 747.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 569.0,
+   "stop_loss": 569.0,
+   "target_price": 1160.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧④負乖離過大（-12.1%）｜長黑吞噬",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3037|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3037",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 710.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 484.5,
+   "stop_loss": 684.0,
+   "target_price": 996.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜跳空向上缺口",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2327|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2327",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 373.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 288.5,
+   "stop_loss": 288.5,
+   "target_price": 491.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|6488|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6488",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 562.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 553.0,
+   "stop_loss": 532.0,
+   "target_price": 740.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜跳空向上缺口",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "WRONG",
+    "return_pct": 9.96,
+    "reasons": [
+     "預測後最新 618（+9.96%）",
+     "開盤跳空 +9.96%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 618.0,
+     "high": 618.0,
+     "low": 562.0,
+     "last": 618.0,
+     "close": null,
+     "gap_pct": 9.96,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2395|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2395",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 617.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 584.0,
+   "stop_loss": 584.5,
+   "target_price": 650.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +5.6%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2002|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2002",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 18.45,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 18.1,
+   "stop_loss": 17.1,
+   "target_price": 19.75,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜錘子線（下影線守支撐）",
+   "target_date": "2026-12-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": -3.52,
+    "reasons": [
+     "預測後最新 17.8（-3.52%）",
+     "開盤跳空 -2.44%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-01",
+     "open": 18.0,
+     "high": 18.45,
+     "low": 17.65,
+     "last": 17.8,
+     "close": null,
+     "gap_pct": -2.44,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": -19389.0,
+     "trust_net": -49.0,
+     "inst_unit": "張"
+    }
+   }
+  },
+  {
+   "id": "kline|3450|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3450",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 302.5,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 234.0,
+   "stop_loss": 234.0,
+   "target_price": 402.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -5.4%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2449|zhu_auto|2026-11-30 14:00:00",
+   "timestamp": "2026-11-30 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2449",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 194.5,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 146.0,
+   "stop_loss": 146.0,
+   "target_price": 260.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -2.7%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-01",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "maga|TAIEX|premarket|2026-12-01 20:14:49",
+   "timestamp": "2026-12-01 20:14:49",
+   "session": "收盤後",
+   "stock_id": "TAIEX",
+   "name": "加權指數",
+   "member": "maga",
+   "member_name": "川大帝MAGA",
+   "source": "premarket",
+   "price_at_prediction": 41540.04,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "費半 +2.74%、TSM 溢價 5.38%",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "chairman|TAIEX|premarket|2026-12-01 20:14:49",
+   "timestamp": "2026-12-01 20:14:49",
+   "session": "收盤後",
+   "stock_id": "TAIEX",
+   "name": "加權指數",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "premarket",
+   "price_at_prediction": 41540.04,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "下一交易日預計開高震盪，上方壓力42,000點，下方關鍵支撐41,100點。",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "news|TAIEX|news_brief|2026-12-01 20:16:55",
+   "timestamp": "2026-12-01 20:16:55",
+   "session": "收盤後",
+   "stock_id": "TAIEX",
+   "name": "加權指數",
+   "member": "news",
+   "member_name": "新聞達人",
+   "source": "news_brief",
+   "price_at_prediction": 41540.04,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "中立偏多：投信大舉買超兩百億支撐中小型股，記憶體與營收成長股為資金避風港。",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2603|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2603",
+   "name": "長榮",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 254.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 247.0,
+   "stop_loss": 237.0,
+   "target_price": 269.5,
+   "rationale": "多頭拉回守月線低接",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 254（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 254.0,
+     "low": 253.0,
+     "last": 254.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2603|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2603",
+   "name": "長榮",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 254.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（8 日）｜外資 5 日 +75,608 張、投信 5 日 -78,459 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 254（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 254.0,
+     "low": 253.0,
+     "last": 254.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|1216|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "1216",
+   "name": "統一",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 77.7,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 76.3,
+   "stop_loss": 73.2,
+   "target_price": 82.6,
+   "rationale": "多頭拉回守月線低接",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 77.7（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 77.7,
+     "low": 77.7,
+     "last": 77.7,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|1216|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "1216",
+   "name": "統一",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 77.7,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（7 日）｜外資 5 日 -30,644 張、投信 5 日 +37,327 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 77.7（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 77.7,
+     "low": 77.7,
+     "last": 77.7,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2002|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2002",
+   "name": "中鋼",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 17.75,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 16.65,
+   "stop_loss": 16.0,
+   "target_price": 18.05,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 17.75（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 17.85,
+     "low": 17.75,
+     "last": 17.75,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2002|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2002",
+   "name": "中鋼",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 17.75,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人多空分歧｜外資 5 日 +12,328 張、投信 5 日 -3,543 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 17.75（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 17.85,
+     "low": 17.75,
+     "last": 17.75,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|1519|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "1519",
+   "name": "華城",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 557.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 386.5,
+   "stop_loss": 370.5,
+   "target_price": 482.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 557（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 585.0,
+     "low": 557.0,
+     "last": 557.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|1519|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "1519",
+   "name": "華城",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 557.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "土洋合買｜外資 5 日 +478 張、投信 5 日 +779 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 557（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 585.0,
+     "low": 557.0,
+     "last": 557.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2357|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2357",
+   "name": "華碩",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 807.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 734.0,
+   "stop_loss": 704.0,
+   "target_price": 833.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 807（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 815.0,
+     "low": 807.0,
+     "last": 807.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2357|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2357",
+   "name": "華碩",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 807.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（4 日）｜外資 5 日 +5,351 張、投信 5 日 -5,435 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 807（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 815.0,
+     "low": 807.0,
+     "last": 807.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2891|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2891",
+   "name": "中信金",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 67.7,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 60.8,
+   "stop_loss": 58.4,
+   "target_price": 71.1,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 67.7（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": 68.2,
+     "high": 68.2,
+     "low": 67.7,
+     "last": 67.7,
+     "close": null,
+     "gap_pct": 0.74,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2891|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2891",
+   "name": "中信金",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 67.7,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（4 日）｜外資 5 日 +46,822 張、投信 5 日 -66,014 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 67.7（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": 68.2,
+     "high": 68.2,
+     "low": 67.7,
+     "last": 67.7,
+     "close": null,
+     "gap_pct": 0.74,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|4979|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "4979",
+   "name": "華星光",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 325.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 237.0,
+   "stop_loss": 227.5,
+   "target_price": 322.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 325.5（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 335.0,
+     "low": 325.5,
+     "last": 325.5,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|4979|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "4979",
+   "name": "華星光",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 325.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人多空分歧｜外資 5 日 +2,240 張、投信 5 日 -1,930 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 325.5（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 335.0,
+     "low": 325.5,
+     "last": 325.5,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2379|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 730.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 726.0,
+   "stop_loss": 701.0,
+   "target_price": 782.0,
+   "rationale": "跌破月線回測季線",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 730（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 730.0,
+     "low": 730.0,
+     "last": 730.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2379|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 730.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（5 日）｜外資 5 日 +7,231 張、投信 5 日 -4,832 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 730（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 730.0,
+     "low": 730.0,
+     "last": 730.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2886|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2886",
+   "name": "兆豐金",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 49.85,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 46.55,
+   "stop_loss": 44.65,
+   "target_price": 51.8,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 49.85（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 49.85,
+     "low": 49.7,
+     "last": 49.85,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2886|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2886",
+   "name": "兆豐金",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 49.85,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（8 日）｜外資 5 日 -191,364 張、投信 5 日 +167,020 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 49.85（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 49.85,
+     "low": 49.7,
+     "last": 49.85,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|6187|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "6187",
+   "name": "萬潤",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 838.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 570.0,
+   "stop_loss": 547.0,
+   "target_price": 831.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 838（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 921.0,
+     "low": 838.0,
+     "last": 838.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|6187|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "6187",
+   "name": "萬潤",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 838.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資連買（4 日）｜外資 5 日 +2,076 張、投信 5 日 -1,464 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 838（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 921.0,
+     "low": 838.0,
+     "last": 838.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2330|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2330",
+   "name": "台積電",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 2280.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 1950.0,
+   "stop_loss": 1870.0,
+   "target_price": 2210.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 2280（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 2345.0,
+     "low": 2280.0,
+     "last": 2280.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2330|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2330",
+   "name": "台積電",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 2280.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人多空分歧｜外資 5 日 -51,302 張、投信 5 日 +7,681 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 2280（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 2345.0,
+     "low": 2280.0,
+     "last": 2280.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2454|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2454",
+   "name": "聯發科",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 4160.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 3735.0,
+   "stop_loss": 3620.0,
+   "target_price": 4235.0,
+   "rationale": "強勢整理回測10日線",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4160（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4365.0,
+     "low": 4160.0,
+     "last": 4160.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2454|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2454",
+   "name": "聯發科",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 4160.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（5 日）｜外資 5 日 -2,085 張、投信 5 日 +2,867 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4160（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4365.0,
+     "low": 4160.0,
+     "last": 4160.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3324|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3324",
+   "name": "雙鴻",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 918.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 707.0,
+   "stop_loss": 679.0,
+   "target_price": 1005.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 918（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 950.0,
+     "low": 918.0,
+     "last": 918.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|3324|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3324",
+   "name": "雙鴻",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 918.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人多空分歧｜外資 5 日 +527 張、投信 5 日 -889 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 918（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 950.0,
+     "low": 918.0,
+     "last": 918.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2345|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2345",
+   "name": "智邦",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 1650.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 1450.0,
+   "stop_loss": 1405.0,
+   "target_price": 1715.0,
+   "rationale": "強勢整理回測10日線",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 1650（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 1680.0,
+     "low": 1650.0,
+     "last": 1650.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2345|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2345",
+   "name": "智邦",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 1650.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（5 日）｜外資 5 日 -4,651 張、投信 5 日 +4,837 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 1650（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 1680.0,
+     "low": 1650.0,
+     "last": 1650.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3661|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3661",
+   "name": "世芯-KY",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 4230.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 3680.0,
+   "stop_loss": 3500.0,
+   "target_price": 4345.0,
+   "rationale": "強勢整理回測10日線",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4230（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4450.0,
+     "low": 4230.0,
+     "last": 4230.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|3661|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3661",
+   "name": "世芯-KY",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 4230.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "土洋合買｜外資 5 日 +630 張、投信 5 日 +809 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4230（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4450.0,
+     "low": 4230.0,
+     "last": 4230.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3711|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3711",
+   "name": "日月光投控",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 571.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 446.0,
+   "stop_loss": 428.0,
+   "target_price": 547.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 571（+0.00%）",
+     "開盤跳空 +2.45%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": 585.0,
+     "high": 591.0,
+     "low": 571.0,
+     "last": 571.0,
+     "close": null,
+     "gap_pct": 2.45,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|3711|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3711",
+   "name": "日月光投控",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 571.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（5 日）｜外資 5 日 -18,228 張、投信 5 日 +24,676 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 571（+0.00%）",
+     "開盤跳空 +2.45%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": 585.0,
+     "high": 591.0,
+     "low": 571.0,
+     "last": 571.0,
+     "close": null,
+     "gap_pct": 2.45,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|8299|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "8299",
+   "name": "群聯",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 1830.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 1820.0,
+   "stop_loss": 1765.0,
+   "target_price": 1905.0,
+   "rationale": "跌破月線回測季線",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 1830（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 1900.0,
+     "low": 1830.0,
+     "last": 1830.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|8299|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "8299",
+   "name": "群聯",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 1830.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連買鎖碼（5 日）｜外資 5 日 -5,762 張、投信 5 日 +10,221 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 1830（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 1900.0,
+     "low": 1830.0,
+     "last": 1830.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2408|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2408",
+   "name": "南亞科",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 369.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 252.5,
+   "stop_loss": 242.5,
+   "target_price": 337.5,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 369（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 390.0,
+     "low": 369.0,
+     "last": 369.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|2408|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "2408",
+   "name": "南亞科",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 369.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "土洋合買｜外資 5 日 +31,354 張、投信 5 日 +1,098 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 369（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 390.0,
+     "low": 369.0,
+     "last": 369.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3008|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3008",
+   "name": "大立光",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 4755.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 3365.0,
+   "stop_loss": 3230.0,
+   "target_price": 4535.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4755（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4850.0,
+     "low": 4755.0,
+     "last": 4755.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|3008|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3008",
+   "name": "大立光",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 4755.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人多空分歧｜外資 5 日 -272 張、投信 5 日 +166 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4755（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4850.0,
+     "low": 4755.0,
+     "last": 4755.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3583|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3583",
+   "name": "辛耘",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "standby",
+   "price_at_prediction": 458.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 321.0,
+   "stop_loss": 308.0,
+   "target_price": 439.0,
+   "rationale": "觀望等待底部確認",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 458（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 474.5,
+     "low": 458.0,
+     "last": 458.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chips|3583|standby|2026-12-01 20:17:04",
+   "timestamp": "2026-12-01 20:17:04",
+   "session": "收盤後",
+   "stock_id": "3583",
+   "name": "辛耘",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "source": "standby",
+   "price_at_prediction": 458.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "法人多空分歧｜外資 5 日 +116 張、投信 5 日 -159 張",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 458（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 474.5,
+     "low": 458.0,
+     "last": 458.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|6669|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6669",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1660.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 1565.0,
+   "stop_loss": 1566.25,
+   "target_price": 1810.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +6.0%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|6488|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6488",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 618.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 550.0,
+   "stop_loss": 584.0,
+   "target_price": 688.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +12.3%），未觸發八大法則訊號｜跳空向上缺口、跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|1216|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "1216",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 77.7,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 74.1,
+   "stop_loss": 74.2,
+   "target_price": 82.6,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜墓碑線／長上影線",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 77.7（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 77.7,
+     "low": 77.7,
+     "last": 77.7,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|8046|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "8046",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 792.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 569.0,
+   "stop_loss": 569.0,
+   "target_price": 1100.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -5.3%），未觸發八大法則訊號｜長黑吞噬",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3008|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3008",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 4755.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 4530.0,
+   "stop_loss": 4534.0,
+   "target_price": 5560.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +4.9%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4755（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4850.0,
+     "low": 4755.0,
+     "last": 4755.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2368|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2368",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 989.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 909.0,
+   "stop_loss": 909.85,
+   "target_price": 1085.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +8.7%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|1560|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "1560",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 760.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 667.0,
+   "stop_loss": 648.0,
+   "target_price": 804.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +13.9%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|8299|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "8299",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1830.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 1585.0,
+   "stop_loss": 1815.0,
+   "target_price": 1905.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +15.3%），未觸發八大法則訊號｜跳空向上缺口、烏雲罩頂",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 1830（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 1900.0,
+     "low": 1830.0,
+     "last": 1830.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2395|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2395",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 618.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 584.0,
+   "stop_loss": 584.4,
+   "target_price": 650.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +5.7%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2615|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2615",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 101.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 91.4,
+   "stop_loss": 91.4,
+   "target_price": 119.0,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜位於月線之下（乖離 -3.6%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3231|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3231",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 167.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 163.0,
+   "stop_loss": 163.35,
+   "target_price": 181.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +2.2%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3443|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3443",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 6150.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 4855.0,
+   "stop_loss": 5895.0,
+   "target_price": 8645.0,
+   "rationale": "盤整趨勢｜四線空頭排列（5<10<20<60）｜位於月線之下（乖離 -4.5%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2345|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2345",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1650.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 1455.0,
+   "stop_loss": 1458.75,
+   "target_price": 1715.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑧正乖離過大（13.1%）｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 1650（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 1680.0,
+     "low": 1650.0,
+     "last": 1650.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|1503|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "1503",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 169.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 163.5,
+   "stop_loss": 163.72,
+   "target_price": 179.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +3.2%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2327|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2327",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 387.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 370.0,
+   "stop_loss": 370.32,
+   "target_price": 468.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +4.5%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|4979|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "4979",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 325.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 321.5,
+   "stop_loss": 306.0,
+   "target_price": 410.5,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 325.5（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 335.0,
+     "low": 325.5,
+     "last": 325.5,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2449|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2449",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 200.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 197.0,
+   "stop_loss": 197.15,
+   "target_price": 256.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|6223|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6223",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 4750.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 4095.0,
+   "stop_loss": 4750.0,
+   "target_price": 5100.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +15.9%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2881|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2881",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 140.5,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 125.0,
+   "stop_loss": 125.0,
+   "target_price": 163.5,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜位於月線之下（乖離 -4.6%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|3017|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3017",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 2900.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 2670.0,
+   "stop_loss": 2674.25,
+   "target_price": 3060.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +8.4%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2886|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2886",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 49.85,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 47.0,
+   "stop_loss": 47.05,
+   "target_price": 56.5,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -4.6%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 49.85（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 49.85,
+     "low": 49.7,
+     "last": 49.85,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3583|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3583",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 458.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 438.5,
+   "stop_loss": 419.0,
+   "target_price": 526.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +4.4%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 458（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 474.5,
+     "low": 458.0,
+     "last": 458.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3037|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3037",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 781.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 705.0,
+   "stop_loss": 743.0,
+   "target_price": 916.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +10.7%），未觸發八大法則訊號｜跳空向上缺口、跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2303|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2303",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 94.8,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 94.2,
+   "stop_loss": 94.21,
+   "target_price": 107.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|6442|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6442",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1140.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 1030.0,
+   "stop_loss": 1085.0,
+   "target_price": 1215.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +10.3%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|6187|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "6187",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 838.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 830.0,
+   "stop_loss": 790.0,
+   "target_price": 1085.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 838（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 921.0,
+     "low": 838.0,
+     "last": 838.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3661|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3661",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 4230.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 3570.0,
+   "stop_loss": 4150.0,
+   "target_price": 4345.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑧正乖離過大（18.4%）｜跳空向上缺口、跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4230（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4450.0,
+     "low": 4230.0,
+     "last": 4230.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3131|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3131",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1720.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 1550.0,
+   "stop_loss": 1640.0,
+   "target_price": 1830.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +10.7%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2408|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2408",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 369.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 337.0,
+   "stop_loss": 355.5,
+   "target_price": 417.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +9.4%），未觸發八大法則訊號｜跳空向上缺口、跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 369（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 390.0,
+     "low": 369.0,
+     "last": 369.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3034|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3034",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 450.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 406.0,
+   "stop_loss": 406.0,
+   "target_price": 560.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2330|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2330",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 2280.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 2205.0,
+   "stop_loss": 2205.0,
+   "target_price": 2395.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +3.2%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 2280（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 2345.0,
+     "low": 2280.0,
+     "last": 2280.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2882|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2882",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 104.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 91.5,
+   "stop_loss": 91.5,
+   "target_price": 115.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -2.6%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2002|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2002",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 17.75,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 16.85,
+   "stop_loss": 16.85,
+   "target_price": 19.75,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑤跌破賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 17.75（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 17.85,
+     "low": 17.75,
+     "last": 17.75,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2454|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2454",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 4160.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 3780.0,
+   "stop_loss": 3805.0,
+   "target_price": 4235.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +10.0%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 4160（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 4365.0,
+     "low": 4160.0,
+     "last": 4160.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3324|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3324",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 918.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 715.0,
+   "stop_loss": 715.0,
+   "target_price": 1340.0,
+   "rationale": "盤整趨勢｜四線空頭排列（5<10<20<60）｜位於月線之下（乖離 -8.2%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 918（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 950.0,
+     "low": 918.0,
+     "last": 918.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2382|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2382",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 276.5,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 247.5,
+   "stop_loss": 247.5,
+   "target_price": 314.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|5274|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "5274",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 11190.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 10605.0,
+   "stop_loss": 10870.0,
+   "target_price": 14975.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +5.5%），未觸發八大法則訊號｜跳空向上缺口、跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2344|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2344",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 122.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 115.0,
+   "stop_loss": 115.0,
+   "target_price": 148.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +5.9%），未觸發八大法則訊號｜跳空向上缺口、跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2609|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2609",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 56.6,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 52.0,
+   "stop_loss": 52.1,
+   "target_price": 63.5,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜葛蘭碧⑥反彈不過賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2891|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2891",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 67.7,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 61.5,
+   "stop_loss": 61.5,
+   "target_price": 80.6,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -6.1%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 67.7（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": 68.2,
+     "high": 68.2,
+     "low": 67.7,
+     "last": 67.7,
+     "close": null,
+     "gap_pct": 0.74,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3450|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3450",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 321.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 317.0,
+   "stop_loss": 317.02,
+   "target_price": 389.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2603|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2603",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 254.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 252.0,
+   "stop_loss": 248.0,
+   "target_price": 269.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜長紅吞噬",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 254（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 254.0,
+     "low": 253.0,
+     "last": 254.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2308|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2308",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 1165.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 1120.0,
+   "stop_loss": 1150.0,
+   "target_price": 1335.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +3.8%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2379|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2379",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 730.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 724.0,
+   "stop_loss": 724.75,
+   "target_price": 782.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜烏雲罩頂",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 730（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 730.0,
+     "low": 730.0,
+     "last": 730.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2884|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2884",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 39.15,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 37.5,
+   "stop_loss": 37.5,
+   "target_price": 49.3,
+   "rationale": "空頭趨勢｜四線空頭排列（5<10<20<60）｜葛蘭碧④負乖離過大（-10.5%）｜烏雲罩頂、長黑吞噬",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|2357|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2357",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 807.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 742.0,
+   "stop_loss": 742.0,
+   "target_price": 915.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 807（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 815.0,
+     "low": 807.0,
+     "last": 807.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3711|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3711",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 571.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 546.0,
+   "stop_loss": 539.0,
+   "target_price": 641.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +4.5%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 571（+0.00%）",
+     "開盤跳空 +2.45%"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": 585.0,
+     "high": 591.0,
+     "low": 571.0,
+     "last": 571.0,
+     "close": null,
+     "gap_pct": 2.45,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|2317|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "2317",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 226.5,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 226.0,
+   "stop_loss": 226.03,
+   "target_price": 247.5,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜近 3 日無關鍵轉折 K",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "kline|1519|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "1519",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 557.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": 481.5,
+   "stop_loss": 547.0,
+   "target_price": 569.0,
+   "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +15.6%），未觸發八大法則訊號｜跳空向上缺口、跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 557（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 585.0,
+     "low": 557.0,
+     "last": 557.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "kline|3529|zhu_auto|2026-12-01 14:00:00",
+   "timestamp": "2026-12-01 14:00:00",
+   "session": "收盤後",
+   "stock_id": "3529",
+   "name": null,
+   "member": "kline",
+   "member_name": "K線技術人",
+   "source": "zhu_auto",
+   "price_at_prediction": 2255.0,
+   "stance": "看空",
+   "action": "減碼",
+   "buy_zone": 2065.0,
+   "stop_loss": 2155.0,
+   "target_price": 2425.0,
+   "rationale": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +9.1%），未觸發八大法則訊號｜跳空向上缺口",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "maga|TAIEX|premarket|2026-12-02 07:43:33",
+   "timestamp": "2026-12-02 07:43:33",
+   "session": "開盤前",
+   "stock_id": "TAIEX",
+   "name": "加權指數",
+   "member": "maga",
+   "member_name": "川大帝MAGA",
+   "source": "premarket",
+   "price_at_prediction": 41119.55,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "費半 +4.71%、TSM 溢價 9.18%",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "chairman|TAIEX|premarket|2026-12-02 07:43:33",
+   "timestamp": "2026-12-02 07:43:33",
+   "session": "開盤前",
+   "stock_id": "TAIEX",
+   "name": "加權指數",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "premarket",
+   "price_at_prediction": 41119.55,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "台股下一交易日預計開高跳空，關鍵點位看月線40,583支撐與前高42,291突破力度。",
+   "target_date": "2026-12-02",
+   "status": "OPEN",
+   "grade": null
+  },
+  {
+   "id": "chairman|2002|sim_committee|2026-12-02 09:02:37",
+   "timestamp": "2026-12-02 09:02:37",
+   "session": "盤中",
+   "stock_id": "2002",
+   "name": null,
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 17.75,
+   "stance": "看空",
+   "action": "停損",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "系統風控：現價 17.75 ≤ 停損 17.75",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 17.75（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 17.85,
+     "low": 17.75,
+     "last": 17.75,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2603|sim_committee|2026-12-02 09:02:37",
+   "timestamp": "2026-12-02 09:02:37",
+   "session": "盤中",
+   "stock_id": "2603",
+   "name": "長榮",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 254.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "外資大舉買超籌碼轉佳，技術面站穩均線，未達+15%停利點且未破停損，續抱衝刺獲利。",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 254（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 254.0,
+     "low": 253.0,
+     "last": 254.0,
+     "close": null,
+     "gap_pct": null,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1216|sim_committee|2026-12-02 09:02:37",
+   "timestamp": "2026-12-02 09:02:37",
+   "session": "盤中",
+   "stock_id": "1216",
+   "name": "統一",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 77.7,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "投信連續7日買超鎖碼，均線糾結打底，風險報酬比符合標準，續抱等待攻擊。",
+   "target_date": "2026-12-02",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 77.7（+0.00%）"
+    ],
+    "graded_at": "2026-12-02 09:02:37",
+    "actual": {
+     "date": "2026-12-02",
+     "open": null,
+     "high": 77.7,
+     "low": 77.7,
+     "last": 77.7,
+     "close": null,
+     "gap_pct": null,
      "open_below_vwap": false,
      "close_at_low": false,
      "foreign_net": null,
@@ -96057,13 +101796,13 @@
  "member_stats": {
   "news": {
    "name": "新聞達人",
-   "total": 37,
-   "correct": 11,
+   "total": 38,
+   "correct": 12,
    "deviated": 12,
    "wrong": 14,
-   "accuracy_pct": 29.7,
+   "accuracy_pct": 31.6,
    "recent10_pct": 40.0,
-   "last_result": "DEVIATED",
+   "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "TAIEX",
     "date": "2026-11-26",
@@ -96102,8 +101841,8 @@
   },
   "chairman": {
    "name": "巴董事長",
-   "total": 533,
-   "correct": 286,
+   "total": 534,
+   "correct": 287,
    "deviated": 227,
    "wrong": 20,
    "accuracy_pct": 53.7,
@@ -96117,12 +101856,12 @@
   },
   "maga": {
    "name": "川大帝MAGA",
-   "total": 33,
-   "correct": 16,
+   "total": 34,
+   "correct": 17,
    "deviated": 10,
    "wrong": 7,
-   "accuracy_pct": 48.5,
-   "recent10_pct": 30.0,
+   "accuracy_pct": 50.0,
+   "recent10_pct": 40.0,
    "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "TAIEX",
@@ -96131,5 +101870,5 @@
    }
   }
  },
- "updated_at": "2026-12-01 12:15:40"
+ "updated_at": "2026-12-02 09:02:37"
 }
