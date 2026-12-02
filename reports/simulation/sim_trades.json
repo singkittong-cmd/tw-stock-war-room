@@ -910,5 +910,29 @@
     "target_price": 2040.0,
     "team_discussion": "川大帝與籌碼王強烈看多，K線技術人提醒空頭趨勢需嚴守停損。",
     "buffett_verdict": "費半記憶體族群強彈，投信連買 5 日鎖碼，技術面出現跳空缺口轉折。符合風報比要求，首筆買進 100 股測試。｜停損 1765.0｜目標 2040.0｜風報比 26.5"
+  },
+  {
+    "trade_id": "T0039",
+    "timestamp": "2026-12-02 11:55:48",
+    "stock_id": "1216",
+    "name": "統一",
+    "action": "EXIT_STOP",
+    "price": 75.8,
+    "shares": 1000,
+    "gross_amount": 75800,
+    "board_shares": 1000,
+    "board_price": 75.8,
+    "odd_shares": 0,
+    "odd_price": null,
+    "odd_price_source": null,
+    "price_note": "【整張價 $75.8】×1,000 股",
+    "fee_and_tax": 291,
+    "net_amount": 75509,
+    "realized_pnl": -2157,
+    "cash_after": 812034,
+    "stop_loss": 74.2,
+    "target_price": 82.7,
+    "team_discussion": "K線技術人與籌碼王對統一後市分歧，但技術面轉空為共識。",
+    "buffett_verdict": "現價 75.9 已接近監控表停損價 74.2，且 K 線出現長黑吞噬並跌破月線，技術面轉弱，依鐵律執行停損以保護資金。｜停損 None｜目標 None"
   }
 ]
