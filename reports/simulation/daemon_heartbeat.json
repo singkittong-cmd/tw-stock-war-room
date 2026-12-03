@@ -4,38 +4,39 @@
   "host": "streamlit_cloud",
   "autopilot_mode": "cloud_master",
   "started_at": "2026-11-30 12:31:53",
-  "date": "2026-12-02",
-  "scans_today": 631,
-  "triggers_today": 29,
-  "meetings_today": 29,
-  "trades_today": 5,
+  "date": "2026-12-03",
+  "scans_today": 56,
+  "triggers_today": 4,
+  "meetings_today": 4,
+  "trades_today": 1,
   "cooldowns": {
-    "2002": "2026-12-02 09:02:20",
-    "8299": "2026-12-02 11:08:29",
-    "1216": "2026-12-02 11:02:28"
+    "2379": "2026-12-03 09:14:23",
+    "8299": "2026-12-03 09:20:54"
   },
-  "patrol_slot_done": 8,
+  "patrol_slot_done": 0,
   "daily_close_settled_date": "2026-11-24",
   "last_trigger": {
-    "at": "2026-12-02 11:55:11",
+    "at": "2026-12-03 09:20:54",
     "items": [
       {
-        "type": "PATROL",
-        "stock_id": null,
-        "text": "11:55 定時巡檢盤面強勢突破機會",
-        "label": "🕒 定時巡檢"
+        "type": "STOP",
+        "stock_id": "8299",
+        "text": "現價 1765 ≤ 停損 1765",
+        "label": "🚨 觸及停損價"
       }
     ]
   },
   "last_meeting": {
-    "at": "2026-12-02 11:55:11",
-    "trigger": "🕒 定時巡檢",
+    "at": "2026-12-03 09:20:54",
+    "trigger": "🚨 觸及停損價 8299",
     "executed": 1,
-    "rejected": 1,
+    "rejected": 0,
     "engine": "gemini",
-    "total_equity": 991034,
-    "errors": [],
-    "elapsed_sec": 36.3
+    "total_equity": 986360,
+    "errors": [
+      "零股報價：零股 MIS 暫停使用（連線失敗冷卻中）：ConnectTimeout: HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Max retries exceeded with url: /stock/api/getStockInfo.jsp?ex_ch=tse_2603.tw%7Ctse_1216.tw%7Ctse_2002.tw%7Ctse_1519.tw%7Ctse_2357"
+    ],
+    "elapsed_sec": 266.7
   },
   "last_settlement": {
     "date": "2026-11-24",
@@ -59,23 +60,23 @@
     "latency_sec": 1.18
   },
   "last_sync": {
-    "at": "2026-12-02 11:35:43",
+    "at": "2026-12-02 11:56:08",
     "what": "成交後寫回帳本",
     "ok": true,
-    "detail": "d24e560"
+    "detail": "6291b01"
   },
   "last_error": null,
-  "last_heartbeat": "2026-12-02 11:55:49",
+  "last_heartbeat": "2026-12-03 09:25:30",
   "phase": "TRADING",
   "status": "⚡ TRADING (盤中背景自動盯盤中，每 15 秒更新報價並檢查進出場，一路跑到 13:30 收盤)",
   "auto_trade_enabled": true,
   "provider": "gemini",
-  "next_open": "2026-12-03 09:00:00",
-  "prefetch_done": "streamlit_cloud|2026-12-02",
-  "last_tick_at": "2026-12-02 11:55:11",
-  "last_tick_elapsed_sec": 1.44,
+  "next_open": "2026-12-04 09:00:00",
+  "prefetch_done": "streamlit_cloud|2026-12-03",
+  "last_tick_at": "2026-12-03 09:20:54",
+  "last_tick_elapsed_sec": 9.86,
   "last_scan_errors": [],
-  "total_equity": 990925,
-  "holdings_count": 2,
+  "total_equity": 991034,
+  "holdings_count": 1,
   "quote_delay": null
 }

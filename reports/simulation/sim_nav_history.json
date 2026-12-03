@@ -153,10 +153,18 @@
   },
   {
     "date": "2026-12-02",
-    "timestamp": "2026-12-02 11:55:48",
-    "total_equity": 991034,
+    "timestamp": "2026-12-02 13:30:25",
+    "total_equity": 990034,
     "cash": 812034,
-    "market_value": 179000,
-    "return_pct": -0.9
+    "market_value": 178000,
+    "return_pct": -1.0
+  },
+  {
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03 09:21:05",
+    "total_equity": 986360,
+    "cash": 986360,
+    "market_value": 0,
+    "return_pct": -1.36
   }
 ]
