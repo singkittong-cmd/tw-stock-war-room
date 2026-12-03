@@ -4,12 +4,12 @@
   "initial_capital": 1000000,
   "target_return_low_pct": 10.0,
   "target_return_high_pct": 20.0,
-  "cash_balance": 804256,
+  "cash_balance": 681692,
   "realized_pnl": -13640,
-  "unrealized_pnl": 2931,
-  "market_value": 185750,
-  "total_equity": 990006,
-  "total_return_pct": -1.0,
+  "unrealized_pnl": 2357,
+  "market_value": 308210,
+  "total_equity": 989902,
+  "total_return_pct": -1.01,
   "holdings": [
     {
       "stock_id": "2408",
@@ -29,10 +29,26 @@
       "change_pct": 2.38,
       "vwap": 359.65,
       "odd_price_source": "零股成交價"
+    },
+    {
+      "stock_id": "1216",
+      "name": "統一",
+      "shares": 1600,
+      "avg_cost": 76.6025,
+      "cost_total": 122564,
+      "entry_date": "2026-12-03",
+      "current_price": 76.5,
+      "odd_price": 76.6,
+      "stop_loss": 74.2,
+      "target_price": 82.6,
+      "buffett_thesis": "投信連買 8 日鎖碼，股價位於建議買進區間，風報比 1.27 雖略低但作為防禦性配置，符合最低建倉下限約 12 萬元規定。",
+      "market_value": 122460,
+      "unrealized_pnl": -574,
+      "unrealized_pct": -0.47
     }
   ],
   "status_note": "🟢 模擬室盤中交易運作中",
-  "updated_at": "2026-12-03 11:55:35",
-  "last_trade_timestamp": "2026-12-03 11:55:35",
-  "last_trade_id": "T0042"
+  "updated_at": "2026-12-03 11:56:13",
+  "last_trade_timestamp": "2026-12-03 11:56:13",
+  "last_trade_id": "T0043"
 }
