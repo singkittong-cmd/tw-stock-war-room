@@ -4,15 +4,32 @@
   "initial_capital": 1000000,
   "target_return_low_pct": 10.0,
   "target_return_high_pct": 20.0,
-  "cash_balance": 986360,
+  "cash_balance": 841437,
   "realized_pnl": -13640,
-  "unrealized_pnl": 0,
-  "market_value": 0,
-  "total_equity": 986360,
-  "total_return_pct": -1.36,
-  "holdings": [],
+  "unrealized_pnl": -680,
+  "market_value": 144800,
+  "total_equity": 986237,
+  "total_return_pct": -1.38,
+  "holdings": [
+    {
+      "stock_id": "2408",
+      "name": "南亞科",
+      "shares": 400,
+      "avg_cost": 362.3075,
+      "cost_total": 144923,
+      "entry_date": "2026-12-03",
+      "current_price": 357.0,
+      "odd_price": 362.0,
+      "stop_loss": 355.5,
+      "target_price": 385.0,
+      "buffett_thesis": "美股記憶體大漲帶動，外資急翻且融資大退，籌碼由散戶流向法人。技術面出現跳空缺口與轉折，風報比達 2.22 符規。考量大盤空頭，先以 14.3 萬試探建倉。",
+      "market_value": 144800,
+      "unrealized_pnl": -680,
+      "unrealized_pct": -0.47
+    }
+  ],
   "status_note": "🟢 模擬室盤中交易運作中",
-  "updated_at": "2026-12-03 09:21:05",
-  "last_trade_timestamp": "2026-12-03 09:21:05",
-  "last_trade_id": "T0040"
+  "updated_at": "2026-12-03 09:55:53",
+  "last_trade_timestamp": "2026-12-03 09:55:53",
+  "last_trade_id": "T0041"
 }
