@@ -23,8 +23,8 @@
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費半指數重挫 2.59%",
-      "point": "SOX 跌破關鍵水位，將直接壓抑台股半導體權值股表現。",
+      "title": "費城半導體指數重挫 2.59%",
+      "point": "SOX 跌破關鍵水位，將直接壓抑台股半導體權值股與大盤反彈力道。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
@@ -32,8 +32,8 @@
     },
     {
       "ref": "Q2",
-      "title": "台積電 ADR 跌 2.04%",
-      "point": "溢價縮減至 5.10%，對台股 2330 形成開盤補跌壓力。",
+      "title": "台積電 ADR 跌 2.04% 溢價縮至 5.10%",
+      "point": "溢價空間收斂且 ADR 走跌，台積電(2330)開盤面臨沉重貼現壓力。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
@@ -41,53 +41,53 @@
     },
     {
       "ref": "Q3",
-      "title": "輝達收跌 3.16%",
-      "point": "AI 龍頭領跌，傳導至台股 AI 伺服器供應鏈如 2382、2317 走勢。",
+      "title": "輝達(NVDA) 跌 3.16% 領跌 AI 族群",
+      "point": "核心 AI 龍頭走弱，台股 AI 伺服器供應鏈如緯穎(6669)、廣達(2382)承壓。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-03 05:00"
     },
     {
-      "ref": "N9",
-      "title": "輝達法務長證詞與執行長矛盾",
-      "point": "國會質疑出口管制合規性，增加 AI 產業政策不確定性風險。",
-      "tag": "利空",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9mTVJaWEQ5b2ItdGN3YVJvVXJxUFNzc0dtTzJsMWc0NHRaRUdQRF95Vm1nU2JfeEJPZzZ4c3YxclpmOXMzb0pLb3E3clVsblA0ZGNvbWdMcGt1MThIOXNOZVV2b19ENUV4R0kxWVkzVVFPS0tzSjBsNXVWTFdyNHRRbnY4aWc?oc=5",
-      "source": "The Guardian",
-      "pub_date": "2026-12-03 11:50"
-    },
-    {
       "ref": "N1",
-      "title": "共和黨對輝達國家安全疑慮未消",
-      "point": "地緣政治壓力升級，恐影響高階晶片後續出貨預期。",
+      "title": "輝達法務長未解決國安疑慮",
+      "point": "監管風險升溫導致機構部位鬆動，影響台股 AI 族群持股信心。",
       "tag": "利空",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmlkZks3dzJSWGV2SzJOV0I0ZTdmZFFuN3U0Z3VEN2laV2RPMUJFSzR3cmVXaG1Yd181Zk9Jd0tsMm5KUUQ3Y2dHdFBFS1R0a2FkOUF1OFZSTlN6SmQxNmZzb2RRY2FwUjNRTVNuU1ZsMkR3cDVHRklSV2gyY2MwYmgyMjd4cDljdHRSdWkwNTdETEVNNEduV3AxZE1DUDI5SzZjSDRFQ1RhTWRZY1c3OTZId09aVWo0MDdpQk5kby1sRWRfSmJFRzUzSVA3MzdObFBrZQ?oc=5",
       "source": "The Washington Post",
-      "pub_date": "2026-12-03 12:44"
+      "pub_date": "2026-12-03 13:30"
     },
     {
-      "ref": "N7",
-      "title": "黃仁勳面臨參議院聽證會",
-      "point": "市場處於觀望期，機構部位在聽證會前出現避險性減碼。",
+      "ref": "N10",
+      "title": "美議員指輝達法務長證詞與黃仁勳矛盾",
+      "point": "誠信與監管不確定性增加，恐引發 AI 概念股估值修正。",
       "tag": "利空",
-      "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 11:53"
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9mTVJaWEQ5b2ItdGN3YVJvVXJxUFNzc0dtTzJsMWc0NHRaRUdQRF95Vm1nU2JfeEJPZzZ4c3YxclpmOXMzb0pLb3E3clVsblA0ZGNvbWdMcGt1MThIOXNOZVV2b19ENUV4R0kxWVkzVVFPS0tzSjBsNXVWTFdyNHRRbnY4aWc?oc=5",
+      "source": "The Guardian",
+      "pub_date": "2026-12-03 12:45"
     },
     {
       "ref": "Q7",
-      "title": "美光收跌 1.65%",
-      "point": "記憶體板塊疲軟，拖累台股 2408、3037 等相關族群。",
+      "title": "美光(MU) 跌 1.65% 記憶體疲軟",
+      "point": "美光走跌將傳導至台股記憶體族群如南亞科(2408)、華邦電(2344)。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-03 05:00"
     },
     {
+      "ref": "N4",
+      "title": "分析師看好 NVDA 與 GOOG 驅動 75% AI 記憶體需求",
+      "point": "雖有長期需求支撐，但短期受制於美光(MU)股價修正，對台股記憶體中性偏多。",
+      "tag": "中性",
+      "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-03 13:14"
+    },
+    {
       "ref": "Q11",
-      "title": "Vertiv 逆勢微漲 0.16%",
-      "point": "散熱與電力基礎設施需求仍具韌性，利於台股 3017、3324 支撐。",
+      "title": "Vertiv(VRT) 逆勢微漲 0.16%",
+      "point": "散熱與電力基礎設施需求仍韌，利於台股散熱族群如雙鴻(3324)、奇鋐(3017)。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
@@ -95,23 +95,23 @@
     },
     {
       "ref": "Q10",
-      "title": "應材重挫 4.15%",
-      "point": "設備股賣壓沉重，對台股半導體設備商 3131、3680 產生負面連動。",
+      "title": "應材(AMAT) 重挫 4.15%",
+      "point": "半導體設備大廠重挫，對台股設備股如弘塑(3131)、家登(3680)有負面連動。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/AMAT",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-03 05:00"
     },
     {
-      "ref": "Q4",
-      "title": "超微收跌 1.28%",
-      "point": "非輝達陣營 AI 晶片同樣受壓，整體板塊估值面臨修正。",
+      "ref": "N7",
+      "title": "美元創 20 個月新高",
+      "point": "強勢美元引發外資匯出壓力，對台股權值股形成資金面利空。",
       "tag": "利空",
-      "url": "https://finance.yahoo.com/quote/AMD",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 05:00"
+      "pub_date": "2026-12-03 13:04"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-03 12:51:33"
+  "us_top10_updated_at": "2026-12-03 13:33:22"
 }

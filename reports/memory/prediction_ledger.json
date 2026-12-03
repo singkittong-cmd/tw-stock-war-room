@@ -30463,7 +30463,24 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "預計向下跳空開盤，回測 41000 點整數關卡，若失守則看 MA20 支撐 40582 點。"
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-03 13:33:54",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-03 13:33:54",
+      "target_date": "2026-12-04",
+      "price_at": 42043.33984375,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "分歧震盪：台股回測年線後強彈，權值股撐盤但須留意美債實質利率與黃仁勳國會聽證之出口管制風險。"
     }
   ],
-  "updated_at": "2026-12-03 12:51:33"
+  "updated_at": "2026-12-03 13:33:54"
 }
