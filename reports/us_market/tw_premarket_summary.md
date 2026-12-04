@@ -1,29 +1,29 @@
-# 🌅 今日台股盤前總結與當日走勢預判（2026-12-03）
+# 🌅 今日台股盤前總結與當日走勢預判（2026-12-04）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-昨日看空卻遇反彈，係因低檔乖離過大引發技術性回補，未來應待收盤確認訊號，避免在乖離率過高時追空。
+歷史覆盤顯示昨日看空後反漲 1.92%，係因低檔乖離過大時盲目看空，本次汲取教訓，空方訊號必須待收盤確認且不追空。
 
 ## 🦅 美股收盤後 TOP 10
-1. `[2026-12-03 06:15]` **費城半導體指數重挫 2.59%**（利空）— SOX 跌破關鍵水位，將直接壓抑台股半導體權值股與大盤反彈力道。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
-2. `[2026-12-03 05:00]` **台積電 ADR 跌 2.04% 溢價縮至 5.10%**（利空）— 溢價空間收斂且 ADR 走跌，台積電(2330)開盤面臨沉重貼現壓力。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
-3. `[2026-12-03 05:00]` **輝達(NVDA) 跌 3.16% 領跌 AI 族群**（利空）— 核心 AI 龍頭走弱，台股 AI 伺服器供應鏈如緯穎(6669)、廣達(2382)承壓。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
-4. `[2026-12-03 13:30]` **輝達法務長未解決國安疑慮**（利空）— 監管風險升溫導致機構部位鬆動，影響台股 AI 族群持股信心。 [🔗 來源：The Washington Post](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmlkZks3dzJSWGV2SzJOV0I0ZTdmZFFuN3U0Z3VEN2laV2RPMUJFSzR3cmVXaG1Yd181Zk9Jd0tsMm5KUUQ3Y2dHdFBFS1R0a2FkOUF1OFZSTlN6SmQxNmZzb2RRY2FwUjNRTVNuU1ZsMkR3cDVHRklSV2gyY2MwYmgyMjd4cDljdHRSdWkwNTdETEVNNEduV3AxZE1DUDI5SzZjSDRFQ1RhTWRZY1c3OTZId09aVWo0MDdpQk5kby1sRWRfSmJFRzUzSVA3MzdObFBrZQ?oc=5)
-5. `[2026-12-03 12:45]` **美議員指輝達法務長證詞與黃仁勳矛盾**（利空）— 誠信與監管不確定性增加，恐引發 AI 概念股估值修正。 [🔗 來源：The Guardian](https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9mTVJaWEQ5b2ItdGN3YVJvVXJxUFNzc0dtTzJsMWc0NHRaRUdQRF95Vm1nU2JfeEJPZzZ4c3YxclpmOXMzb0pLb3E3clVsblA0ZGNvbWdMcGt1MThIOXNOZVV2b19ENUV4R0kxWVkzVVFPS0tzSjBsNXVWTFdyNHRRbnY4aWc?oc=5)
-6. `[2026-12-03 05:00]` **美光(MU) 跌 1.65% 記憶體疲軟**（利空）— 美光走跌將傳導至台股記憶體族群如南亞科(2408)、華邦電(2344)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
-7. `[2026-12-03 13:14]` **分析師看好 NVDA 與 GOOG 驅動 75% AI 記憶體需求**（中性）— 雖有長期需求支撐，但短期受制於美光(MU)股價修正，對台股記憶體中性偏多。 [🔗 來源：Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss)
-8. `[2026-12-03 05:00]` **Vertiv(VRT) 逆勢微漲 0.16%**（利多）— 散熱與電力基礎設施需求仍韌，利於台股散熱族群如雙鴻(3324)、奇鋐(3017)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
-9. `[2026-12-03 05:00]` **應材(AMAT) 重挫 4.15%**（利空）— 半導體設備大廠重挫，對台股設備股如弘塑(3131)、家登(3680)有負面連動。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMAT)
-10. `[2026-12-03 13:04]` **美元創 20 個月新高**（利空）— 強勢美元引發外資匯出壓力，對台股權值股形成資金面利空。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html?.tsrc=rss)
+1. `[2026-12-04 06:15]` **費城半導體指數大漲 3.90% 報 10,002.29 點**（利多）— 費半暴漲攻克萬點大關，帶動台股半導體供應鏈與電子權值股開高走勢 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
+2. `[2026-12-04 05:00]` **台積電 ADR 上漲 1.47% 換算台股溢價 7.03%**（利多）— 溢價空間維持高檔，直接提振台積電(2330)開盤表現並支撐大盤指數 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
+3. `[2026-12-04 05:00]` **輝達微跌 0.76% 收 150.57 美元**（利空）— 聽證會干擾短期股價整理，壓制台股輝達概念股與 AI 伺服器組裝短期動能 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
+4. `[2026-12-04 05:00]` **美光強勢大漲 5.78% 收 761.10 美元**（利多）— 記憶體產業市況復甦且資金追捧，正面傳導至台股記憶體與矽晶圓族群 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
+5. `[2026-12-04 05:00]` **Vertiv 上揚 1.27% 收 205.54 美元**（利多）— 水冷散熱需求持續強勁，拉動台股水冷散熱與機殼組件相關供應鏈 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
+6. `[2026-12-04 05:00]` **超微強彈 7.14% 收 490.43 美元**（利多）— AI 晶片追趕話題升溫，帶動台股受益的晶圓代工與先進封裝供應鏈 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
+7. `[2026-12-04 05:00]` **艾司摩爾大漲 4.33% 收 1,368.22 美元**（利多）— 半導體設備投資展望正面，傳導至台股半導體設備與再生晶圓及耗材族群 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/ASML)
+8. `[2026-12-04 09:30]` **黃仁勳參議院聽證會受質詢細節曝光**（中性）— 政壇監管壓力增強但基本營運未受實質打擊，AI族群市場情緒短暫震盪 [🔗 來源：The New York Times](https://news.google.com/rss/articles/CBMigwFBVV95cUxNalZ6VWpwUm9vdWFOTjhYYTRzTFlFWEpubWczWmhJWnRIcXBsRUJKTDFacWpROHhxOGFIdkRzampST1N3QzFZTUJlQ3ZSblFLeU9MdU5DUzlhMjgxT2ZGQ05WSXZUWWNXdmx5OTBoLW1oYkNoTWJvTkxjblJjY3ByN2ZHcw?oc=5)
+9. `[2026-12-04 09:22]` **黃仁勳度過國會考驗但未來政策風險仍存**（中性）— 政治不確定性尚未完全消除，市場轉向關注實質營收 Guidance 與 CapEx 表現 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/technology/articles/nvidias-huang-looks-set-survive-012205586.html?.tsrc=rss)
+10. `[2026-12-04 09:06]` **川普政府對輝達態度為短期市場關注焦點**（中性）— 美中晶片管制政策為機構評估不對稱風報比關鍵，影響台股AI族群中期評價 [🔗 來源：The Washington Post](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5)
 
 ## 美股驅動因素
-- 輝達法務長證詞引發國會對其出口合規性的強烈質疑，機構預期差轉向負面，導致 AI 擁擠部位出現獲利了結。
-- 半導體設備大廠 AMAT 領跌，反映市場對未來 CapEx 支出與出口限制擴大的擔憂，SOX 指數技術面轉弱。
-- 黃仁勳聽證會前的政治風險溢價上升，市場在利空出盡前採取防禦性配置，資金流向相對穩健的基礎設施股 VRT。
+- 費半強勢衝破萬點大關與美光及AMD暴漲帶動半導體設備與記憶體板塊共振，半導體整體權重部位獲得機構法人買盤加碼。
+- 輝達執行長聽證會政治風險已部分 Priced-in，雖短期股價小幅回檔，但並未引發系統性賣壓，AI 資本支出（CapEx）長期趨勢仍未改變。
+- 台積電 ADR 溢價率高達 7.03%，反映美股機構投資人對台積電先進製程龍頭地位的樂觀預期差，提供台股下檔強勁支撐。
 
 ## 台股大盤預判
-預計向下跳空開盤，回測 41000 點整數關卡，若失守則看 MA20 支撐 40582 點。
+台股下一交易日預判開高後區間震盪。關鍵支撐點位 41,500 元，壓力點位 42,600 元。
 
 ## 開盤策略
-開盤首筆買進量減半，嚴格執行跌破月線停損，暫不摸底，待聽證會消息明朗。
+開盤若跳空開高不追高，觀察乖離率與量能；若遇拉回至 41,500 元支撐不破，可就風報比優良之半導體與設備族群採分批布局。
 
-> 由川大帝MAGA（gemini・gemini-3-flash-preview）依 Python 濃縮美股數據產生，出處連結與時間取自 Yahoo Finance／新聞原始資料，0 Claude Token；今日早報已定錨，預判沿用早報版本。
+> 由川大帝MAGA（gemini・gemini-3.5-flash）依 Python 濃縮美股數據產生，出處連結與時間取自 Yahoo Finance／新聞原始資料，0 Claude Token。

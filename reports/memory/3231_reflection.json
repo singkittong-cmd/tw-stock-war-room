@@ -1,13 +1,16 @@
 {
   "stock_id": "3231",
   "name": "緯創",
-  "generated_at": "2026-12-03 13:32:48",
-  "latest_bar_date": "2026-12-01",
-  "hits": 3,
-  "gaps": 0,
+  "generated_at": "2026-12-04 09:46:55",
+  "latest_bar_date": "2026-12-03",
+  "hits": 2,
+  "gaps": 1,
   "total": 3,
-  "headline": "3 項結論全數無重大落差",
-  "lessons": [],
+  "headline": "K線技術人：12-01 14:00 預判守 163 元支撐偏空（當時 167），2026-12-03實際最低 161.5、收 166（-0.60%） -> 觸發【支撐假跌破（盤中跌破收回）、觸發停損】",
+  "lessons": [
+    "163 支撐盤中失守但收回：支撐有效，盤中跌破需等收盤確認",
+    "已觸及停損 163.35：依紀律出場，不攤平"
+  ],
   "reviews": [
     {
       "member": "chips",
@@ -26,57 +29,22 @@
       },
       "actual": {
         "dates": [
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
-        "close": 167.0,
-        "low": 165.0,
-        "high": 170.5,
+        "close": 166.0,
+        "low": 161.5,
+        "high": 172.0,
         "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 0.0,
+      "return_pct": -0.6,
       "tags": [],
-      "gap_text": "11-30 17:30 預判中性（當時 167），2026-12-01實際最低 165、收 167（+0.00%）",
-      "corrections": [
-        "判斷準確，維持原邏輯"
-      ]
-    },
-    {
-      "member": "kline",
-      "member_name": "K線技術人",
-      "source": "zhu_auto",
-      "recorded_at": "2026-11-30 14:00:00",
-      "target_date": "2026-12-01",
-      "prediction": {
-        "price_at": 167.0,
-        "direction": "偏空",
-        "support": 163.5,
-        "resistance": 182.0,
-        "stop_loss": 163.82,
-        "chip_view": null,
-        "note": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜近 3 日無關鍵轉折 K"
-      },
-      "actual": {
-        "dates": [
-          "2026-12-01"
-        ],
-        "close": 167.0,
-        "low": 165.0,
-        "high": 170.5,
-        "is_partial": false,
-        "foreign_net": null,
-        "trust_net": null
-      },
-      "verdict": "準確",
-      "score": 0,
-      "return_pct": 0.0,
-      "tags": [
-        "支撐守住"
-      ],
-      "gap_text": "11-30 14:00 預判守 163.5 元支撐偏空（當時 167），2026-12-01實際最低 165、收 167（+0.00%） -> 觸發【支撐守住】",
+      "gap_text": "11-30 17:30 預判中性（當時 167），2026-12-03實際最低 161.5、收 166（-0.60%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -98,25 +66,67 @@
       },
       "actual": {
         "dates": [
-          "2026-12-01"
+          "2026-12-01",
+          "2026-12-02",
+          "2026-12-03"
         ],
-        "close": 167.0,
-        "low": 165.0,
-        "high": 170.5,
+        "close": 166.0,
+        "low": 161.5,
+        "high": 172.0,
         "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 0.0,
+      "return_pct": -0.6,
       "tags": [
         "支撐守住",
         "突破壓力"
       ],
-      "gap_text": "11-30 17:30 預判守 141.5 元支撐中性（當時 167），2026-12-01實際最低 165、收 167（+0.00%） -> 觸發【支撐守住、突破壓力】",
+      "gap_text": "11-30 17:30 預判守 141.5 元支撐中性（當時 167），2026-12-03實際最低 161.5、收 166（-0.60%） -> 觸發【支撐守住、突破壓力】",
       "corrections": [
         "壓力 164 已突破：上修目標至下一個壓力"
+      ]
+    },
+    {
+      "member": "kline",
+      "member_name": "K線技術人",
+      "source": "zhu_auto",
+      "recorded_at": "2026-12-01 14:00:00",
+      "target_date": "2026-12-02",
+      "prediction": {
+        "price_at": 167.0,
+        "direction": "偏空",
+        "support": 163.0,
+        "resistance": 181.0,
+        "stop_loss": 163.35,
+        "chip_view": null,
+        "note": "空頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +2.2%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K"
+      },
+      "actual": {
+        "dates": [
+          "2026-12-02",
+          "2026-12-03"
+        ],
+        "close": 166.0,
+        "low": 161.5,
+        "high": 172.0,
+        "is_partial": false,
+        "foreign_net": null,
+        "trust_net": null
+      },
+      "verdict": "落差",
+      "score": 1,
+      "return_pct": -0.6,
+      "tags": [
+        "支撐假跌破（盤中跌破收回）",
+        "觸發停損"
+      ],
+      "gap_text": "12-01 14:00 預判守 163 元支撐偏空（當時 167），2026-12-03實際最低 161.5、收 166（-0.60%） -> 觸發【支撐假跌破（盤中跌破收回）、觸發停損】",
+      "corrections": [
+        "163 支撐盤中失守但收回：支撐有效，盤中跌破需等收盤確認",
+        "已觸及停損 163.35：依紀律出場，不攤平"
       ]
     }
   ]

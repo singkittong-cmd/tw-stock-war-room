@@ -1,96 +1,45 @@
 {
   "stock_id": "1216",
   "name": "統一",
-  "generated_at": "2026-12-03 13:32:48",
-  "latest_bar_date": "2026-12-03",
-  "hits": 1,
-  "gaps": 2,
+  "generated_at": "2026-12-04 09:46:55",
+  "latest_bar_date": "2026-12-04",
+  "hits": 3,
+  "gaps": 0,
   "total": 3,
-  "headline": "籌碼王：12-01 20:17 預判中性（當時 77.7），今日盤中實際最低 75.2、現價 76.7（-1.29%） -> 觸發【籌碼判斷落差】",
-  "lessons": [
-    "預判籌碼偏多，實際外資 -2,982、投信 +70 張：籌碼權重下調，留意假外資與隔日沖",
-    "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方",
-    "76.3 支撐盤中失守但收回：支撐有效，盤中跌破需等收盤確認"
-  ],
+  "headline": "3 項結論全數無重大落差",
+  "lessons": [],
   "reviews": [
     {
       "member": "chips",
       "member_name": "籌碼王",
       "source": "standby",
-      "recorded_at": "2026-12-01 20:17:04",
-      "target_date": "2026-12-02",
+      "recorded_at": "2026-12-03 13:34:00",
+      "target_date": "2026-12-04",
       "prediction": {
-        "price_at": 77.7,
+        "price_at": 76.6,
         "direction": "中性",
         "support": null,
         "resistance": null,
         "stop_loss": null,
-        "chip_view": "投信連買鎖碼（7 日）｜外資 5 日 -30,644 張、投信 5 日 +37,327 張",
-        "note": "投信連買鎖碼（7 日）｜外資 5 日 -30,644 張、投信 5 日 +37,327 張"
+        "chip_view": "投信連買鎖碼（8 日）｜外資 5 日 -31,960 張、投信 5 日 +30,903 張",
+        "note": "投信連買鎖碼（8 日）｜外資 5 日 -31,960 張、投信 5 日 +30,903 張"
       },
       "actual": {
         "dates": [
-          "2026-12-02",
-          "2026-12-03"
+          "2026-12-04"
         ],
-        "close": 76.7,
-        "low": 75.2,
-        "high": 78.3,
+        "close": 76.4,
+        "low": 76.1,
+        "high": 77.0,
         "is_partial": true,
-        "foreign_net": -2982.0,
-        "trust_net": 70.0,
-        "chips_dates": [
-          "2026-12-02"
-        ]
-      },
-      "verdict": "落差",
-      "score": 0,
-      "return_pct": -1.29,
-      "tags": [
-        "籌碼判斷落差"
-      ],
-      "gap_text": "12-01 20:17 預判中性（當時 77.7），今日盤中實際最低 75.2、現價 76.7（-1.29%） -> 觸發【籌碼判斷落差】",
-      "corrections": [
-        "預判籌碼偏多，實際外資 -2,982、投信 +70 張：籌碼權重下調，留意假外資與隔日沖"
-      ]
-    },
-    {
-      "member": "kline",
-      "member_name": "K線技術人",
-      "source": "zhu_auto",
-      "recorded_at": "2026-12-01 14:00:00",
-      "target_date": "2026-12-02",
-      "prediction": {
-        "price_at": 77.7,
-        "direction": "中性",
-        "support": 74.1,
-        "resistance": 82.6,
-        "stop_loss": 74.2,
-        "chip_view": null,
-        "note": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜墓碑線／長上影線"
-      },
-      "actual": {
-        "dates": [
-          "2026-12-02",
-          "2026-12-03"
-        ],
-        "close": 76.7,
-        "low": 75.2,
-        "high": 78.3,
-        "is_partial": true,
-        "foreign_net": -2982.0,
-        "trust_net": 70.0,
-        "chips_dates": [
-          "2026-12-02"
-        ]
+        "foreign_net": null,
+        "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.29,
-      "tags": [
-        "支撐守住"
-      ],
-      "gap_text": "12-01 14:00 預判守 74.1 元支撐中性（當時 77.7），今日盤中實際最低 75.2、現價 76.7（-1.29%） -> 觸發【支撐守住】",
+      "return_pct": -0.26,
+      "tags": [],
+      "gap_text": "12-03 13:34 預判中性（當時 76.6），今日盤中實際最低 76.1、現價 76.4（-0.26%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -99,43 +48,74 @@
       "member": "kline",
       "member_name": "K線技術人",
       "source": "standby",
-      "recorded_at": "2026-12-01 20:17:04",
-      "target_date": "2026-12-02",
+      "recorded_at": "2026-12-03 13:34:00",
+      "target_date": "2026-12-04",
       "prediction": {
-        "price_at": 77.7,
+        "price_at": 76.6,
         "direction": "偏多",
-        "support": 76.3,
-        "resistance": 82.6,
-        "stop_loss": 73.2,
+        "support": 75.8,
+        "resistance": 81.1,
+        "stop_loss": 72.8,
         "chip_view": null,
         "note": "多頭拉回守月線低接"
       },
       "actual": {
         "dates": [
-          "2026-12-02",
-          "2026-12-03"
+          "2026-12-04"
         ],
-        "close": 76.7,
-        "low": 75.2,
-        "high": 78.3,
+        "close": 76.4,
+        "low": 76.1,
+        "high": 77.0,
         "is_partial": true,
-        "foreign_net": -2982.0,
-        "trust_net": 70.0,
-        "chips_dates": [
-          "2026-12-02"
-        ]
+        "foreign_net": null,
+        "trust_net": null
       },
-      "verdict": "落差",
-      "score": -1,
-      "return_pct": -1.29,
+      "verdict": "準確",
+      "score": 0,
+      "return_pct": -0.26,
       "tags": [
-        "方向落差",
-        "支撐假跌破（盤中跌破收回）"
+        "支撐守住"
       ],
-      "gap_text": "12-01 20:17 預判守 76.3 元支撐偏多（當時 77.7），今日盤中實際最低 75.2、現價 76.7（-1.29%） -> 觸發【方向落差、支撐假跌破（盤中跌破收回）】",
+      "gap_text": "12-03 13:34 預判守 75.8 元支撐偏多（當時 76.6），今日盤中實際最低 76.1、現價 76.4（-0.26%） -> 觸發【支撐守住】",
       "corrections": [
-        "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方",
-        "76.3 支撐盤中失守但收回：支撐有效，盤中跌破需等收盤確認"
+        "判斷準確，維持原邏輯"
+      ]
+    },
+    {
+      "member": "kline",
+      "member_name": "K線技術人",
+      "source": "zhu_auto",
+      "recorded_at": "2026-12-03 14:00:00",
+      "target_date": "2026-12-04",
+      "prediction": {
+        "price_at": 76.7,
+        "direction": "中性",
+        "support": 74.1,
+        "resistance": 81.1,
+        "stop_loss": 74.2,
+        "chip_view": null,
+        "note": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜長黑吞噬"
+      },
+      "actual": {
+        "dates": [
+          "2026-12-04"
+        ],
+        "close": 76.4,
+        "low": 76.1,
+        "high": 77.0,
+        "is_partial": true,
+        "foreign_net": null,
+        "trust_net": null
+      },
+      "verdict": "準確",
+      "score": 1,
+      "return_pct": -0.39,
+      "tags": [
+        "支撐守住"
+      ],
+      "gap_text": "12-03 14:00 預判守 74.1 元支撐中性（當時 76.7），今日盤中實際最低 76.1、現價 76.4（-0.39%） -> 觸發【支撐守住】",
+      "corrections": [
+        "判斷準確，維持原邏輯"
       ]
     }
   ]

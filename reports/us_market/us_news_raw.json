@@ -1,231 +1,227 @@
 {
-  "updated_at": "2026-12-03 13:32:46",
+  "updated_at": "2026-12-04 09:46:55",
   "errors": [],
   "count": 25,
   "news": [
     {
-      "title": "Republicans say Nvidia’s top lawyer didn’t resolve national security concerns about its exports",
+      "title": "Congress embraces oversight of Nvidia after years of deference to Trump",
+      "source": "Reuters",
+      "pub_date": "2026-12-04 09:41",
+      "epoch": 1796348489,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcWRwc3RUaXpta1F4TE1zN3lwNWZxUVdHTTZVTnNXWWYxcElFakJLYnQxeWhUSXItdlJkUTRrZzhhbDliY0h4b0M5X2NYcFJQNDFOc1UzeDJWOUlwZGltWVc1QnI4ZkphOWg1bEtQUTJ5SUZZZng0VzNTVXNSN0RqTkNiaFdlVnBKQkZpVFBnR1dhbk10X1pvWmRmc2VaaDN0bzVJRmxsU19mRE9jQ2l3a0dnTGFPUQ?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-04 09:36",
+      "epoch": 1796348192,
+      "url": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Live Updates: Nvidia CEO Jensen Huang Grilled in Senate Testimony",
+      "source": "The New York Times",
+      "pub_date": "2026-12-04 09:30",
+      "epoch": 1796347800,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNalZ6VWpwUm9vdWFOTjhYYTRzTFlFWEpubWczWmhJWnRIcXBsRUJKTDFacWpROHhxOGFIdkRzampST1N3QzFZTUJlQ3ZSblFLeU9MdU5DUzlhMjgxT2ZGQ05WSXZUWWNXdmx5OTBoLW1oYkNoTWJvTkxjblJjY3ByN2ZHcw?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Everything Investors Need to Know About Compass Pathways Before the FDA Decides on COMP360 in early 2027.",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-04 09:25",
+      "epoch": 1796347502,
+      "url": "https://www.fool.com/investing/2026/12/03/everything-investors-need-to-know-about-compass-pathways-before-the-fda-decides-on-comp360-in-early-2027/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia's Huang looks set to survive, but risks mount",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-04 09:22",
+      "epoch": 1796347325,
+      "url": "https://finance.yahoo.com/technology/articles/nvidias-huang-looks-set-survive-012205586.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Analysis | Five takeaways from Jensen Huang’s tense hearing with lawmakers",
       "source": "The Washington Post",
-      "pub_date": "2026-12-03 13:30",
-      "epoch": 1796275810,
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQmlkZks3dzJSWGV2SzJOV0I0ZTdmZFFuN3U0Z3VEN2laV2RPMUJFSzR3cmVXaG1Yd181Zk9Jd0tsMm5KUUQ3Y2dHdFBFS1R0a2FkOUF1OFZSTlN6SmQxNmZzb2RRY2FwUjNRTVNuU1ZsMkR3cDVHRklSV2gyY2MwYmgyMjd4cDljdHRSdWkwNTdETEVNNEduV3AxZE1DUDI5SzZjSDRFQ1RhTWRZY1c3OTZId09aVWo0MDdpQk5kby1sRWRfSmJFRzUzSVA3MzdObFBrZQ?oc=5",
+      "pub_date": "2026-12-04 09:17",
+      "epoch": 1796347021,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1pVSGYxc0hDSi1PWnc5bUZtYWtKM0RQUDJmMGN6Q2UxWnVlQ2llZTdULU5XYzVtbEtPejlJMTJHbG55dlAxdUQ2OFdmbEJWckFQN2JVbTk0Sm9yRG5wakZwd0pzckw4anN3VWpjNEQycWkzUXpOczJBeFpacXVUcDlpcklJR1dSdWJSYmYzTzdpOFBjY2xkbjNZX3hVTndrM016V3gtSC1kVkFVZVBWUGd3?oc=5",
       "symbols": []
     },
     {
-      "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 13:25",
-      "epoch": 1796275536,
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-inquiry-052536701.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 13:16",
-      "epoch": 1796274981,
-      "url": "https://finance.yahoo.com/technology/ai/articles/dayone-data-centers-moves-cut-051621038.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Jim Cramer Picks Micron Over SK Hynix — Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 13:14",
-      "epoch": 1796274890,
-      "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Microsoft AI CEO Pushes Back on Overbuild Fears: “Things Are Just Getting Started”",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 13:13",
-      "epoch": 1796274831,
-      "url": "https://www.tikr.com/blog/microsoft-ai-overbuild-fears-suleyman-azure-growth?ref=yahoofinance&tlnk=yf-261203-m862w9m4&.tsrc=rss",
-      "symbols": [
-        "VRT"
-      ]
-    },
-    {
-      "title": "Can Micron Technology (MU) Trade At A Discount As Cash Flow Holds Up?",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 13:13",
-      "epoch": 1796274828,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-trade-discount-051348379.html?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 13:04",
-      "epoch": 1796274263,
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 13:03",
-      "epoch": 1796274180,
-      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-03 12:55",
-      "epoch": 1796273707,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVUlJbHI4YkpBaDFuamVocnZTR2pxQmhBZDdqMmFwdTZaeHVOMF9EdFh3cVU4U3FleHctcy1FUWlUMm1LbTI3TjZuU1JHNDkxLTRNN256QmJ1YjlWajdzeWFHSmU5S0FiWUhNRG5ub3lPcTJHbHJYTTFkUmJuaTlhUy1qallYWml6OUZVR0lGUVRIVFBGUUxjZEdzRW5jYnBwSHQxd1RRbDQxX2JPdjBPOFNzTUFXZ9IBuwFBVV95cUxPOWV0ZG9YTFM2bE1MNnphMnN5YV9wdVhPQlR0WTBwcDNBdDY4djZHQk1TT0lxSGFzaHFWdWotMXlVcW93LW9IajB5b0J2Wngzb0ljeVdkQUZmZERtM2gxbjZESkwxNjNJMHl6ZE5NVGRxWTVkS2RkcFVleDJSS3Q4bGVmanh0ZkFCMEkwMHY1SUZTWGswb2pYSGI4RG15VnJwc2ZQRHgxVDlWSDRwb0ZhUXpETm1hekdXMzVn?oc=5",
+      "title": "Nvidia Scandal Deepens as Congress Grills CEO Jensen Huang",
+      "source": "KQED",
+      "pub_date": "2026-12-04 09:14",
+      "epoch": 1796346870,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGk2ZkEzdy1wR21LcV9uWE4xSFZ4cFB2MHlzTGtyZzBHSVg1enhtQTV6UzBZZFluTFdkald6b2Z3c2RsRl9pV3VyZ3dUN0dic3RkYjJzQl9ZMUNuVVlKVXVlSnlKVG82aDdBbTJJdU55TlJQVzdzNjRYOEU2SVRqUkR1QnF3WE9vdTE3Q0xoNUI5WmNCOVp6eQ?oc=5",
       "symbols": []
     },
     {
-      "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
-      "source": "The Guardian",
-      "pub_date": "2026-12-03 12:45",
-      "epoch": 1796273100,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTk9mTVJaWEQ5b2ItdGN3YVJvVXJxUFNzc0dtTzJsMWc0NHRaRUdQRF95Vm1nU2JfeEJPZzZ4c3YxclpmOXMzb0pLb3E3clVsblA0ZGNvbWdMcGt1MThIOXNOZVV2b19ENUV4R0kxWVkzVVFPS0tzSjBsNXVWTFdyNHRRbnY4aWc?oc=5",
+      "title": "Who were the 8 advisors seated behind Huang in Senate hearing",
+      "source": "The Hill",
+      "pub_date": "2026-12-04 09:09",
+      "epoch": 1796346540,
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3ZMRElYVlM4aFZFbmtzMzdjVlFMYlh0dno4VVlCbGliQU9EOTc4T3dGUnVBTjBlX0RUY0xZS0lLQzBUSnBhWEhlQ3FpUnplckFJd2VmdEdISW1ndHU1Y2pHMnF6ZEo0dWU1dWdIU1dDOUpIR3dYWjd2eWFyR3AwdTdIT3BIU03SAYwBQVVfeXFMT2JHakRvQWhVVDI0OXJ2aThINzRkNzR4b3V1NHNOZXkyT0xqTkRsSG1lNzZXSjlPRFJNRWV0MWZ4WGFWY2JSNDN3WDhVajNtaWxXY0d5NFc4S1UwTWFHS1VUTkFMajhVeVJGT1hKb1hkTi0zNzhfcTBMOWk5Y25qOGxxLUZHOUVDUUpNanY?oc=5",
       "symbols": []
     },
     {
-      "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 12:32",
-      "epoch": 1796272364,
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-      "source": "CoinDesk",
-      "pub_date": "2026-12-03 12:32",
-      "epoch": 1796272320,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSEViTzlIeU1CaHRlbmNjNVZ1RkVjWlVmTkk1cGZwcUlVSzJ5Z3hzTVlYTFA4WlZHQmxTUTR4ZWg3VXphYlQ2dEE3VzFXSHAxcnFRYUluYkxhTjZ5Q21zOFAxM1kxbXBmam5hV0xNMlRmWGNibW1vMjhfZk9EWXZYdUNiVnZvOFVOYktsMFNFLUFTS1NaUkpUeXlQN3JqV2p2blpDaDlsbXBibWhlMmo1MnpTWQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill",
-      "source": "WSJ",
-      "pub_date": "2026-12-03 12:15",
-      "epoch": 1796271300,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVi1DOVRvTjBkZUZTcXU5eG1WeDV6UURIeklCM1U0bXJIWWJDeHpuQk1ZbnF2M0Q3Y0w2Zm1rT3IwUFEzbEZ6QTA1RHVtaHZLZDg3MHZGOENPTEpURDVGNGJSaWI1NVVnaUV1ZTVPdXZwYU01NXNIeldzQ0NyemJBcnNlaUM0ZGFWNWhjZC16TTdpTEd0dUdZd0kwaUc5RDV5VWczNDFMSkpERVlZRC1lRXpsZDVtcTN4c1RVbmlCTWF3V00?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 11:53",
-      "epoch": 1796270031,
-      "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Tecan advances secure agentic control of lab automation with NVIDIA OpenShell",
-      "source": "News-Medical",
-      "pub_date": "2026-12-03 11:52",
-      "epoch": 1796269920,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd3djUkVnYnZhWHZzX3lpVVFILTQ2NzFRdkFzb2x0U0hRbkVPdkxzVXNmamFPMGFlSlE0TnN5UHBqeURJbWVsNHBBRGwwV0hkcGszS3I3T1dicEV0TmpSSjlnM0o0WFFIUDJSTnhlYlJueXg1Q1Zoc0d0MjI0a2dpcXl1d21SQVhRejNySVdmMURzTVZ4VG1WMC15ZUpRc2x6dWdscXh4amRmcW9teFFOVUEtUGJydjl5R1hGMi1ycHlWa3M?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia CEO considered hiring suspected Chinese spy for government relations role",
-      "source": "France 24",
-      "pub_date": "2026-12-03 11:47",
-      "epoch": 1796269651,
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON1R2aUJWbzFmbEMxUlFlTF94MlIxdndUaHdRNVFiQ0tfbDJhRVVoaDA1U005dFhtZjNwWk4zUXkzWXp6QUpWZ1dLUWpDQ2EtQ2dSNERFb1MxekhNUmRPUTVZcjFjSE5reGtCVWhuaGpfUmNEMENqbmo5WjhNcHZmYUxtMUZvNWRCUVR0UURENkhvZFpYczhBV0VjOFN2NERXS3cwR01DZFlUYW1vOWpqYmVvWEpTbVRaVktjT2pzRk83anI3ZjFr?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why",
-      "source": "Fortune",
-      "pub_date": "2026-12-03 11:47",
-      "epoch": 1796269620,
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-      "source": "CNBC",
-      "pub_date": "2026-12-03 11:42",
-      "epoch": 1796269320,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejgtYVFWT2syTlJhV0hqWDNBa3VIdXBGb2tCSVhJQUNvZzJ3d29PNTFfb0pFWDhRY19QdTJqaEZmNkxfU3dMczZMQnN0Rk1FMWpjbjZVTURCQUNsRHpDRGgwQzVreU9CVHlDcmlmSTgyZkFoWk02TlliaWhlNERBQtIBhgFBVV95cUxNSlN0MDFiUWkxWl8xRVhnejliLW02UEVvNFVpVTRLN2ZuRjZVQTVrd1JxaXlJcmlWcW8xRnE3YUNoYlI0bHpwS3dhMzI0ZzgyVzFFUlRtQ0NXRXB4aGlyOFlhVVNSUGJUV1pkTEYzeThXek94WGNVMmtuRGtjaldGcjRzb0tEQQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Huang makes unscheduled stops at Capitol Hill and GTC as Nvidia vows to 'answer any questions' from Congress",
-      "source": "The National",
-      "pub_date": "2026-12-03 11:41",
-      "epoch": 1796269279,
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeng5c29BTF8yeU5fRUtsZ0d6eWQtajZ5dklRejBiZUJvMGVoR1A3WnJLQXFpeGFET2ZZbzhpQVBVSXY2TjB6ekd4UVFSLVg0NGd3ZEN2UVBCMEkzSXdobkwtSHVpN0ZqZF9zOFRLNGVBdmFKZDFHQjFCZEttNjI1VXVTUEI4d1g0ZlJaUzRwaVhmWXplZ2c?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia executive who allegedly had affair with Jensen Huang is on leave",
+      "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
       "source": "The Washington Post",
-      "pub_date": "2026-12-03 11:24",
-      "epoch": 1796268254,
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3p5Yk9YdDNJTmtEUGNPX3EwX21Ec0ZOVzR4THk3cUZReERnNExUcmhBQ0NXdm9CTG5iQ0RGeV9SRWp4ZW9lcTVjNnV2QWFUOU1kNzcxWEFWbk9CbWNjdllUeGYxRU9JWnROa2EzVV9odEl3RldGNTRlb1ZQTG5KRnF3VVlQOXdJb2JWX19CNXhFZ3FaRUxEOXdNWGwza245X2RPY1lpRG4tanpTbGhCZXVkcUdMdmJsSDlGeFFoQQ?oc=5",
+      "pub_date": "2026-12-04 09:06",
+      "epoch": 1796346405,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
       "symbols": []
     },
     {
-      "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+      "title": "One Invesco ETF Reads the Economy First and Picks Stocks Second. OMFL Switches Playbooks Across Four Phases of the Cycle",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 11:20",
-      "epoch": 1796268002,
-      "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss",
+      "pub_date": "2026-12-04 09:03",
+      "epoch": 1796346234,
+      "url": "https://247wallst.com/investing/etf/2026/12/03/one-invesco-etf-reads-the-economy-first-and-picks-stocks-second-omfl-switches-playbooks-across-four-phases-of-the-cycle/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Meredith O’Rourke, a top Trump fundraiser, solicited Nvidia’s $25 million White House ballroom donation",
-      "source": "NBC News",
-      "pub_date": "2026-12-03 11:16",
-      "epoch": 1796267760,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUG96TjNlVEV3cmpKVFJmclU0aDFfMUhYOHFhemZqdC1ORWNVZU1SNDVya2ZWRFNiay1JMERLVXJjdlZfOEFVMElhTVA5cnZrVWN5cW54TV9YUl9Xb0pCcEhXQklhblJOMjZDV0RLVEk4OElhTDVGaTQ0R3RjRVEwMUZzU056ZHFaa2RodDJWb3JSbFhNT2xDQ1Z3MV9jV0NPYmtneGMwOC1BNEQ4VnRpdFFnbC1mdkFmLWc?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
+      "title": "What prediction markets can teach us about Jensen Huang’s future as Nvidia CEO",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 11:14",
-      "epoch": 1796267675,
-      "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-loan-worth-3-031435377.html?.tsrc=rss",
+      "pub_date": "2026-12-04 08:57",
+      "epoch": 1796345829,
+      "url": "https://nypost.com/2026/12/03/business/what-prediction-markets-can-teach-us-about-jensen-huangs-future-as-nvidia-ceo/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
+      "title": "Review & Preview: Jensen’s Jarring Day",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-03 11:11",
-      "epoch": 1796267474,
-      "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html?.tsrc=rss",
+      "pub_date": "2026-12-04 08:55",
+      "epoch": 1796345700,
+      "url": "https://finance.yahoo.com/m/6eaf4a4f-f6cf-3ec4-9f21-c3d7b6f12e42/review-%26-preview%3A-jensen%E2%80%99s.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Rubio Sounded Alarms on Nvidia, but Trump and Huang Persisted",
-      "source": "WSJ",
-      "pub_date": "2026-12-03 10:48",
-      "epoch": 1796266107,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUHFZTWpGSktsNlhzdy0zNG1YT2Z6WU1WcFFpcWQ1SG1JM3hNVUdfa2RhdDFMcEZpVzBvNm5HQnpRRGRWUk9DS1M0Uk1ua1Q0ODNqTFBIblNHb1FCdlFHWlRBV1hhdXNZN015QlppRUNHSEhTM1VNQWYtZVpQcXU1WjM0dnN3ZmUxSXp2SDUxS0oweEMyMC1WZ1I3ZUI3V25sd0ZGc1RURHE?oc=5",
+      "title": "Espionage, an affair and smuggled AI chips: Nvidia's CEO faced a combative Senate hearing today. Here's what he admitted.",
+      "source": "Facebook",
+      "pub_date": "2026-12-04 08:54",
+      "epoch": 1796345686,
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNU9DQlEtdklib3BIZlBPX1doeXhrcEhSRERRSlZ3MFYzQTh6T0VXZERyWmRSdXJFRk9ONmxpQ3ZvaU9wV3dPOFdXckRLc0pocVl6cTIwR1ozcmNhV0xidnhRZTFmc19XdlJqYnpZeWdmb2lqcTVCV3NSSHduWkxOLThRMGE5Y0V6QUhOcUwtNDBoUC14eVhNUFhpeExGNE1FaDBaRnU4cDdaZW1nZTJ3aG90eEE4Q2tsbjY2clNkUmRON3hBblFXNHl6X1B6NkJ5dTcwY2xiUWJHc1k?oc=5",
       "symbols": []
+    },
+    {
+      "title": "China, chips, corporate conduct: Key takeaways from Nvidia CEO Huang's Senate testimony",
+      "source": "Anadolu Ajansı",
+      "pub_date": "2026-12-04 08:53",
+      "epoch": 1796345584,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYnpqdlpYMDFydkUxbnVQWmgzVDFjcURtenQ1T1dQZk5YM2pDWmhUcUQ0R1pXdUU4QV85eHhoZ2tUd1JJeWIydGt5WGpITWNtcDR0TFFMei1Ia25pa2hMTVBnVERYaDlLeTEzT1Y0Vzh0MGdiMlVxU0JJbEEzWVNZWGRhZC1Ydl9pdWJobEJMemQxa1BIcVpPdGNBWjBubFhrQkpyLXo4bFZhRmJQQTV1S1RWcmpQbXZQa0E?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’",
+      "source": "The Washington Post",
+      "pub_date": "2026-12-04 08:45",
+      "epoch": 1796345135,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRObTNjeWZTS29Qa2luQlhQVXJkZzlNRk42R0hwYXdidmJnanp1LXB6U2VLdFhVSV9MY19kWTZUbzRIMTM0UXU0bmZhUzBvb2ZVY1hWYktSX1J5X21kaHp5cGUxeTVLSWEtU0Q3X0wtcWoxVlB6VEVqVW1SWmtfc1RKZmJlbjdFOGs2dDZQRGFnMFFBdjQ5YVNoeEw5My04TGtUZnA5SEEyVDFoMUgtVVlubjh0anFocUpvVXVxTEVXd3dZ?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Republican senator: Nvidia CEO did not ‘meet the moment’ | CNN Business",
+      "source": "CNN",
+      "pub_date": "2026-12-04 08:40",
+      "epoch": 1796344800,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbzhnUVBRZEExcjFhX3pLeEJSUnljMW1zTVFSeUxvbnRBUkJmbXRTUVdHaTJsbmdaZlA4MUdiYmZiZGFfM1UwaGIxcTNTdzJpQk95THJTOXFrNmdPV1F6aDdycWtSQVRGSzgxRExhenZmY1V5eDYzYmFfd0lYYUxaTmpB?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang testifies before Congress",
+      "source": "The Verge",
+      "pub_date": "2026-12-04 08:38",
+      "epoch": 1796344731,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "source": "TechCrunch",
+      "pub_date": "2026-12-04 08:35",
+      "epoch": 1796344552,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ1lRbnA3azhUOEdfZ3ZjMzE3QVBsV055djVteGItZmpWQmlPRmpfb0N5TmhwUU80N1NRQ3VqVmFxTHhWZXB2cHhYUklBZTdtUXg4b0k3ek9YN2h6My1sU3hiZ1IyUXJhOUNNeC1nQ0QzbmFSQkRmSy1xR0dXYVltR0pOdDdNM0U1VUZrREN6dk5MbjVRNTV2a2VZdHBqWTBlMFEw?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "4 Monthly Dividend Stocks to Buy That Yield 5% to 10%",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-04 08:35",
+      "epoch": 1796344502,
+      "url": "https://www.fool.com/investing/2026/12/03/4-monthly-dividend-stocks-to-buy-that-yield-5-to-10/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Indiana Sen. Jim Banks presses Nvidia CEO over AI chips, China and Iran",
+      "source": "WPTA | 21Alive | Fort Wayne, IN",
+      "pub_date": "2026-12-04 08:35",
+      "epoch": 1796344500,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc0MzUXJBbUY0cEJvYXZicnBPMzFTTjBxNzJmZ1VzeDFhOTF3aFV1VWNFY0N3ZkVhN0pJQ09NZ1VyMnZKZ0l1SmJNOXRWYTFIbmtpWGp4Ny1JOUNTRHlSRWpsQTdJY1FpaXM5cnV5SjNMOXVGQ3VvYW9HclZWS3kzZXRaZ3oyWHNLT0doZUhQYldkMi1nQXBqZmF4VTZtUWRjaVRFeUJzUlXSAbwBQVVfeXFMT3VyRHdCYTZBUWwxeDNjc2F6aWx1cGlhRXV0SWdCcGpRY2ZlRUJ6cVdZNE5jYng4X0FCSzFyMlN4cS1sWldTMFVqdDk2MHQzS1lVN1I3VWxmOGdLVHFpNUI0OEItcGZOeXBUWm5OMF9nMjFpTVJYX0hkYmxJV25weFlFckRxNnNXeXpOU3VwODdVSFFSc0drbGFNbnVidTlVRzhFa2xVMXNfS1Z5OVMtNXNjSXRNWFQzdkJ2Um4?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Where is Alice Huang amid Nvidia CEO Jensen Huang’s congressional probe?",
+      "source": "NewsNation",
+      "pub_date": "2026-12-04 08:18",
+      "epoch": 1796343499,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWVNwQjVLVE8xVDg5RXpEbGJ5dmoycGJVc3lGR3BXc1czV2ZMdDZLVkFFeTQ2YkxYRjRWR0MweWZ0dkw1TkhQZEtMdnEtM1Z2YzdwTXlNSkNNNXZwRzNtdmxvVi1ZSkJPTHl2RzNDb2tJRnpXa25ISlNnczBseWdiaUJlcmMxeXFDcmpTcHZUelk2cDhiNklnQkxjWUHSAaIBQVVfeXFMTlFTM2JHTElFZ3pnQTFoZ1pwZlNRNGpTY3M4TExpMFo5eDB6NmRuU3B4ZTJkM1p0TmR4dTNYVGN1eHVtczEzMDBOcHhFdW9tTnZudjNnVzQxdUJ4SW5uMFhoYy1CempIV2w2bHR6THpwVGNkaDhWbXRXTlZZRVZpbUo3bHJBeklVRk5fdThwc2Jvc0JFaXJHVzBuRzJpNkc5UDdn?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia Trading is Over 70% Cheaper On-Chain Than at Major CFD Brokers",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-04 08:14",
+      "epoch": 1796343278,
+      "url": "https://beincrypto.com/nvidia-trading-crypto-exchanges-vs-cfd-brokers/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Argan Q3 Earnings Call Highlights",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-04 08:14",
+      "epoch": 1796343268,
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-argan-q3-earnings-call-highlights-2026-12-03/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+      "source": "Reuters",
+      "pub_date": "2026-12-04 08:07",
+      "epoch": 1796342862,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "SpaceX at Today's Price: What a $5,000 Stake Might Be Worth When 2030 Ends",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-04 08:07",
+      "epoch": 1796342822,
+      "url": "https://www.fool.com/investing/2026/12/03/spacex-at-today-s-price-what-a-usd5-000-stake-might-be-worth-when-2030-ends/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
     }
   ]
 }
