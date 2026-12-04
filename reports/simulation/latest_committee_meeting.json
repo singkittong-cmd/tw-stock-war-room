@@ -1,129 +1,161 @@
 {
-  "held_at": "2026-12-03 12:15:33",
-  "mode": "intraday_hunt",
-  "trading_allowed": true,
+  "held_at": "2026-12-04 13:52:41",
+  "mode": "watchlist_plan",
+  "trading_allowed": false,
   "engine": "gemini",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-3.5-flash",
   "account_before": {
-    "total_equity": 988494,
+    "total_equity": 981444,
     "cash": 612694
   },
   "account_after": {
-    "total_equity": 988494,
+    "total_equity": 981444,
     "cash": 612694,
-    "return_pct": -1.15,
+    "return_pct": -1.86,
     "holdings": 2
   },
   "goal": {
     "low_target": 1100000,
     "high_target": 1200000,
-    "gap_to_low": 111348,
-    "gap_to_high": 211348,
+    "gap_to_low": 118556,
+    "gap_to_high": 218556,
     "low_progress_pct": 0.0,
     "high_progress_pct": 0.0,
-    "days_left": 28,
-    "cash_pct": 69.0
+    "days_left": 27,
+    "cash_pct": 62.4
   },
   "candidates": [
     {
       "stock_id": "2408",
       "name": "南亞科",
       "held": true,
-      "score": 6,
+      "score": -2,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "空頭趨勢",
-      "price": 370.5
+      "price": 358.5
     },
     {
       "stock_id": "1216",
       "name": "統一",
       "held": true,
-      "score": 5,
+      "score": 7,
       "signal": "🎯 達建議買進價",
       "zhu_trend": "盤整趨勢",
-      "price": 76.5
+      "price": 75.7
     },
     {
-      "stock_id": "8299",
-      "name": "群聯",
+      "stock_id": "2345",
+      "name": "智邦",
       "held": false,
       "score": 7,
       "signal": "🎯 達建議買進價",
       "zhu_trend": "盤整趨勢",
-      "price": 1820.0
+      "price": 1565.0
     },
     {
-      "stock_id": "2886",
-      "name": "兆豐金",
+      "stock_id": "2603",
+      "name": "長榮",
       "held": false,
       "score": 4,
-      "signal": "👀 接近買進價 (差距1.5%內)",
-      "zhu_trend": "盤整趨勢",
-      "price": 48.65
-    },
-    {
-      "stock_id": "2357",
-      "name": "華碩",
-      "held": false,
-      "score": 2,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "盤整趨勢",
-      "price": 817.0
+      "price": 266.5
     },
     {
-      "stock_id": "2891",
-      "name": "中信金",
+      "stock_id": "2449",
+      "name": "京元電子",
       "held": false,
-      "score": 1,
+      "score": 3,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "空頭趨勢",
-      "price": 64.8
+      "price": 201.0
     },
     {
       "stock_id": "2002",
       "name": "中鋼",
       "held": false,
-      "score": 0,
+      "score": 3,
+      "signal": "👀 接近買進價 (差距1.5%內)",
+      "zhu_trend": "盤整趨勢",
+      "price": 17.4
+    },
+    {
+      "stock_id": "4979",
+      "name": "華星光",
+      "held": false,
+      "score": 2,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "盤整趨勢",
-      "price": 17.55
+      "price": 338.5
     }
   ],
-  "reflection": "昨日預判大盤空頭趨勢但費半強彈帶動台股跳空，空方訊號需收盤確認且低檔乖離大時不應追空。",
+  "reflection": "盤中認為有撐但尾盤收最低，買進與加碼必須等 13:00 後站穩 VWAP 及收盤確認，嚴禁預測底部。",
   "members": {
-    "maga": "費半指數強彈 4.7%，AMD 與 VRT 漲幅皆逾 7.9%，顯示 AI 與半導體設備需求依然強勁。TSM ADR 溢價達 9.18%，為台股權值股提供強力支撐，MAGA 政策預期帶動的資金回流半導體趨勢明顯，次產業中記憶體與封測具補漲潛力。",
-    "news": "南亞科（2408）受惠記憶體報價止穩及 AI 帶動 HBM 需求間接釋放產能，營收預期改善。群聯（8299）法說會後題材發酵，投信連 6 買共 7,806 張，基本面轉折訊號強。統一（1216）投信連 8 買，內需消費進入年底旺季，具防禦性題材。",
-    "chips": "南亞科（2408）外資急翻 2 次，五檔比 1.18 且外盤主動買進，籌碼轉強。群聯（8299）投信鎖碼度高，但外資急翻 3 次疑有隔日沖，需防開高走低。兆豐金（2886）與中信金（2891）投信雖買但外資大賣，且中信金五檔賣壓重，暫不考慮。",
-    "kline": "大盤仍處空頭趨勢，操作需謹慎。南亞科（2408）出現跳空向上缺口，MA5/10 轉折向上，停損設 355.5。群聯（8299）同樣跳空向上，但乖離率 +13.5% 偏高，未見回測不追。統一（1216）長黑吞噬後止跌，四線糾結，停損設 74.2。"
+    "maga": "美股 SOX 大漲 +3.9%、AMD 暴漲 +7.1%、TSM ADR 溢價達 +7.03%，美股半導體展現強烈彈升預期。但台股加權指數重挫 -2.61% 且貫穿短期均線呈現空頭趨勢。台積電供應鏈與網通受美股催化有基底，但大盤空頭下須保留現金。",
+    "news": "智邦受惠 AI 伺服器與高階交換器題材，營收動能仍強，今日大幅拉回屬大盤恐慌錯殺。長榮受惠運價回穩與財報題材。但大盤整體偏弱，基本面良好標的也需等待盤面籌碼穩定後再行佈局。",
+    "chips": "長榮外資 5 日大買 7.3 萬張且連買，籌碼鎖碼度高。智邦投信連買 7 日達 2,974 張，融資持續減少，法人籌碼相對穩定。統一獲投信連買 9 日達 2.2 萬張。南亞科外資急翻 3 次疑隔日沖，避開急買賣標的。",
+    "kline": "加權指數 MA5/10/20 全面下彎呈空頭趨勢。智邦出現長黑吞噬但下方近 MA20 支撐 1493.6。統一呈現烏雲罩頂跌破 MA5。長榮維持多頭排列（MA5>10>20>60 向上），屬相對強勢標的。目前未見強烈止跌轉折紅 K 前不輕易抄底。"
   },
   "chairman": {
-    "challenge": "新聞達人與籌碼王對南亞科過於樂觀，忽視其空頭趨勢未扭轉且乖離已近 10% 天花板；K線技術人對群聯停損設於 1815 過於狹窄，易被震盪洗出。目前大盤空頭，現金水位 69% 符合鐵律，但 Alpha 為負，需提高資金效率。",
-    "summary": "維持最低現金水位 50% 以上，嚴守單一持股 20% 上限。南亞科（2408）當日漲幅 3.64% 觸發禁止追高鐵律，僅對現有部位 HOLD。群聯（8299）風報比僅 1.07 不符 1.5 門檻，放棄建倉。統一（1216）符合買進區間且投信鎖碼，加碼至上限。其餘標的趨勢不明或賣壓重，維持空手。"
+    "challenge": "籌碼王與 K 線技術人剛出現判斷落差，且籌碼王權重僅 0.6，對外資單日急買不可過度樂觀。大盤空頭趨勢下，硬性規定現金水位須達 50% 以上。目前持有的南亞科與統一維持觀察，明日開盤前暫不建立新多單。",
+    "summary": "今日加權指數空頭確立，保持高現金水位（目前 62.4% 符合 >50% 鐵律）。持倉 2408 南亞科與 1216 統一進行監控，明日開盤僅設觸發條件觀察，不主動追高。"
   },
   "decisions": [
     {
-      "stock_id": "1216",
-      "proposed_action": "ADD",
-      "proposed_shares": 900,
-      "reason": "投信連 8 買鎖碼，股價位於建議區間，風報比達標。雖 K 線有長黑但下方均線有撐，加碼 900 股使總持股 2500 股（約 19.1 萬），符合單一持股 20% 上限。",
-      "team_view": "新聞達人與籌碼王看好投信鎖碼，K線技術人提醒長黑壓力，巴董事長拍板分批佈局。",
-      "action": "ADD",
-      "status": "executed",
-      "trade_id": "T0044",
-      "shares": 900,
-      "price": 76.6,
-      "stop_loss": 74.2,
-      "target_price": 82.6,
-      "rr": 2.65
+      "stock_id": "2408",
+      "proposed_action": "WATCHLIST_PLAN",
+      "proposed_shares": 500,
+      "reason": "已持有 500 股。明日開盤需觀察是否站回 VWAP 369.73，若開盤站穩 365 元且五檔外盤大於內盤則續抱，若跌破 355.5 元硬性停損。",
+      "team_view": "川大帝看好半導體反彈，籌碼王提醒外資隔日沖風險，K線技術人示警空頭趨勢未變。",
+      "status": "plan",
+      "shares": null,
+      "price": 358.5,
+      "stop_loss": 355.5,
+      "target_price": 385.0,
+      "rr": null,
+      "note": "風控預審通過，明日盤中可執行"
     },
     {
-      "stock_id": "2408",
-      "proposed_action": "HOLD",
+      "stock_id": "1216",
+      "proposed_action": "WATCHLIST_PLAN",
+      "proposed_shares": 2500,
+      "reason": "已持有 2500 股。獲投信連買 9 日支撐，明日開盤若站上 VWAP 75.97 且守住支撐 74.1 則續抱，跌破 74.2 元即執行停損出清。",
+      "team_view": "新聞達人看好防禦題材，籌碼王認可投信鎖碼，K線技術人指出短線烏雲罩頂受壓。",
+      "status": "plan",
+      "shares": null,
+      "price": 75.7,
+      "stop_loss": 74.2,
+      "target_price": 82.6,
+      "rr": null,
+      "note": "風控預審通過，明日盤中可執行"
+    },
+    {
+      "stock_id": "2345",
+      "proposed_action": "WATCHLIST_PLAN",
+      "proposed_shares": 100,
+      "reason": "明日開盤若回檔至 1535–1565 元區間，且 13:00 後站穩 VWAP 1646 且未大漲 ≥3% 時，再評估進場 100 股。",
+      "team_view": "美股網通大漲催化，投信連買 7 日籌碼集中，但 K 線出現長黑吞噬需防連續下瀉。",
+      "status": "plan",
+      "shares": null,
+      "price": null,
+      "stop_loss": 1493.5,
+      "target_price": 1730.0,
+      "rr": null,
+      "note": "風控預審未通過：可用預算 121,972 元（保留 50% 現金、單檔上限 196,289）買不到 100 股"
+    },
+    {
+      "stock_id": "2603",
+      "proposed_action": "WATCHLIST_PLAN",
       "proposed_shares": 500,
-      "reason": "當日漲幅 3.64% 違反禁止追高鐵律（≥3%），嚴禁加碼。現有部位微幅獲利，移動停損至 355.5 守住利潤，觀察缺口是否回補。",
-      "team_view": "籌碼王看好外資回頭，但巴董事長因鐵律限制禁止今日加碼。",
-      "action": "HOLD",
-      "status": "hold"
+      "reason": "均線呈現多頭排列，外資 5 日大買 7.3 萬張。明日若拉回至 250.5–256.0 元區間且站穩 VWAP 267.95 才考慮建倉。",
+      "team_view": "四線多頭排列極強，外資現貨主力大買，唯獨投信近期賣超形成分歧。",
+      "status": "plan",
+      "shares": null,
+      "price": null,
+      "stop_loss": 253.3,
+      "target_price": 274.5,
+      "rr": null,
+      "note": "風控預審未通過：風報比 0.61 < 1.5（停利目標 +15%、硬性停損 −8%）"
     }
   ]
 }

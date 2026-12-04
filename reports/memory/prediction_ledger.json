@@ -31959,7 +31959,24 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "台股下一交易日預判開高後區間震盪。關鍵支撐點位 41,500 元，壓力點位 42,600 元。"
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-04 13:52:00",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-04 13:52:00",
+      "target_date": "2026-12-07",
+      "price_at": 40945.94921875,
+      "direction": "偏空",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "偏空警戒：AI資本支出疑慮與OpenAI營收落後衝擊亞股，台股暴跌千點且外資持續提款，短線回歸防禦與非AI轉型題材。"
     }
   ],
-  "updated_at": "2026-12-04 09:48:22"
+  "updated_at": "2026-12-04 13:52:00"
 }
