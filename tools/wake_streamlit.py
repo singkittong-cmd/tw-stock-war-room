@@ -7,7 +7,8 @@
 
 流程：
 1. Chromium headless 開啟 STREAMLIT_APP_URL（未設定時用預設網址），等 10 秒讓前端 JS 與後端建立 WebSocket。
-2. 頁面（含 iframe）出現休眠喚醒按鈕（文字含 get this app back up／Wake up）→ 自動點擊，再等 25 秒讓主畫面載入。
+2. 頁面（含 iframe）出現休眠喚醒按鈕（文字含 get this app back up／Wake up）→ 自動點擊，再等 30 秒；
+   若仍顯示「Your app is in the oven」等開機畫面，每 5 秒再檢查，最多再等 150 秒，主畫面出現後停留 15 秒。
 3. 印出結果。任何錯誤都只印警告、以 0 結束，不讓排程工作流失敗。
 """
 import sys
@@ -19,8 +20,11 @@ import time
 
 DEFAULT_URL = "https://tw-stock-war-room-secuf6szrdnk93wbe5fcvn.streamlit.app/"
 LOAD_WAIT_SEC = 10
-AFTER_WAKE_WAIT_SEC = 25
+AFTER_WAKE_WAIT_SEC = 30
+MAX_BOOT_WAIT_SEC = 150   # 冷開機（in the oven）通常 1–3 分鐘
+STAY_SEC = 15
 WAKE_TEXT = re.compile(r"get this app back up|wake\s*up", re.I)
+BOOT_TEXT = re.compile(r"in the oven|is booting|spinning up", re.I)
 USER_AGENT = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
               "Chrome/124.0 Safari/537.36 tw-market-wake")
 
@@ -40,6 +44,16 @@ def _app_loaded(page):
     for frame in page.frames:
         try:
             if frame.locator('[data-testid="stApp"], [data-testid="stAppViewContainer"]').count():
+                return True
+        except Exception:
+            continue
+    return False
+
+
+def _booting(page):
+    for frame in page.frames:
+        try:
+            if frame.get_by_text(BOOT_TEXT).count():
                 return True
         except Exception:
             continue
@@ -67,8 +81,21 @@ def wake(url=None):
                 btn.click(timeout=15_000)
                 clicked = True
                 page.wait_for_timeout(AFTER_WAKE_WAIT_SEC * 1000)
-            loaded = _app_loaded(page)
+            # 「Your app is in the oven」＝容器還在開機：每 5 秒檢查一次，最多再等 MAX_BOOT_WAIT_SEC 秒
+            deadline = time.time() + MAX_BOOT_WAIT_SEC
+            while time.time() < deadline:
+                if _app_loaded(page) and not _booting(page):
+                    break
+                btn = _find_wake_button(page)
+                if btn is not None and not clicked:
+                    print("😴 偵測到休眠頁，點擊喚醒按鈕…")
+                    btn.click(timeout=15_000)
+                    clicked = True
+                page.wait_for_timeout(5_000)
+            loaded = _app_loaded(page) and not _booting(page)
             still_sleeping = _find_wake_button(page) is not None
+            if loaded:  # 主畫面出現後再停留，讓 WebSocket 會話確實建立、背景引擎啟動
+                page.wait_for_timeout(STAY_SEC * 1000)
             result = {"ok": loaded and not still_sleeping, "clicked_wake": clicked, "app_loaded": loaded,
                       "still_sleeping": still_sleeping, "title": page.title(), "elapsed_sec": round(time.time() - started, 1)}
         finally:
