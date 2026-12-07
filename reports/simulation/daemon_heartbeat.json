@@ -1,19 +1,40 @@
 {
   "thread_name": "SimRoomDaemon",
-  "pid": 2285,
-  "host": "github_actions",
+  "pid": 304,
+  "host": "streamlit_cloud",
   "autopilot_mode": "cloud_master",
-  "started_at": "2026-12-04 13:51:30",
-  "date": "2026-12-04",
-  "scans_today": 0,
-  "triggers_today": 0,
-  "meetings_today": 0,
-  "trades_today": 0,
-  "cooldowns": {},
-  "patrol_slot_done": null,
+  "started_at": "2026-12-07 10:15:15",
+  "date": "2026-12-07",
+  "scans_today": 1,
+  "triggers_today": 1,
+  "meetings_today": 1,
+  "trades_today": 1,
+  "cooldowns": {
+    "2408": "2026-12-07 10:15:15"
+  },
+  "patrol_slot_done": 3,
   "daily_close_settled_date": "2026-12-04",
-  "last_trigger": null,
-  "last_meeting": null,
+  "last_trigger": {
+    "at": "2026-12-07 10:15:15",
+    "items": [
+      {
+        "type": "STOP",
+        "stock_id": "2408",
+        "text": "現價 341 ≤ 停損 355.5",
+        "label": "🚨 觸及停損價"
+      }
+    ]
+  },
+  "last_meeting": {
+    "at": "2026-12-07 10:15:15",
+    "trigger": "🚨 觸及停損價 2408",
+    "executed": 1,
+    "rejected": 0,
+    "engine": "gemini",
+    "total_equity": 972987,
+    "errors": [],
+    "elapsed_sec": 10.3
+  },
   "last_settlement": {
     "date": "2026-12-04",
     "at": "2026-12-04 13:51:30",
@@ -42,10 +63,17 @@
     "detail": "811d024"
   },
   "last_error": null,
-  "last_heartbeat": "2026-12-04 13:51:35",
-  "phase": "STANDBY",
-  "status": "STANDBY_AFTER_HOURS (背景守護待命中，將於下個交易日 09:00:00 自動啟動盤中盯盤至 13:30 收盤)",
+  "last_heartbeat": "2026-12-07 10:15:38",
+  "phase": "TRADING",
+  "status": "⚡ TRADING (盤中背景自動盯盤中，每 15 秒更新報價並檢查進出場，一路跑到 13:30 收盤)",
   "auto_trade_enabled": true,
   "provider": "gemini",
-  "next_open": "2026-12-07 09:00:00"
+  "next_open": "2026-12-08 09:00:00",
+  "prefetch_done": "streamlit_cloud|2026-12-07",
+  "last_tick_at": "2026-12-07 10:15:15",
+  "last_tick_elapsed_sec": 4.94,
+  "last_scan_errors": [],
+  "total_equity": 973844,
+  "holdings_count": 2,
+  "quote_delay": null
 }
