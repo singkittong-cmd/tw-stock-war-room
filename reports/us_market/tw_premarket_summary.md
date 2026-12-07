@@ -1,29 +1,29 @@
-# 🌅 今日台股盤前總結與當日走勢預判（2026-12-07）
+# 🌅 今日台股盤前總結與當日走勢預判（2026-12-08）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-昨日看多卻遇大盤尾盤收最低，未嚴格遵循未站回VWAP不買進原則，今日將收盤確認支撐後才考慮入場。
+歷史紀錄顯示偏多預判遭遇極限賣壓，今後未站回VWAP前嚴格禁止任何加碼行動。
 
 ## 🦅 美股收盤後 TOP 10
-1. `[2026-12-05 06:15]` **費城半導體指數大跌 6.40%**（利空）— 費半急挫反映AI高估值板塊獲利回吐，衝擊台股半導體與權值股整體氣勢。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
-2. `[2026-12-05 05:00]` **台積電 ADR 下跌 4.69%**（利空）— 溢價縮減至+9.31%，收盤折算價為2366.58元，拖累台股2330台積電開盤表現。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
-3. `[2026-12-05 05:00]` **輝達下跌 7.81%**（利空）— 監管與中國銷售相關爭議發酵引發拋售，直接利空台股2317鴻海、3231緯創等AI伺服器代工廠。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
-4. `[2026-12-05 05:00]` **美光下跌 4.47%**（利空）— 記憶體晶片龍頭受大盤連累回檔，影響台股2408南亞科、2344華邦電短線籌碼。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
-5. `[2026-12-05 05:00]` **Vertiv 下跌 6.81%**（利空）— 散熱與液冷指標股重挫，帶給台股3017奇鋐、3324雙鴻等AI散熱族群賣壓。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
-6. `[2026-12-07 12:31]` **川普要求削減輝達對華晶片銷售**（利空）— 地緣政治政策風險提升預期差，影響AI晶片供應鏈展望與高階晶片投片量。 [🔗 來源：Korea JoongAng Daily](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVVNIOHZwN3JIZ015emtoN3ZTaHVrN3lTNFY3eVhPclVvT1hiWDFuNUp6TnRUYzlYeEM4TnJtWk1VckFhN3NtbEpMbUdFck9wTFlZdzhpZzgwdWxmcVNXRXNzNGFrQ2NOWl8ydkJfMjdBZVhObTcwSmZPb05NVkIxdWIwNFlyaWFpN0RtOWFVbHRYTGQ4TGdUQ0F6UVBzVEVWdG9LQUNuWGN3ZnFpalFrdTEwWTI?oc=5)
-7. `[2026-12-07 12:27]` **輝達 CEO 面臨更多調查質問**（利空）— 管理層爭議造成機構短期減碼避險，壓制台股AI供應鏈本益比。 [🔗 來源：Bloomberg](https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEdqbGdZT2gwZE50QWxOS3JJaWh4MXFuODZpWkstWFQ3aVVxSnRLMmRIb1ZfN1FmTW50ZnhINFE5YWNTRUEwQnJscXZzMFpoazhVMWNEcjNwZnJIcFBwUExLMnVnZFdQUTNZc2wtSEZxMTVWTlhuamUzMlNVSUxqS1pRQ3F1c0Y1cW5EblJkRnpYc2FJQ1U0WXhrdXpOcGFSZ1A2eFlMSWhGVkpWR3YtTw?oc=5)
-8. `[2026-12-07 12:07]` **市場寄望博通財報挽救信心**（中性）— 博通成為短線市場對AI基礎建設需求之信心支柱，牽動台股網通與ASIC設計服務概念股。 [🔗 來源：Yahoo Finance](https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors?.tsrc=rss)
-9. `[2026-12-05 05:00]` **超微下跌 8.01%**（利空）— 晶片巨頭集體下修修正本益比，拖累台股2379瑞昱與相關板卡與IC設計廠。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
-10. `[2026-12-05 05:00]` **博通下跌 7.82%**（利空）— 財報前夕巨幅波動，加劇台股CPO與網通晶片廠如3450聯鈞、4979華星光短線觀望氣氛。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AVGO)
+1. `[2026-12-05 06:15]` **費城半導體指數大幅重挫**（利空）— 費半急跌6.40%，晶圓代工與封測次產業（如台積電2330、日月光投控3711）短線承受強烈賣壓。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
+2. `[2026-12-05 05:00]` **台積電 ADR 跌勢與溢價情況**（利空）— TSM ADR下跌4.69%，溢價仍達+10.48%，對台股台積電（2330）開盤形成下修壓力，提防權值股補跌。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
+3. `[2026-12-05 05:00]` **輝達股價大跌近8%**（利空）— NVDA重挫7.81%，直接打壓AI伺服器代工（鴻海2317、廣達2382）及散熱模組（奇鋐3017）的市場評價。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
+4. `[2026-12-05 05:00]` **美光隨半導體板塊走低**（利空）— MU修正4.47%，對記憶體族群（南亞科2408、華邦電2344）帶來短線資金撤出壓力。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
+5. `[2026-12-05 05:00]` **Vertiv 電力與散熱板塊回檔**（利空）— VRT回檔6.81%，拖累台股重電與AI機櫃散熱次產業（雙鴻3324、華城1519）的追價意願。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
+6. `[2026-12-07 16:26]` **台積電亞利桑那州投資案**（利多）— 台積電加碼1000億美元建廠，利好台股半導體設備與建廠工程次產業（漢唐2404、家登3680）。 [🔗 來源：AI Insider](https://news.google.com/rss/articles/CBMixAFBVV95cUxNcl9SVnN2b0tST1FnTGU4TzZYeFJ3YXpqWkdBTXRRcFJhZndjU1JoTDhOUDlrdm0wSmc5UXJnam5rTVh1Q3FDbGtKWlpsUzdLdHpKajhjWFRxdG9uX1pycjI4OUFUamcxXzdoenBUTmJWOXZma1ZrdFRQbnNmM0tXMkRUUDZidTNjZXBWSXdVSm1SeDRvZ0pxSDZZWUxoVjNvbnpVS0VfTXB0V1NCeTBGTFNMNWg0RlBzUVIyTE91RGduVmU0?oc=5)
+7. `[2026-12-07 16:10]` **愛德萬測試推出整合 NVIDIA 平台的邊緣測試方案**（利多）— 測試設備更新升級，對台股半導體測試介面與檢測次產業（旺矽6223、穎崴6515）中長期基本面有支撐。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/advantest-introduces-acs-edge-4-081000704.html?.tsrc=rss)
+8. `[2026-12-07 16:07]` **輝達 CEO 華府行程與財報前瞻**（利空）— 市場聚焦反壟斷風險與廣泛監管預期差，致使台股整體AI概念股避險情緒高漲。 [🔗 來源：Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu?.tsrc=rss)
+9. `[2026-12-05 05:00]` **超微股價急跌超8%**（利空）— AMD大跌8.01%，對台股板卡與AMD晶片代工供應鏈（健策3653、技嘉2376）產生評價修正。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
+10. `[2026-12-05 05:00]` **博通財報發布前大跌**（利空）— AVGO修正7.82%，影響台股網通晶片與ASIC伺服器次產業（智邦2345、世芯-KY 3661）的籌碼安定度。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AVGO)
 
 ## 美股驅動因素
-- 輝達監管風暴與中國銷售管制擴大，打破市場對AI成長無虞的預期，機構資金迅速進行部位去槓桿。
-- 費半指數與美股科技巨頭集體重挫，風報比極度不對稱，市場短期進入避險恐慌模式。
-- 博通財報前夕成為市場評估AI硬體Capex是否續強的關鍵支柱，財報公佈前機構減碼觀望氣氛濃厚。
+- 費半指數與輝達大跌引發全球科技股避險情緒，機構法人加速轉移部位至防禦型資產。
+- 反壟斷與監管政策預期差增加，導致AI領頭羊高估值面臨拉回修正。
+- 台積電ADR溢價雖然縮小但仍維持正溢價，顯示長線資金仍肯定其先進製程獨占地位。
 
 ## 台股大盤預判
-預計台股開低跳空回測，短線下尋 38500 點整數關卡支撐，上方壓力看 39500 點。
+預計下一交易日開低測試38000點整數關卡支撐，極限區間37800-38500點。
 
 ## 開盤策略
-
+開盤若跳空開低，13:00前未站回VWAP暫不加碼；多頭部位僅限轉折K線確認後逢低分批建立，不對稱風報比小於1.5嚴禁進場。
 
 > 由川大帝MAGA（gemini・gemini-3.5-flash）依 Python 濃縮美股數據產生，出處連結與時間取自 Yahoo Finance／新聞原始資料，0 Claude Token。

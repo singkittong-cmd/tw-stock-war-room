@@ -33455,7 +33455,58 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "預計台股開低跳空回測，短線下尋 38500 點整數關卡支撐，上方壓力看 39500 點。"
+    },
+    {
+      "key": "maga|TAIEX|premarket|2026-12-07 17:00:44",
+      "member": "maga",
+      "member_name": "川大帝MAGA",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-07 17:00:44",
+      "target_date": "2026-12-08",
+      "price_at": 38886.28125,
+      "direction": "偏空",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "費半 -6.40%、TSM 溢價 10.48%"
+    },
+    {
+      "key": "chairman|TAIEX|premarket|2026-12-07 17:00:44",
+      "member": "chairman",
+      "member_name": "巴董事長",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-07 17:00:44",
+      "target_date": "2026-12-08",
+      "price_at": 38886.28125,
+      "direction": "偏空",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "預計下一交易日開低測試38000點整數關卡支撐，極限區間37800-38500點。"
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-07 17:00:28",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-07 17:00:28",
+      "target_date": "2026-12-08",
+      "price_at": 38886.28125,
+      "direction": "偏空",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "偏空警戒：美科技股重挫引爆台股崩跌逾2千點，外資續提款台積電並轉向避險與特定轉機個股。"
     }
   ],
-  "updated_at": "2026-12-07 12:37:46"
+  "updated_at": "2026-12-07 17:01:44"
 }
