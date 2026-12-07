@@ -24,6 +24,7 @@ import json
 import os
 from datetime import datetime
 
+from tools.atomic_io import write_json_atomic  # noqa: E402
 from tools.batch_prefetch import run as prefetch_run  # noqa: E402
 from tools.finmind_cli import round_tick  # noqa: E402
 from tools.portfolio_intraday import load_prefetch  # noqa: E402
@@ -182,10 +183,7 @@ def build(fetch=True, force=False):
         "missing_kline": missing,
         "stocks": stocks,
     }
-    tmp = STANDBY_PATH.with_suffix(".json.tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-    os.replace(tmp, STANDBY_PATH)
+    write_json_atomic(STANDBY_PATH, out)
     return out
 
 

@@ -38,6 +38,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
+from tools.atomic_io import write_json_atomic  # noqa: E402
 from tools.kline_patterns import analyze as zhu_analyze  # noqa: E402
 from tools.yahoo_quote import YahooError, fetch_daily  # noqa: E402
 
@@ -195,10 +196,7 @@ def save_json(stock_id, role, data, mode=None, source="tools/finmind_cli.py"):
         "source": source,
         "data": data,
     }
-    tmp = path.with_suffix(".json.tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(to_native(payload), f, ensure_ascii=False, indent=2)
-    os.replace(tmp, path)
+    write_json_atomic(path, to_native(payload))
     return path
 
 

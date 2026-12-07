@@ -22,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from tools.atomic_io import write_json_atomic as _atomic_json  # noqa: E402
 
 import argparse
 import json
@@ -302,11 +303,7 @@ def resolve_stocks(cli_stocks):
 
 
 def write_atomic(path, payload):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".json.tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(to_native(payload), f, ensure_ascii=False, indent=2)
-    os.replace(tmp, path)
+    _atomic_json(path, to_native(payload))
 
 
 # 已有新鮮檔案（且上次無資料缺口）時不重抓，節省 FinMind 額度（未登入 Token 每小時約 300 次）。

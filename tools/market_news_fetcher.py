@@ -17,6 +17,9 @@ sys.stderr.reconfigure(encoding='utf-8')
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from tools.atomic_io import write_json_atomic  # noqa: E402
 
 import argparse
 import json
@@ -163,10 +166,7 @@ def run(limit=45, max_age_hours=48):
         "news": news,
     }
     NEWS_DIR.mkdir(parents=True, exist_ok=True)
-    tmp = RAW_PATH.with_suffix(".json.tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False, indent=2)
-    os.replace(tmp, RAW_PATH)
+    write_json_atomic(RAW_PATH, out)
     return out
 
 

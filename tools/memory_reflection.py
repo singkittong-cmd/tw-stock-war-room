@@ -27,6 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from tools.atomic_io import write_json_atomic  # noqa: E402
 
 REPORTS = ROOT / "reports"
 MEMORY_DIR = REPORTS / "memory"
@@ -58,11 +59,7 @@ def _read_json(path, default=None):
 
 
 def _write_json(path, payload):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".json.tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2, default=str)
-    tmp.replace(path)
+    write_json_atomic(path, payload, default=str)
 
 
 def _f(v):

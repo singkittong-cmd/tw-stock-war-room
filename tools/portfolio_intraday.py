@@ -25,6 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from tools.atomic_io import write_json_atomic  # noqa: E402
 
 # MIS 抓取函式由報價引擎提供；在此重新匯出，intraday_sentinel / dashboard 沿用原名稱
 from tools.realtime_quote_engine import (  # noqa: E402,F401
@@ -315,11 +316,7 @@ def load_portfolio(path=PORTFOLIO_PATH):
 
 
 def save_portfolio(rows, path=PORTFOLIO_PATH):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(".json.tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(rows, f, ensure_ascii=False, indent=2)
-    os.replace(tmp, path)
+    write_json_atomic(path, rows)
 
 
 def load_status(path=STATUS_PATH):
@@ -409,11 +406,7 @@ def update_snapshot(targets, quotes, positions):
         stocks[sid] = entry
     snap["stocks"] = stocks
     snap["updated_at"] = datetime.now().isoformat(timespec="seconds")
-    SNAPSHOT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    tmp = SNAPSHOT_PATH.with_suffix(".json.tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(snap, f, ensure_ascii=False, indent=2)
-    os.replace(tmp, SNAPSHOT_PATH)
+    write_json_atomic(SNAPSHOT_PATH, snap)
 
 
 def run(stock=None, save=True):
@@ -444,11 +437,7 @@ def run(stock=None, save=True):
         "totals": _totals(all_positions),
     }
     if save:
-        STATUS_PATH.parent.mkdir(parents=True, exist_ok=True)
-        tmp = STATUS_PATH.with_suffix(".json.tmp")
-        with open(tmp, "w", encoding="utf-8") as f:
-            json.dump(status, f, ensure_ascii=False, indent=2)
-        os.replace(tmp, STATUS_PATH)
+        write_json_atomic(STATUS_PATH, status)
         try:  # 學習資料庫：依時段追加實盤快照並回溯驗算預測（失敗不影響報價）
             from tools import learning_engine
             learning_engine.on_price_update("portfolio_intraday")

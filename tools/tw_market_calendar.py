@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from tools.atomic_io import write_json_atomic  # noqa: E402
 
 STATE_PATH = ROOT / "reports" / "simulation" / "market_calendar_state.json"
 PROBE_AFTER = dtime(9, 10)             # 開盤 10 分鐘後才實測報價
@@ -117,10 +118,7 @@ def next_trading_day(day, include_today=True):
 
 
 def _save_state(state):
-    STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    tmp = STATE_PATH.with_name(f"{STATE_PATH.name}.{os.getpid()}.tmp")
-    tmp.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
-    os.replace(tmp, STATE_PATH)
+    write_json_atomic(STATE_PATH, state)
 
 
 def probe_volume(now=None):

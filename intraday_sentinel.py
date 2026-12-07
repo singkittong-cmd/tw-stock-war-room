@@ -29,6 +29,7 @@ from dotenv import load_dotenv
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from tools import fast_team_runner, llm_router  # noqa: E402
+from tools.atomic_io import write_json_atomic  # noqa: E402
 from tools.claude_runner import run_prefetch  # noqa: E402
 from tools.line_notifier import is_line_configured, push_text  # noqa: E402
 from tools.portfolio_intraday import (  # noqa: E402
@@ -122,11 +123,7 @@ def in_trading_hours(now=None):
 
 
 def write_json_atomic(path, data):
-    path.parent.mkdir(parents=True, exist_ok=True)
-    tmp = path.with_suffix(path.suffix + ".tmp")
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
-    os.replace(tmp, path)
+    write_json_atomic(path, data)
 
 
 class Sentinel:

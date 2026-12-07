@@ -17,6 +17,8 @@ import json
 import os
 import re
 import subprocess
+import tempfile
+import time
 from datetime import datetime
 from pathlib import Path
 
@@ -37,9 +39,33 @@ def _read(path, default=None):
 
 
 def _write(path, data):
-    tmp = path.with_suffix(path.suffix + ".tmp")
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    os.replace(tmp, path)
+    """原子寫檔：先建母目錄（全新容器可能還沒有 reports/），每次用獨立暫存檔名，
+    避免多個 Streamlit 連線同時啟動時互相把對方的暫存檔 replace 走而 FileNotFoundError。"""
+    parent_dir = os.path.dirname(os.path.abspath(path))
+    os.makedirs(parent_dir, exist_ok=True)
+    tmp_name = None
+    try:
+        with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=parent_dir,
+                                         prefix=".tmp_portfolio_", suffix=".tmp", delete=False) as f:
+            tmp_name = f.name
+            json.dump(data, f, ensure_ascii=False, indent=2)
+            f.flush()
+            os.fsync(f.fileno())
+        for i in range(10):  # Windows：其他程式正在讀／寫同一檔時 replace 可能短暫 PermissionError
+            try:
+                os.replace(tmp_name, path)
+                break
+            except PermissionError:
+                if i == 9:
+                    raise
+                time.sleep(0.05 * (i + 1))
+        tmp_name = None
+    finally:
+        if tmp_name and os.path.exists(tmp_name):
+            try:
+                os.remove(tmp_name)
+            except OSError:
+                pass
 
 
 def split_premarket_alert():

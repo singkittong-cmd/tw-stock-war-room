@@ -22,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
+from tools.atomic_io import write_json_atomic  # noqa: E402
 
 import argparse
 import json
@@ -165,10 +166,7 @@ def run(save=True):
         "results": results,
     }
     if save:
-        tmp = RADAR_PATH.with_suffix(".json.tmp")
-        with open(tmp, "w", encoding="utf-8") as f:
-            json.dump(out, f, ensure_ascii=False, indent=2)
-        os.replace(tmp, RADAR_PATH)
+        write_json_atomic(RADAR_PATH, out)
         try:  # 學習資料庫：依時段追加實盤快照並回溯驗算預測（失敗不影響監控表）
             from tools import learning_engine
             learning_engine.on_price_update("watchlist_intraday_radar")
