@@ -5,38 +5,39 @@
   "autopilot_mode": "cloud_master",
   "started_at": "2026-12-07 10:31:09",
   "date": "2026-12-08",
-  "scans_today": 581,
-  "triggers_today": 30,
-  "meetings_today": 30,
-  "trades_today": 1,
+  "scans_today": 792,
+  "triggers_today": 42,
+  "meetings_today": 42,
+  "trades_today": 2,
   "cooldowns": {
-    "1519": "2026-12-08 10:46:03",
-    "8299": "2026-12-08 11:38:15",
+    "1519": "2026-12-08 12:30:17",
+    "8299": "2026-12-08 12:16:05",
     "2357": "2026-12-08 09:20:54",
-    "2603": "2026-12-08 11:34:46"
+    "2603": "2026-12-08 12:25:20",
+    "1560": "2026-12-08 12:29:07"
   },
-  "patrol_slot_done": 7,
+  "patrol_slot_done": 10,
   "daily_close_settled_date": "2026-12-04",
   "last_trigger": {
-    "at": "2026-12-08 11:38:15",
+    "at": "2026-12-08 12:35:06",
     "items": [
       {
-        "type": "HIT_ENTRY",
-        "stock_id": "8299",
-        "text": "群聯 現價 1670.0 達建議買進價、五檔委買比 0.77",
-        "label": "🎯 達建議買進價"
+        "type": "PATROL",
+        "stock_id": null,
+        "text": "12:35 定時巡檢盤面強勢突破機會",
+        "label": "🕒 定時巡檢"
       }
     ]
   },
   "last_meeting": {
-    "at": "2026-12-08 11:38:15",
-    "trigger": "🎯 達建議買進價 8299",
+    "at": "2026-12-08 12:35:06",
+    "trigger": "🕒 定時巡檢",
     "executed": 1,
-    "rejected": 0,
+    "rejected": 1,
     "engine": "gemini",
-    "total_equity": 974049,
+    "total_equity": 973930,
     "errors": [],
-    "elapsed_sec": 24.1
+    "elapsed_sec": 23.2
   },
   "last_settlement": {
     "date": "2026-12-04",
@@ -60,27 +61,27 @@
     "latency_sec": 1.18
   },
   "last_sync": {
-    "at": "2026-12-03 11:56:25",
+    "at": "2026-12-08 11:38:55",
     "what": "成交後寫回帳本",
     "ok": true,
-    "detail": "811d024"
+    "detail": "96e54d5"
   },
   "last_error": {
     "at": "2026-12-07 10:55:18",
     "where": "主迴圈",
     "error": "KeyError: 'tools.realtime_quote_engine'"
   },
-  "last_heartbeat": "2026-12-08 11:38:40",
+  "last_heartbeat": "2026-12-08 12:35:29",
   "phase": "TRADING",
   "status": "⚡ TRADING (盤中背景自動盯盤中，每 15 秒更新報價並檢查進出場，一路跑到 13:30 收盤)",
   "auto_trade_enabled": true,
   "provider": "gemini",
   "next_open": "2026-12-09 09:00:00",
   "prefetch_done": "streamlit_cloud|2026-12-08",
-  "last_tick_at": "2026-12-08 11:38:15",
-  "last_tick_elapsed_sec": 1.04,
+  "last_tick_at": "2026-12-08 12:35:06",
+  "last_tick_elapsed_sec": 0.37,
   "last_scan_errors": [],
-  "total_equity": 974587,
-  "holdings_count": 1,
+  "total_equity": 974049,
+  "holdings_count": 0,
   "quote_delay": null
 }

@@ -4,15 +4,32 @@
   "initial_capital": 1000000,
   "target_return_low_pct": 10.0,
   "target_return_high_pct": 20.0,
-  "cash_balance": 974049,
+  "cash_balance": 834330,
   "realized_pnl": -25951,
-  "unrealized_pnl": 0,
-  "market_value": 0,
-  "total_equity": 974049,
-  "total_return_pct": -2.6,
-  "holdings": [],
+  "unrealized_pnl": -656,
+  "market_value": 139600,
+  "total_equity": 973930,
+  "total_return_pct": -2.61,
+  "holdings": [
+    {
+      "stock_id": "1560",
+      "name": "中砂",
+      "shares": 200,
+      "avg_cost": 698.595,
+      "cost_total": 139719,
+      "entry_date": "2026-12-08",
+      "current_price": 693.0,
+      "odd_price": 698.0,
+      "stop_loss": 666.4,
+      "target_price": 789.0,
+      "buffett_thesis": "投信連 9 買鎖碼，股價回測 MA20 支撐。雖今日下跌但未破關鍵支撐，利用盤中回檔建立 13.8 萬部位，符合單檔上限與現金水位規定。",
+      "market_value": 139600,
+      "unrealized_pnl": -656,
+      "unrealized_pct": -0.47
+    }
+  ],
   "status_note": "🟢 模擬室盤中交易運作中",
-  "updated_at": "2026-12-08 11:38:39",
-  "last_trade_timestamp": "2026-12-08 11:38:39",
-  "last_trade_id": "T0046"
+  "updated_at": "2026-12-08 12:35:29",
+  "last_trade_timestamp": "2026-12-08 12:35:29",
+  "last_trade_id": "T0047"
 }
