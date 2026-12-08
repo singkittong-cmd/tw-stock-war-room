@@ -1078,5 +1078,29 @@
     "target_price": 385.0,
     "team_discussion": "",
     "buffett_verdict": "【系統風控】現價 341 ≤ 停損 355.5，依紀律停損出清"
+  },
+  {
+    "trade_id": "T0046",
+    "timestamp": "2026-12-08 11:38:39",
+    "stock_id": "1216",
+    "name": "統一",
+    "action": "EXIT_STOP",
+    "price": 76.8,
+    "shares": 2500,
+    "gross_amount": 192000,
+    "board_shares": 2000,
+    "board_price": 76.8,
+    "odd_shares": 500,
+    "odd_price": 76.8,
+    "odd_price_source": "零股成交價",
+    "price_note": "【整張價 $76.8】×2,000 股＋【零股價 $76.8（零股成交價）】×500 股",
+    "fee_and_tax": 738,
+    "net_amount": 191262,
+    "realized_pnl": -300,
+    "cash_after": 974049,
+    "stop_loss": 75.7,
+    "target_price": 82.6,
+    "team_discussion": "籌碼王與 K 線技術人對投信連賣與趨勢轉弱達成共識，新聞達人防禦題材失效。",
+    "buffett_verdict": "股價跌破 12/07 低點且投信持續連賣，外資急翻疑隔日沖，不符防禦標的預期，依 K 線停損位 75.7 執行出清以保全資本。｜停損 None｜目標 None"
   }
 ]
