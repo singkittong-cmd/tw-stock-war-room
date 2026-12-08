@@ -1,35 +1,34 @@
-# 📰 今日全市場重大財經新聞快報（2026-12-07 17:00）
+# 📰 今日全市場重大財經新聞快報（2026-12-08 16:35）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-新聞達人昨日假設區間震盪失效，大盤因美股重挫實際跌幅高達 -5.07%，後續不再以區間視之，一律改依趨勢方向與法人實際資金流向嚴格判斷。
+昨日看空後大盤小幅收漲+0.23%，空方訊號需等待收盤確實跌破確認，當短線跌幅過大且低檔乖離過高時嚴禁盲目追空。
 
-## 一句話結論（新聞情緒：偏空警戒）
-美科技股重挫引爆台股崩跌逾2千點，外資續提款台積電並轉向避險與特定轉機個股。
+## 一句話結論（新聞情緒：分歧震盪）
+全球半導體銷售維持正成長，然台股外資持續賣超且量縮千點震盪，需防範急跌後低檔乖離過大的過度追空風險。
 
 ## 今日財經新聞 TOP 10
-1. `[2026-12-07 16:57]` **外資僅賣107億台股急跌兩千點，權值股承壓引發市場警戒**（利空）— 外資現貨賣超金額不大但指頭指數暴跌，顯示內資與高槓桿資金恐慌退場，短線大盤波動劇烈。 [🔗 來源：三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE85VUlxX0hmT25qSXBrM0pDYkZuNmhBV0dHSHNMUmZZdEZWQmdlOEF6ZUtVSXo5YkYyN3ZRZXd1bFJBOGlBOXZBNjdPbw?oc=5)
-2. `[2026-12-07 16:53]` **美科技股重挫引爆賣壓，台股高估值族群成受災區**（利空）— 海外科技股回檔引發市場去槓桿賣壓，估值偏高的科技股面臨修整壓力。 [🔗 來源：工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uTXlrU2ozc1Q1VzQyeU45eEdvZjBQUHpWYll0SGcycUI5c2xYQlhrY3RHSld0NkZnOGtTUFIzN2QzakpYbldVNU5hWFVLLWpmT1d6b045djVvQUVKdWdZ?oc=5)
-3. `[2026-12-07 16:52]` **國泰世華展望明年台股挑戰5.4萬點，央行具升息空間**（中性）— 機構對中長期基本面抱持肯定看法，但短期升息預期可能壓抑資金流動性。 [🔗 來源：UDN](https://news.google.com/rss/articles/CBMickFVX3lxTE9PUmpZRkdpMHhpY2U3bkJsYzh5S1Y1blI1bm5vRnVDN2tZQW8zVWxUcWlhX3FBaVRuaHpQUE5kTmNmOFV1WXZFSU4yWlhYZFBBMG05SWVMdlVLdXZpMkt2WlRIRC1kaFAtb0NIS2ozbjl1UQ?oc=5)
-4. `[2026-12-07 16:48]` **信邦苗栗銅科廠動土，深化半導體領域布局**（利多）— 信邦擴建新廠強化半導體設備與線組布局，後續產能效益可期。 [🔗 來源：台視全球資訊網](https://news.google.com/rss/articles/CBMikgFBVV95cUxQeG1Yb0pudjNldjhxbVV3cmRDYWFnb0hkUExJZXpjQ29FNHpKeDN0R1EzSXVvbDhaM2RHemNGNDlpR1YwN0hyOGdCNUJ5V1gzeXRCQ1htdjJBZ0tFTGR1Yk9wTUd4bTNwdnRvSWhPZVZpLWRqX1puUnNTWE03NkZMVzdQT1JWWkZvU3EzcU9GNS1hdw?oc=5)
-5. `[2026-12-07 16:45]` **三大法人買賣超：外資逆勢買超緯穎、創意**（利多）— 大盤崩跌之際，外資逆勢買超緯穎與創意等矽智財及高階伺服器股，展現基本面強韌度。 [🔗 來源：永豐金證券](https://news.google.com/rss/articles/CBMiuwRBVV95cUxNQjlQR3BpRlFSZW93R3o4NGlRWTl1Wk8wSy03eGV6UkhkQzZDYy1vak1jTEgzb1FfZU1WOGljTFJNNTNVRlQ2bXlMQnJqT2JBMjVrOVdfMG9MSWdMbHd0aFY1QWI0UjNjYWNzUndMMk16RzVTUVUtM1dpNnEyWkNISW5EU2g1bXQ1WFJ3a1pTaGcwVExJTzBrbWZGSERzbGh0WU9CVWlvN1BteDg3MkRfSC1qOUVydWZ1c0ZsX0U2MENiU3doVlh6bU1jUGc4SXZCX2NPWWxIYW5NWkhFYjNBQnBZMUNlaklYSmQxQ1duR3EtZlJyQTJhMWdVcS1EaGJTQk9Na2xfTmROa1B1N19ZTGp6alAySjNCUXNxNm50cGNMTXRMWGo0aG5aX3ZXc0lPV2hNalZSeWYtRlRZc1ZKbFhhOG5iaEFhSzA1U0M0UEd6aWZ2RE9YSDVOVE9Hb09JbGpqZ211d0E3SEJqR2lRanVQcHFzYTYwS0NTYUxMWDhvd05PTkZQN2kwZURfeTNXcVRrWi1mMS1rMGtEOHVNS24yNnhleFNuVEc5VXpaWHphZEl0UzhIZ2hPdGoxS3JPWkUxR3o2T0tXSDV2MXpKMmMzR2x3M1owcE1Zekp2dDBKdkVvYUNnZE5TNzFmTVIwTEFzMnJ2bWJuVzlWMnFxS2tQSlNzUWlQNnFOdk9MR2NEY3pybG5Tenl2N3lvY0kxRU5OV0pXYjFiajlGU2hBWDdyY3gyRGkwWjln?oc=5)
-6. `[2026-12-07 16:41]` **台股重挫2077點，金融股遭外資連11提款**（利空）— 外資持續對權值金融股進行提款，金融族群籌碼面受壓。 [🔗 來源：自由時報](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tb3B5NHlDV2JfVGVaY1ZVby1JVW55SVRLbEE4XzdaQ2F2UEtCdlRIWWR3UUVaUF9mUkVBRmlKWTVDQW1XQllEMkgzbV9LRTUxNEowWXBLNDY?oc=5)
-7. `[2026-12-07 16:38]` **黃仁勳聽證會牽動市場神經，固收ETF吸金避險情緒濃**（利空）— AI產業政策監管不確定性影響市場信心，資金流入固定收益產品避險。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6682879)
-8. `[2026-12-07 16:34]` **台股失守39000點，外資現貨賣壓驟減並加碼期貨多單**（利多）— 現貨賣壓減緩且外資於期貨市場布局多單，暗示下檔尋求支撐企圖。 [🔗 來源：理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE10cE93a0M3U0x0SXVGOEE1YnM3YWZRemNuMlZPV25acmowdW01R2poQVF4QU9lbHlZZE11czFqQVFzV0F6d0h5X3pSQy1Sa2Q3endVSEJSX0xBTnNtSldpbnNvR3NPVUktTGhDdTYxRQ?oc=5)
-9. `[2026-12-07 16:30]` **中國擬實施積極財政政策，陸股走低市場觀望氛圍重**（中性）— 區域市場對政策刺激反應平淡，總體經濟復甦力道仍需時間檢驗。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6681839)
-10. `[2026-12-07 16:27]` **外資賣超107億元提款台積電，反手敲進聯電、國巨**（中性）— 外資調節高價權值股台積電，將資金轉移至成熟製程聯電及被動元件龍頭國巨進行防禦性布局。 [🔗 來源：Yahoo股市](https://news.google.com/rss/articles/CBMiuwNBVV95cUxOZVU3ZDUyZ25SVlZQMHpwckEtWklLRnNIZFlCS0V6VlI5ZnNjemJWaU1CczVuUm5sZjRXM00tNy1ENWVKa092X2NoMmhXZWxUOXZySU9FQnBPUDRWTjJ5amd1SWVCbXlVSFozazh4cWV1T21GLUZDZk5WdlRLdU42N2lhSjZYWVd6dDR4WTlqdWRpQUVZRkZVSTRoTENSRHVmR1E3Ny1MV3JDWUloX2JzX3ZWb1RFMG5yQlNBVnpwSEZNLWoxSjB3UENzZkNvMlpyb1d0dmpob1Z1UlJvUXdkNWZWMUFjcDR3cl9JTzZwUV9GbVRjV0VySVlYZUE1dEs0RXFCSEhjZTl0amw3cUlfZkcwS1VmVWNtSVB5Qm1lbmJzb2JydXlCbFdWTDlnZ2xGRXZLa0RkbVdsckpqSG04SU1ZNXROMGFLNlJ2Q25rRHV4UWtNdEd5Rko5MXVWM1poaWtlUnN3RTRNRXFPa3BqRUlnd2VjM0R2cTBhVG1FMG0yTkpnWE40UEtqRkEyeTdER25wdl9ueDZFTkF0ekR6U3lZM1ZjRVZ3STROUzh1TmdfQkNnWFRQdkQwYw?oc=5)
+1. `[2026-12-08 16:02]` **全球半導體連20個月正成長 10月銷售達1827億美元**（利多）— 全球半導體銷售額持續擴張，顯示產業基本面需求仍強，提供中長期底部支撐。 [🔗 來源：TechNews 科技新報](https://news.google.com/rss/articles/CBMifkFVX3lxTFBYb1lwZzZVNV8wNk5IZXZ0ZTJjTmphSVlXOF9JRFl4SjZUa21sUmVCSUFnVElLRzBQenlKLUFjT2JTSXlya3lqNk9PUVRUSVpmUDhJUkw4Y3pjcEItUEl2MmotcmV6aDBiZGk0RldkUWY3S29KQ2hyc1dIbURHQQ?oc=5)
+2. `[2026-12-08 15:55]` **立碁法說會：矽光子一條龍搶攻AI商機**（利多）— 立碁宣示朝百億營收邁進並布局矽光子技術，有利AI光通訊題材資金聚焦。 [🔗 來源：udn](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EeTBBVnhndy1ZdjNMS242Nmh6ZFo1QWFmeG5PeG40Y2dTUjRCOEFscURjNUFRZU5melB1NlhSLXRQU3h3QzVtR0dLVkxVNnM30gFWQVVfeXFMUEpjRjhPZzBJODJzd2ItZVRnRlhJRnVHa2x5Mzk1dWNyMzlrMU5FajZ4cWF0UXNEaHlWM25ZcTdBQkZUY281aVNLeWlPSGFRTXNrd0FMYUE?oc=5)
+3. `[2026-12-08 16:30]` **宸曜電軍工、半導體雙引擎啟動 明年專案數估增近四成**（利多）— 宸曜明年專案數量預計增長近40%，軍工與半導體布局逐步顯現業績效益。 [🔗 來源：自由時報](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hWFNxSDBGZzFHSkw5U0E2aklOWW1Rd1VRcGVqcVM4bGRsamJ6a2hGT3RxS1g1eGFQeFRjbHVId0FmeURNc0YxWFVwb2hnVGR2aUdHcG03b2U?oc=5)
+4. `[2026-12-08 16:01]` **台股小漲90點 三大法人賣超281億元**（利空）— 大盤反彈但三大法人仍維持提款狀態，大盤仍受籌碼面賣壓籠罩。 [🔗 來源：Yahoo新聞](https://news.google.com/rss/articles/CBMi5AJBVV95cUxNNzhueFBzdmJLd2lId3A2VVdrVlB4b0wxdTIzMllEVXNLMmVfSUFSRC1UOHJUdW0tQlBLOC1PamhsTG5FaTZaVS1wTVRtaXBRMTh4ZjN0eXpHQkZjVlVDa3hlUzREMkZwN2NwSlhWdE9oR1lSZ19DN2ZpU2FrWll2bFJSMkJXQjVKYmVMYVpxY3R1dmtVdU5fWWVqMmtpYUlyMVJfR2dPckoyQklfNV9ZYlBmek45ekZ0N2NyQ0g3UVlxR1htTzBWbWtsYzhaSXYwSnpTOUNMNjlhdC1UbEczdlVjTnp5T0Vmc0QyY3U0YXVkam82WmVIczBXX1NoTGhmWjdyM1VKb1VySjhWNWdhZzJ6b2pjM0ZaOXFMUzJCR1dBUHVXR0VkS2tXWWs3TTR6WlF4RE0zSXNvNkZPdFFQWXBZVGkyOXZGTHJmWEs0aEp0M18zWmszV1FnUlN6VGtCWWlBcw?oc=5)
+5. `[2026-12-08 16:06]` **外資倒貨249億 台股量縮收漲90點**（利空）— 外資持續倒貨且成交量縮至6245億，顯示反彈動能有限、追價意願不足。 [🔗 來源：Yahoo股市](https://news.google.com/rss/articles/CBMiygJBVV95cUxORGEzVEtTX05lVUhER1hLelBUbzROQ0lKUmpsQVg0dktJRzRPWUdld084RDU3YkVvQXlCVGQ4ZHJsTEo4WlZ3SWxCZDFxcXFlNC1BN2hBZzlCNGVzcDkxOE9KZWVLMkV4RWtrOUUyLVltdVZvQWhGOW16VzItS0R5dmtvaWhBS1JXWlQxMjlaWGdIY1BvY256QnZvWkhuVFNjVEFXdWwxQzkwT1V4MWFhMWZKcHl5ODhwbDYxWGxtajQxU1Q0ZWx3ZjAwRHIyS1VCRGpCcVNQNUlZZ3JPZlBQUEduUHFobzZJT1FLRWpDVVdGRXhmZUlHX0M1U2ExTzNxS2Fjb1B1dmxWNnRqWG52YUdiQVA5V3c5SXdUREhCSUVOd1hxOUYzeHNsdENDVDNJb19fMnpGZDBHSVd0bHNJWjNNTWVoeGY3UFE?oc=5)
+6. `[2026-12-08 16:17]` **台股高低震盪千點收38976 成交量縮僅6245億**（中性）— 大盤出現千點劇烈震盪，量縮預示多空觀望，短線波動風險仍顯著。 [🔗 來源：非凡新聞台](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDMHItc0RMQVZZU2pYOGlFX3BadHhVektzNUd4TWxMYUdaeDhJX3Z6blRKNlpVZU45SlM4THhwOXdwbnhSSEV4c3M5Z2tjZTBJRUhiazR5Vlk3OS1j?oc=5)
+7. `[2026-12-08 15:49]` **台股ETF受益人11檔逆勢創高 高息型吸睛**（利多）— 內資與零售資金湧入高股息ETF，提供台股下檔一定程度的被動買盤支撐。 [🔗 來源：udn](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pN1UtVElWZFVWNWNCNmlBajdpbXc4Tkg5TUF1clM4aDgweE5NXzFEbXI3NW5fWUxIam4xeFRrRDZxSVVjNU1DSkdBS1k1eXpRRE9n0gFYQVVfeXFMTkN4Sko2Tm5mT3l4NEtpQUtzSHlENmcxTmZVNy1zbGcwZ3ZFbGgycFJlVDhUcVhWYWY2WW80NHk1dXNXbF80QU02dzc5c2VaQ2J1TTBkaktQSg?oc=5)
+8. `[2026-12-08 15:36]` **記憶體基本面與股價背離 外資持續殺出**（利空）— 南亞科與華邦電面臨資金逆風與外資賣壓，短線記憶體族群籌碼面受壓。 [🔗 來源：旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTE9tdXZkNTkyVmIwSTFPSTh6dG5rUDRLSFZhbEJ3VW93OGNUODE2U3hwVFNpbnl0Rm15eVVabUoxd1RINUxWQkpPcFNyY2tQYVZyQ1FEcmprbDRjLUUyWUhKVS1vcXNMcUJJX0E?oc=5)
+9. `[2026-12-08 15:50]` **小米第三季淨利潤暴跌68.4%**（利空）— 消費性電子需求復甦不如預期，手機出貨放緩恐波及相關供應鏈估值。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6684148)
+10. `[2026-12-08 15:40]` **Touch Taiwan更名Tech Taiwan聚焦AI應用**（利多）— 產業展覽轉型聚焦AI領域，有利帶動中長期AI硬體與應用端話題熱度。 [🔗 來源：自由時報](https://news.google.com/rss/articles/CBMiWEFVX3lxTE03cEt3cThPV1hRZFNTSnY1aU1HQmFRbnhZRUN6Q0hNbXJpWFNYaEJ1c0Q2cFhyQndOcldHckJGTThKbk4zcGJGVFVhT0pSVHFySGxBN3AxcjU?oc=5)
 
 ## 熱門題材
-- 半導體與IC設計 (3443創意)
-- 被動元件 (2327國巨)
-- 晶圓代工 (2303聯電)
-- 廠務建廠與設備 (5430信邦)
+- 半導體/矽光子 (13 立碁)
+- 軍工與工業電腦 (1 宸曜)
+- 高股息ETF資金流 (15 00919)
 
 ## 非持股潛力觀察名單
-- 3443 創意：大盤暴跌下逆勢獲外資買超青睞，矽智財題材具基本面支撐。
-- 2327 國巨：外資提款台積電後反手敲進防禦，被動元件具資金避風港屬性。
+- 8111 立碁：法說會宣示矽光子一條龍布局，搶攻AI商機並目標2027年起邁向百億營收。
+- 6922 宸曜：軍工與半導體雙引擎，預計明年專案數增長近四成。
 
 ## 風險警示
-- 大盤失守MA20且呈現空頭趨勢，高槓桿多單需留意斷頭賣壓擴大風險。
-- AI伺服器PCB與散熱等轉弱族群短期面臨法人連續提款，暫宜觀望。
+- 三大法人賣超未停，外資單日持續倒貨249億，量縮反彈易遭逢高提款。
+- 消費性電子如手機出貨衰退影響供應鏈利潤，相關個股短期承壓。
 
 > 由新聞達人（gemini・gemini-3.5-flash）依 Python 濃縮新聞產生，出處連結與時間取自爬蟲原始資料，0 Claude Token。

@@ -1,223 +1,235 @@
 {
-  "updated_at": "2026-12-07 17:00:05",
+  "updated_at": "2026-12-08 16:35:27",
   "errors": [],
   "count": 25,
   "news": [
     {
-      "title": "‘Trial By Headlines’: Hugging Face CEO Defends Jensen Huang Amid Nvidia Controversy, Slams Backlash as Po",
-      "source": "Benzinga",
-      "pub_date": "2026-12-07 16:49",
-      "epoch": 1796633360,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS29CejNtLXo5SGczbnNsVjQ4ZWFkY3BrN2VJNk9ReHdlQTAtaGZWNFNBRWZ1WmZxdU9qbHotVndLanRnUmdSUGdVS1Z0VUxlSFAyRG5kYVpuOHdHVkQ1VHJ6THBsVzRPaXptNUs1WDVnVTlzdHZuUDB6U29SZ2hvUGlPZG43eGloR05Tb213?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "European shares slip as Nvidia jitters, central bank rate-hike week weigh",
+      "title": "Stocks mostly rise after two-day drop but AI worries linger",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 16:35",
-      "epoch": 1796632500,
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-slip-nvidia-jitters-083500716.html?.tsrc=rss",
+      "pub_date": "2026-12-08 16:23",
+      "epoch": 1796718216,
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "TSMC Commits Another $100B to Its Arizona Chip Campus as Demand for Advanced Chips Surges",
-      "source": "AI Insider",
-      "pub_date": "2026-12-07 16:26",
-      "epoch": 1796631973,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcl9SVnN2b0tST1FnTGU4TzZYeFJ3YXpqWkdBTXRRcFJhZndjU1JoTDhOUDlrdm0wSmc5UXJnam5rTVh1Q3FDbGtKWlpsUzdLdHpKajhjWFRxdG9uX1pycjI4OUFUamcxXzdoenBUTmJWOXZma1ZrdFRQbnNmM0tXMkRUUDZidTNjZXBWSXdVSm1SeDRvZ0pxSDZZWUxoVjNvbnpVS0VfTXB0V1NCeTBGTFNMNWg0RlBzUVIyTE91RGduVmU0?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Tech Turmoil to Roll Into This Week: Market Analysis",
+      "title": "Broadcom Q4 Preview: Analysts Expect Nearly Double Sales And Profit — But Will The Stock Shake Off AI Industry Weakness?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 16:19",
-      "epoch": 1796631566,
-      "url": "https://finance.yahoo.com/video/tech-turmoil-roll-week-market-081926906.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Broadcom And 2 More Top Value Stocks To Watch",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 16:10",
-      "epoch": 1796631057,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-2-more-top-value-081057469.html?.tsrc=rss",
+      "pub_date": "2026-12-08 16:12",
+      "epoch": 1796717543,
+      "url": "https://stocktwits.com/news-articles/markets/equity/broadcom-q4-preview-analysts-expect-nearly-double-sales-and-profit-but-will-the-stock-shake-off-ai-industry-weakness/cN501f5R9ux?.tsrc=rss",
       "symbols": [
         "AVGO"
       ]
     },
     {
-      "title": "Advantest Introduces ACS Edge 4.0 to Power the AI-Driven Test Cell Built on NVIDIA Grace Blackwell",
+      "title": "TSMC town hall at College Station High School",
+      "source": "KBTX News 3",
+      "pub_date": "2026-12-08 16:09",
+      "epoch": 1796717340,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVjJvMFN4S1VLSm4tVmI5Q21UenF0eXpEbFBiOGsybWVIVzc5bmNhMnNVVndXcm8tVFhRemdGUmZJX3hkVFduajhtSE96R2NlNFZ2RldfcjAxWGxIVzljbWlWejR4T3BqdmF0TEI1Q0RQS0xWRzNxTjB2cWRvWVVYQTY5R1BkM05B?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Hundreds voice opposition to proposed $22.6 billion TSMC project at Brazos County town hall",
+      "source": "KBTX News 3",
+      "pub_date": "2026-12-08 16:07",
+      "epoch": 1796717220,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ0VXVFRjMnE2cTRHWkFpQ1R3LWJ0b1duM1YyZ2tsakZvSXhOVXVIYkhFSHQ0LXJGcDQtdVJ2LXZxb0xwZ1F2VFh2Z2tOOURqN3FGd2Jva2VwMlA0SkJwRUJkWTVKVjluOXV0a0JKcUJQV3JhZlVTZGoyMjVyTVpxZ2YyT3dpNmhNMU96NS1Tc3JmVGNNRkhNMVljbkdtS1JxUGVLeTcxNnJpcXFxSFBOTG5kWktXeHc?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Taiwan weighs tighter export controls on advanced chips",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 16:10",
-      "epoch": 1796631000,
-      "url": "https://finance.yahoo.com/technology/ai/articles/advantest-introduces-acs-edge-4-081000704.html?.tsrc=rss",
+      "pub_date": "2026-12-08 15:36",
+      "epoch": 1796715378,
+      "url": "https://www.intellinews.com/taiwan-weighs-tighter-export-controls-on-advanced-chips/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Jensen Huang Returns To Washington As Nvidia Risks Loom; Adobe And Broadcom Earnings To Keep Investors Clued In",
+      "title": "China Controls About 90% of Rare-Earth Magnets. 2 American Stocks Trying to Break That Grip Have Been Cut in Half or Worse.",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 16:07",
-      "epoch": 1796630837,
-      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu?.tsrc=rss",
+      "pub_date": "2026-12-08 15:36",
+      "epoch": 1796715364,
+      "url": "https://www.fool.com/investing/2026/12/08/china-controls-about-90-of-rare-earth-magnets-2-american-stocks-trying-to-break-that-grip-have-been-cut-in-half-or-worse/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 16:06",
-      "epoch": 1796630765,
-      "url": "https://stocktwits.com/news-articles/markets/equity/samsung-skhynix-pricier-parts-china-micron-rival-tops-ai-memory-yield-estimates/cN5Wab5R9tM?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Dermatologist discusses Jensen Huang’s fingers",
-      "source": "Taipei Times",
-      "pub_date": "2026-12-07 16:00",
-      "epoch": 1796630452,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rTEFDNExHemhkYXBIeEJCV3ZoTlV2aTNSNW1RUTcyUm11dDRETlNrSW5oTlBhM3lIVWViLTB1QjIzRjRWRGY5SDAzODFRcGR1dnBhZVZXZFh4ZFV4cXhOSVJyZG1CTC1yckNMQnlDR2FHdEtGWVF0NDJn?oc=5",
+      "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It",
+      "source": "Just Security",
+      "pub_date": "2026-12-08 15:20",
+      "epoch": 1796714409,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
       "symbols": []
     },
     {
-      "title": "No evidence Nvidia CEO Jensen Huang broke law: Attorney general",
-      "source": "Anadolu Ajansı",
-      "pub_date": "2026-12-07 15:59",
-      "epoch": 1796630382,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaVB1MllsUFVRN0JBb2pDM1ZzWDBQaEoxbVRUZmhDZkd0eXo2azJpUWdjandMWHJFZlYwclczZ2c0ZWphS01vUGxab3dfR3FPQTVFQk1leXdUNlcwMWZKUVdIa0I0ZUF3V0piNHlDbVV6eVNnNVhUbkxIRjhuOFhDYmExcTByczJfRmxsY3U0d1c0QmRXVGc0WjhHb0doSk9neFhXelNxUQ?oc=5",
+      "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+      "source": "JHNewsAndGuide.com",
+      "pub_date": "2026-12-08 15:00",
+      "epoch": 1796713200,
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPWmFEeXNNdURBYlg2WHNWNC1lRWdKdFUzTVVKT2tHNktrUFZtaW9na0wxZFQ4bnpVS2pMWmowbEVrVTZ6dWUtVXpHbG1jdzhNVlktbzY3VVNWUlhiRXRPTnF3aXFaNmZzcjJyeFMtQ1FXRWVaUUZ0TFNMSXBEVU90d0tTMl8yc1NnRE9kcWNDOG1nQmJ1NnNaeE1rSVVVOTAyQVpvUmVwcThLeE9zX3VuRmpKWjA0NGw0U0J1UnlaQ0R3TGxBVks4bnhNck81cFdGbV9HejRoWjI0WVVGUkhhZGJNenZqbkJaaGY3RXlsYTZTYlZfY0FMWXlPbXdTekRRS0NzNnNWLXF6YXUxa1ZmSUZBSlFTaGs?oc=5",
       "symbols": []
     },
     {
-      "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 15:59",
-      "epoch": 1796630350,
-      "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Broadcom Stock At $317 Before Its Wednesday Report",
-      "source": "Trefis",
-      "pub_date": "2026-12-07 15:52",
-      "epoch": 1796629925,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGtDaVN2WlE4T3NncndJYk9vSVB5TC10S1dNZFVNQ0gzcjlyVGdkOHJyZDMwNVV3ZHRfelJRRVZjeUFnTWx6LXhWMGZwZG5TM3JHTmIyR1pqV253UkZGRmVqaFdKSUpTRlB4T2RHdkl3amExZENTdkxwVWs1Q055MlUzZ25DV1NXZmJ0RWFpclZIRXRGLTNtZ0hyeVlqOHhwUWw4RGd6NEV4RDE4b25j?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang testifies before Congress",
-      "source": "The Verge",
-      "pub_date": "2026-12-07 15:47",
-      "epoch": 1796629656,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound",
-      "source": "FXEmpire",
-      "pub_date": "2026-12-07 15:35",
-      "epoch": 1796628920,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM3VVR0ZidF9BaWZ5VzJJZWRmaUxHOUVreHE0cE9IWndhRE11MVRqeXA4LXZGUzRQY3dUWlVSODFUQVZhNHNVVnFKMDJ1cWVBRmRBT3NMdGxZa29Bbmh2M1g5TVBSMWlOUnJpWE85S0d4SjE1OWNMZ1NLQ0p6RVBOVHh3VDJad3huNDA0UV90ay1HcEtuM0gtdkpuSDk1ZzB5WG1IZVhQeFdHSko2RXJlbEd4RVV3Y1E2WUsxLTJ3?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nasdaq Dips Over 2% As Nvidia Shares Plunge; Investor Sentiment Weakens, Fear & Greed Index In ‘Fear’ Zone",
-      "source": "Benzinga",
-      "pub_date": "2026-12-07 15:33",
-      "epoch": 1796628781,
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTDlQRFdWbEN3VXRtS3J4bkpkc1FBeTgwTjRnZU1zX1picExUTW1ESlhDQmlVZWpfOUgzYWFDXzFya1B3LU5FMTJoZWM5T0VGUV9pY1A2N21EUUNDN0pneTNNUFlQY1BXUGJUN3ExVXpyWjRFaWVGMFcyS05BSmMyWHNzWm9hTTFlSUFnRWtEZzgxZXczMDBCd1pfUmYzM0t3c2FtV3ltbnhqQjFwYzhicXFLeXI1Tm5aUXdXNzJRQ3pfSkxFbUJfUjQ0VUw4VTU5c09uZjVNRU9xV05zNE8xQ3hfay1Uc0xqeDNrQ0JFWFhITXQt?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Global Stocks Slide as Nvidia Crisis Deepens AI Concerns",
+      "title": "Asian Stocks to Drop as Nvidia Woes Roil AI Trade: Markets Wrap",
       "source": "Bloomberg.com",
-      "pub_date": "2026-12-07 15:30",
-      "epoch": 1796628600,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQzFraldzNkk4b2tCdnpIcTEwX3FaSjd0Y0RvcTQ4NUJaTWxUblBkVG83LVpiWUhiYlhTdl9Db2dwZDZTOFd5MnBOdEw3bzV2bmlKNENOYWx4b0NHLTRSVFFJYmRQZ25sc1BXekQ0cTN1Wll6RENSRG1YU3YxWjcwQ1l0cjliWU1VR1hMTncyV3NHUXVRX0NzU1Njdm9hSDJTQm5ReV8tY21aM0E5N0h3?oc=5",
+      "pub_date": "2026-12-08 14:56",
+      "epoch": 1796712960,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5",
       "symbols": []
     },
     {
-      "title": "Rubio Navigates Nvidia Scandal as Both China Hawk and Trump Loyalist",
-      "source": "WSJ",
-      "pub_date": "2026-12-07 15:28",
-      "epoch": 1796628504,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0JHSG44b0tBOGxCWldJelBhc0s0TFV4VHZxOTBHekZ2bHBzWHNGbFZEaHFNU054LW1LY3cya1hSNTdHYklGby01SE5kQTVKTFJzYnhGcDN1eWFzTXhucjJnaTY1Y1ZrdUtNdE1RWi1LOExzcUxoQzZvNUFaNzBORWxhYmlqQ0JDaW14NGpiQ0w4V080WWx3cWo0eGVpc016em1ZUEw5MXZic1N0SE4zYUNBZw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "TSMC steps up its US bet",
-      "source": "marketscreener.com",
-      "pub_date": "2026-12-07 15:22",
-      "epoch": 1796628158,
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdG92dV93djNkeGlsZk54Zk5kNTZ2OGpjbW1IN1RvRGNrQWJ6dkV4b2pXSENDSHdLdzZiSlNoUGlsTDF3Z1phdnZPN3lwSDZDdG5DRFJBOWd5MG9OQlJBU0JSSk9RQ2pZeU1zT2hvSW5UZFRrX3o3V3BPMnpkNVI4blRsSQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "NVDA Slips After South Korean Cloud Hack Linked To GPU Flaw — CEO Jensen Huang Faces Another Congressional Hearing",
+      "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 15:05",
-      "epoch": 1796627115,
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-slips-after-south-korean-cloud-hack-linked-to-gpu-flaw-ceo-jensen-huang-faces-another-congressional-hearing/cN5WJWgR9to?.tsrc=rss",
+      "pub_date": "2026-12-08 14:55",
+      "epoch": 1796712902,
+      "url": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong? - CNBC TV18",
-      "source": "LinkedIn",
-      "pub_date": "2026-12-07 15:02",
-      "epoch": 1796626936,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSXc1c2hwQWRuZ0FuN2hzN19tbjdKa18wYzVNbTRyVHdZUWdXZzd4VGJFeXZ1YzFvNDg1Uzd4NV9PbGthR29xdDVhTUZGYlZMV19zS2JIQjBiLVJXUmZvN1hGeHUwRmRmXzRsUUxkaGY1Q0pTMldDSEFweTJwd2FiNnp5TUhOVkZqV2lBbmJzTl9zalNtVGtpQXNXMG9YMTEycGZrVUNJYkhMaC1uNVhKUVFsOHVEdw?oc=5",
+      "title": "Nvidia-Jensen Huang investigation led by former ‘The Ring’ child actor",
+      "source": "NewsNation",
+      "pub_date": "2026-12-08 14:48",
+      "epoch": 1796712534,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTkpEUW1FWGZ4TGpXTVVwMGhUekZIbTcyaGI3T3NnT3J0SmNWRXdwbkI0THllSFZEQjg5LW5YT29XaHQxbjhfRnhUU3AtYjIyRDBCQ0dWRUNWUWIyVGhzT1MxN04xSmlXM3F1Yjh2Z0QtNUFmWkY3YzZVOW9aSW5oeDB1NHhRVXdxT1Z2enBjdVVaLVp5bjVXM01ub3FDclnSAaQBQVVfeXFMT0p5ZlhvdmFhejdyd1pBTVhFQ2Z2Mi1DUURPcmxldFd0UHlHT0g3VlVWQ1p0U0hsWDQ4YkF5ZlZXMWJ5SUx4RWZHdG01cW9tZUpYZ2hFcmJfaWpJNWwwTTlWcjVlajhZV0J2bUdTQ3g4WmNYOThRUzBxNjV1WDl5TjBmTlhpODNBMDJBOHRiLTVBcngwYi04alE5V0xYcnBkS2tiZnQ?oc=5",
       "symbols": []
     },
     {
-      "title": "Shares slip in Asia, Nvidia reporting deadline looms",
+      "title": "Nvidia board sued for reinstating Jensen Huang before its probe concluded",
+      "source": "Quartz",
+      "pub_date": "2026-12-08 14:45",
+      "epoch": 1796712300,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Pci16WG5WUWRwN3l0S01OenBfR0M1aEpTQ1ZOc3NoeXZjd3JwQmxSbTZKWXh5VFN1UWtwcVlWX0tIeGFGekM2OVY3SzV4MzZNeG1IdmEtVFk5TlBnU01FZGRsSEZxQWg4S3F5cjE4ZTd6ZTJLMHFlUlZMXy0?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia Pledged Extra $20 Million To White House Ballroom Weeks Before China Chip Sales Approval",
+      "source": "Forbes",
+      "pub_date": "2026-12-08 14:30",
+      "epoch": 1796711420,
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWU9TZ1pmUmtqSEh5bmtQQ2g0UE5rY293MW5VcFhKODhOQTVrSkFFNDZMWmJTcWxSZ0pudlRaQWVJSm9UbzJzOHotYlI4VFVNci1IckRnbXhVSm1maU9JUFZsakl1Qllja1YwWGU4cHBSemR4WGIzMmttbHphZzc0LXN0T2lXZjFXdGtLWVRoa3RzaFp1MFBHQ05xWG5wbjdKUjNremNZa2MtZXFuODRndV9XVm9JNVo5ZmVOLVlDUzI2Z192Y0d6d2k2Xy1GZC1TWlE4djlPSzhPbWZMZE5sU0RnVVVZWWJMb2xOUzdR?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Where Will Nvidia Stock Be in 5 Years?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 14:20",
+      "epoch": 1796710802,
+      "url": "https://www.fool.com/investing/2026/12/08/where-will-nvidia-stock-be-in-5-years/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Infleqtion (INFQ) Lands £14 Million UK Deal To Build A 1,000 Qubit Quantum Computer",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 14:09",
+      "epoch": 1796710186,
+      "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-lands-14-million-060946138.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Faces Wednesday Filing Deadline as Some Directors Push for More Time: Report",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 13:51",
+      "epoch": 1796709078,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-faces-wednesday-filing-deadline-055118725.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 13:43",
+      "epoch": 1796708582,
+      "url": "https://www.fool.com/investing/2026/12/08/is-sandisk-stock-a-buy-after-its-dec-7-plunge/?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
       "source": "Reuters",
-      "pub_date": "2026-12-07 14:58",
-      "epoch": 1796626728,
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+      "pub_date": "2026-12-08 13:28",
+      "epoch": 1796707722,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcEljdUR0VTlhTDdrU0tFdHlMdnpqSVU4RmlSd0dpaVFGX0dfSXpLdEp0U1ZzbHZhNGRoUDJ1TkoxakRRc3N0Mi1qbGc3LVU1T2pETWlaOEVYcVoya3o0R056aUVrdXQ4eEdJbzdVUEtJZ3UydERxeS03YmVQRWUtY0xXV0sxdXRiTmsyb1c1WjdOeFhEakUwb3ZTQVE5SFZ4ZDlrblRtTXlyTmxTTmFrbm1B?oc=5",
       "symbols": []
     },
     {
-      "title": "Broadcom's Fed-Day Earnings Test After Friday's AI Drop",
-      "source": "Money Morning",
-      "pub_date": "2026-12-07 14:56",
-      "epoch": 1796626587,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MMUk2LTZMWjN3UDFCbG5NNTh2UGFUMHB6dFh2UDFNeXQ4aTFxc25ndTVoODdhemgtVENuZFZtQThBc0FaOFJ2cGdPNnFtYnZkTTlOeFhRT3NOV1RTa1BjYUIxSTc0d0lId1c5Q2dkYndaZndWS2Q3emVPdw?oc=5",
+      "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 13:26",
+      "epoch": 1796707563,
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-10-q-delay-some-board-members-reportedly-seek-more-time-ahead-of-wednesday-deadline-amid-investor-lawsuit/cN50XwSR9uk?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Jon Stewart Slams Nvidia CEO Jensen Huang and Performs ‘Oppenheimer’-Inspired AI Monologue: It May ‘Destroy the World,’ But We ‘Have Quarterly Earnings Reports to Think About’",
+      "source": "Variety",
+      "pub_date": "2026-12-08 13:14",
+      "epoch": 1796706840,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbEMzYXdleGRQYTdodllTR091SnNrS2VBUDZ5SU1Sc0dYTXVpZ09NODctTUpqR3NZZ0doWlF6S2pTWVJQVWI4enZTeFhtVmstTFp4VFVXVlRJTTBVZTRHOU9YejZyY3otVl9ESDVjNHVMaVpjcDFJN1FsQWNscUZMWi0weVYxVU5vNTFnWFF3OGhrbWhIQ2NhM1hhYWlxcHM2?oc=5",
       "symbols": []
     },
     {
-      "title": "Overclocked NVIDIA GeForce RTX 5080 Triple-Fan Graphics Card gets Amazon Christmas deal, down from recent peak prices",
-      "source": "PC Guide",
-      "pub_date": "2026-12-07 14:52",
-      "epoch": 1796626342,
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNU3lsN0d1Y3JwT2tRYmpyQ3lUSmpUaGVCVGlLa01abUpqQnJ1b2hnRl8tNE05RlJZaDI3RWxfYVN2aXZlSVZ1eHI2T1BPNlNPclVlb0swWFU5V0V3RlBKekNhdzdSQ0daWEhoWV9lWFc0MVpPS2ozYlNvRFk0VklrTWdRQVlLd0RyYVRPX2wwamhKb3RlZHNQalBkRXlaa0NzcVZwdm85ZXpKSzF4eTAtZ1dKVThINVotbEpEYlFaQk1DMFhJcFJvWVEtLXR5TVl1bWdvVHNhUTlPYXRYYmtUeA?oc=5",
+      "title": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 13:10",
+      "epoch": 1796706609,
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mixed-nvidia-other-051009080.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 13:10",
+      "epoch": 1796706600,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWTlqdnYxaVVrdzJzck9QV3JpVEhhRnBCRGcxRWpmS2RQY1hKVFd1NXhZempHdkpOcVBvc0dfRWFFWFBwbHZUMVhMRG45QjNNcmpXQ1VQaXNFOEJTR0RpS044dVZoeEdYU3N6b0diWU9wT200alRPRmc4MFp1MlZ2dkdGNGNwNFo5OE52QmZnamRYY2VaTFA3Rml2ZjVUUTJRdGx2STBB?oc=5",
       "symbols": []
     },
     {
-      "title": "Pompeo blasts Nvidia CEO and backs war in Iran at Buckley conference",
-      "source": "Yale Daily News",
-      "pub_date": "2026-12-07 14:45",
-      "epoch": 1796625900,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORE9DMlhjb2l1MExVR19LaUYwZFFtZVcxXzN6bzVyaXRGLUlwRERqb2JTZ2FQNTRqd0dzdGdkYm5YblhTV0N1NXNTeUtJV1VldmcyZ2Zod1NuX21Hak95VFhid2dvSy1FNXBmOThVOVFmb1AtSTJKZ3k5LUxKU2t0UGhMQXZxSlJZLW5SbDV6dzdUdENNUXNoSFRyZnVHNWFPMVVPQTJ3?oc=5",
-      "symbols": []
+      "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 13:04",
+      "epoch": 1796706240,
+      "url": "https://beincrypto.com/amd-stock-china-risk-nvidia/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
     },
     {
-      "title": "Watch Jensen Huang to Face More Questions as Nvidia Scandal Deepens",
-      "source": "Bloomberg.com",
-      "pub_date": "2026-12-07 14:42",
-      "epoch": 1796625753,
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUFVUSzl2dEE2dDBGT01pZUcyUExWZEEtM3NSTDhSalBnNFJwOHZYRkVXd1NKTHFLX2VqdG5SX1dTekRodVIxTHRsN3A1amxpNDE0eEJZczFCa3hvUG5PdzZUR1F6b2U4dGNSYUhHakJRLUxWU3RDWFBzUDc1V0dyc3JyT0NSQQ?oc=5",
-      "symbols": []
+      "title": "Nvidia Board Sued Over Jensen Huang’s Return as Investor Says CEO’s ‘Word Is Now in Question’",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 12:51",
+      "epoch": 1796705469,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-sued-over-jensen-045109515.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Cathie Wood’s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 12:35",
+      "epoch": 1796704551,
+      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-buys-amd-shares-advanced-micro-devices-physical-ai-robotec/cN50fjSR9u1?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
     }
   ]
 }

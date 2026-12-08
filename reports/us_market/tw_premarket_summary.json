@@ -1,119 +1,118 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-07 17:00:44",
-  "sox_chg_pct": -6.4,
-  "tsm_adr_chg_pct": -4.69,
-  "tsm_premium_pct": 10.48,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-08 16:36:06",
+  "sox_chg_pct": -3.96,
+  "tsm_adr_chg_pct": -4.91,
+  "tsm_premium_pct": 5.5,
   "us_key_drivers": [
-    "費半指數與輝達大跌引發全球科技股避險情緒，機構法人加速轉移部位至防禦型資產。",
-    "反壟斷與監管政策預期差增加，導致AI領頭羊高估值面臨拉回修正。",
-    "台積電ADR溢價雖然縮小但仍維持正溢價，顯示長線資金仍肯定其先進製程獨占地位。"
+    "美股AI權重股（NVDA、VRT、MU）遭遇機構資金顯著獲利了結，AI供應鏈估值修整中",
+    "費半指數與台積電ADR同步大跌，台股開盤承受直接壓力，溢價收窄抑製權值股表現",
+    "空方訊號需收盤確認，由於低檔乖離已大，機構部位在連跌後出現不對稱買點前暫不追空"
   ],
-  "tw_index_forecast": "預計下一交易日開低測試38000點整數關卡支撐，極限區間37800-38500點。",
-  "opening_strategy": "開盤若跳空開低，13:00前未站回VWAP暫不加碼；多頭部位僅限轉折K線確認後逢低分批建立，不對稱風報比小於1.5嚴禁進場。",
+  "tw_index_forecast": "台股下一交易日呈開低震盪整理走勢，預測震盪區間為 38,200 至 39,100 點；關鍵支撐點位 38,243 點，壓力點位 39,250 點。",
+  "opening_strategy": "開盤不追空，觀察38,243元前低支撐力道；若開低見拉回可針對高週轉率個股進行減碼，可用現金維持50%以上，未見轉折紅K前暫不加碼。",
   "holdings_alert": [],
   "top_sector_picks": {
     "favor": [
-      "矽智財：具備獨立授權金邏輯且相對大盤表現強勢",
-      "CPO光通訊：受惠長期基礎設施升級需求，抗跌性較強"
+      "矽智財/ASIC：逆勢抗跌且獲利模式具韌性"
     ],
     "avoid": [
-      "AI伺服器PCB：受NVDA及美股科技股重挫衝擊，籌碼面賣壓繁重",
-      "AI散熱：VRT急跌導致估值承壓，散戶融資承接風險增加"
+      "AI散熱：受Vertiv大跌8.76%衝擊，短期籌碼鬆動",
+      "AI伺服器PCB：輝達與美超微連跌拖累供應鏈估值"
     ]
   },
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費城半導體指數大幅重挫",
-      "point": "費半急跌6.40%，晶圓代工與封測次產業（如台積電2330、日月光投控3711）短線承受強烈賣壓。",
+      "title": "費城半導體指數大跌3.96%",
+      "point": "費半重挫收8,991.85點，壓抑台灣半導體與電子權值股開盤表現",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-05 06:15"
+      "pub_date": "2026-12-08 06:15"
     },
     {
       "ref": "Q2",
-      "title": "台積電 ADR 跌勢與溢價情況",
-      "point": "TSM ADR下跌4.69%，溢價仍達+10.48%，對台股台積電（2330）開盤形成下修壓力，提防權值股補跌。",
+      "title": "台積電 ADR重挫4.91%",
+      "point": "TSM ADR收340.80美元，溢價收窄至5.50%，不利台積電(2330)開盤漲勢",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-05 05:00"
+      "pub_date": "2026-12-08 05:00"
     },
     {
       "ref": "Q3",
-      "title": "輝達股價大跌近8%",
-      "point": "NVDA重挫7.81%，直接打壓AI伺服器代工（鴻海2317、廣達2382）及散熱模組（奇鋐3017）的市場評價。",
+      "title": "輝達下挫5.72%",
+      "point": "NVDA收130.87美元，直接打擊台股AI概念股與代工鏈信心",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-05 05:00"
+      "pub_date": "2026-12-08 05:00"
     },
     {
       "ref": "Q7",
-      "title": "美光隨半導體板塊走低",
-      "point": "MU修正4.47%，對記憶體族群（南亞科2408、華邦電2344）帶來短線資金撤出壓力。",
+      "title": "美光重挫6.73%",
+      "point": "MU收678.12美元，急跌拖累台股記憶體模組與晶片製造族群",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-05 05:00"
+      "pub_date": "2026-12-08 05:00"
     },
     {
       "ref": "Q11",
-      "title": "Vertiv 電力與散熱板塊回檔",
-      "point": "VRT回檔6.81%，拖累台股重電與AI機櫃散熱次產業（雙鴻3324、華城1519）的追價意願。",
+      "title": "Vertiv重挫8.76%",
+      "point": "VRT大跌導致伺服器散熱與機架需求疑慮，衝擊台股AI散熱族群",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-05 05:00"
+      "pub_date": "2026-12-08 05:00"
     },
     {
-      "ref": "N3",
-      "title": "台積電亞利桑那州投資案",
-      "point": "台積電加碼1000億美元建廠，利好台股半導體設備與建廠工程次產業（漢唐2404、家登3680）。",
-      "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcl9SVnN2b0tST1FnTGU4TzZYeFJ3YXpqWkdBTXRRcFJhZndjU1JoTDhOUDlrdm0wSmc5UXJnam5rTVh1Q3FDbGtKWlpsUzdLdHpKajhjWFRxdG9uX1pycjI4OUFUamcxXzdoenBUTmJWOXZma1ZrdFRQbnNmM0tXMkRUUDZidTNjZXBWSXdVSm1SeDRvZ0pxSDZZWUxoVjNvbnpVS0VfTXB0V1NCeTBGTFNMNWg0RlBzUVIyTE91RGduVmU0?oc=5",
-      "source": "AI Insider",
-      "pub_date": "2026-12-07 16:26"
-    },
-    {
-      "ref": "N6",
-      "title": "愛德萬測試推出整合 NVIDIA 平台的邊緣測試方案",
-      "point": "測試設備更新升級，對台股半導體測試介面與檢測次產業（旺矽6223、穎崴6515）中長期基本面有支撐。",
-      "tag": "利多",
-      "url": "https://finance.yahoo.com/technology/ai/articles/advantest-introduces-acs-edge-4-081000704.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 16:10"
-    },
-    {
-      "ref": "N7",
-      "title": "輝達 CEO 華府行程與財報前瞻",
-      "point": "市場聚焦反壟斷風險與廣泛監管預期差，致使台股整體AI概念股避險情緒高漲。",
+      "ref": "N8",
+      "title": "AI概念股拖累美股大盤",
+      "point": "AI權重股遭到機構資金集體調節，拖累台股伺服器組裝與供應鏈",
       "tag": "利空",
-      "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-returns-to-washington-as-nvidia-risks-loom-adobe-and-broadcom-earnings-to-keep-investors-clued-in/cN5WaRUR9tu?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-07 16:07"
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPWmFEeXNNdURBYlg2WHNWNC1lRWdKdFUzTVVKT2tHNktrUFZtaW9na0wxZFQ4bnpVS2pMWmowbEVrVTZ6dWUtVXpHbG1jdzhNVlktbzY3VVNWUlhiRXRPTnF3aXFaNmZzcjJyeFMtQ1FXRWVaUUZ0TFNMSXBEVU90d0tTMl8yc1NnRE9kcWNDOG1nQmJ1NnNaeE1rSVVVOTAyQVpvUmVwcThLeE9zX3VuRmpKWjA0NGw0U0J1UnlaQ0R3TGxBVks4bnhNck81cFdGbV9HejRoWjI0WVVGUkhhZGJNenZqbkJaaGY3RXlsYTZTYlZfY0FMWXlPbXdTekRRS0NzNnNWLXF6YXUxa1ZmSUZBSlFTaGs?oc=5",
+      "source": "JHNewsAndGuide.com",
+      "pub_date": "2026-12-08 15:00"
     },
     {
-      "ref": "Q4",
-      "title": "超微股價急跌超8%",
-      "point": "AMD大跌8.01%，對台股板卡與AMD晶片代工供應鏈（健策3653、技嘉2376）產生評價修正。",
+      "ref": "N9",
+      "title": "輝達疑慮引發亞股賣壓",
+      "point": "亞股普遍承壓，壓制台股大盤反彈動能",
       "tag": "利空",
-      "url": "https://finance.yahoo.com/quote/AMD",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5",
+      "source": "Bloomberg.com",
+      "pub_date": "2026-12-08 14:56"
+    },
+    {
+      "ref": "N5",
+      "title": "晶片出口管制嚴格化疑慮",
+      "point": "管制趨嚴影響高階晶片出貨預期，對矽智財與ASIC產業造成短期干擾",
+      "tag": "利空",
+      "url": "https://www.intellinews.com/taiwan-weighs-tighter-export-controls-on-advanced-chips/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-05 05:00"
+      "pub_date": "2026-12-08 15:36"
+    },
+    {
+      "ref": "Q9",
+      "title": "艾司摩爾微漲0.77%",
+      "point": "ASML逆勢收紅，對台股半導體先進製程設備鏈提供底層支撐",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/quote/ASML",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-08 05:00"
     },
     {
       "ref": "Q5",
-      "title": "博通財報發布前大跌",
-      "point": "AVGO修正7.82%，影響台股網通晶片與ASIC伺服器次產業（智邦2345、世芯-KY 3661）的籌碼安定度。",
-      "tag": "利空",
+      "title": "博通跌幅相較溫和",
+      "point": "AVGO僅下跌2.19%，網通與網通晶片需求相對具備支撐力道",
+      "tag": "中性",
       "url": "https://finance.yahoo.com/quote/AVGO",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-05 05:00"
+      "pub_date": "2026-12-08 05:00"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-07 17:00:44"
+  "us_top10_updated_at": "2026-12-08 16:36:06"
 }
