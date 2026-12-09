@@ -1150,5 +1150,29 @@
     "target_price": 775.0,
     "team_discussion": "K線人看好晨星轉折，籌碼王認同投信連買，川大帝提示美股半導體拉回風險需嚴守停損。",
     "buffett_verdict": "出現晨星轉折且達買進區，投信連買與外盤主動買進。風報比2.03符合要求，建倉14.32萬元符合風控。｜停損 687.0｜目標 775.0｜風報比 2.14"
+  },
+  {
+    "trade_id": "T0049",
+    "timestamp": "2026-12-09 10:14:33",
+    "stock_id": "2609",
+    "name": "陽明",
+    "action": "BUY",
+    "price": 57.9,
+    "shares": 3000,
+    "gross_amount": 173700,
+    "board_shares": 3000,
+    "board_price": 57.9,
+    "odd_shares": 0,
+    "odd_price": null,
+    "odd_price_source": null,
+    "price_note": "【整張價 $57.9】×3,000 股",
+    "fee_and_tax": 148,
+    "net_amount": -173848,
+    "realized_pnl": 0,
+    "cash_after": 516359,
+    "stop_loss": 56.3,
+    "target_price": 62.8,
+    "team_discussion": "籌碼王與K線技術人共識看多轉折，巴董事長確認風報比合格拍板建倉。",
+    "buffett_verdict": "長紅吞噬轉折確立，融資退法人買籌碼乾淨，風報比2.09>1.5，符合買進標準。｜停損 56.3｜目標 62.8｜風報比 3.06"
   }
 ]

@@ -115136,7 +115136,7 @@
      "預測後最新 87.5（+0.57%）",
      "開盤跳空 -1.38%"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 85.9,
@@ -118994,7 +118994,7 @@
      "預測後最新 87.5（+0.46%）",
      "開盤跳空 -1.38%"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 85.9,
@@ -119036,7 +119036,7 @@
      "預測後最新 87.5（+0.46%）",
      "開盤跳空 -1.38%"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 85.9,
@@ -119078,7 +119078,7 @@
      "預測後最新 772（+2.93%）",
      "開盤跳空 -1.33%"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 740.0,
@@ -119120,7 +119120,7 @@
      "預測後最新 772（+2.93%）",
      "開盤跳空 -1.33%"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 740.0,
@@ -119344,7 +119344,7 @@
      "預測後最新 10975（+0.18%）",
      "開盤跳空 -3.29%"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 10595.0,
@@ -119386,7 +119386,7 @@
      "預測後最新 10975（+0.18%）",
      "開盤跳空 -3.29%"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 10595.0,
@@ -119971,7 +119971,7 @@
      "開盤跳空 -3.29%",
      "觸及停損價 12045"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 10595.0,
@@ -120142,7 +120142,7 @@
      "預測後最新 772（+2.93%）",
      "開盤跳空 -1.33%"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-08",
      "open": 740.0,
@@ -120340,18 +120340,18 @@
    "target_date": "2026-12-09",
    "status": "PROVISIONAL",
    "grade": {
-    "result": "CORRECT",
-    "return_pct": 0.57,
+    "result": "DEVIATED",
+    "return_pct": 1.71,
     "reasons": [
-     "預測後最新 704（+0.57%）"
+     "預測後最新 712（+1.71%）"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-09",
      "open": 705.0,
-     "high": 709.0,
+     "high": 724.0,
      "low": 700.0,
-     "last": 704.0,
+     "last": 712.0,
      "close": null,
      "gap_pct": 0.71,
      "open_below_vwap": false,
@@ -120381,18 +120381,18 @@
    "target_date": "2026-12-09",
    "status": "PROVISIONAL",
    "grade": {
-    "result": "CORRECT",
-    "return_pct": 0.57,
+    "result": "DEVIATED",
+    "return_pct": 1.71,
     "reasons": [
-     "預測後最新 704（+0.57%）"
+     "預測後最新 712（+1.71%）"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-09",
      "open": 705.0,
-     "high": 709.0,
+     "high": 724.0,
      "low": 703.0,
-     "last": 704.0,
+     "last": 712.0,
      "close": null,
      "gap_pct": 0.71,
      "open_below_vwap": false,
@@ -120423,17 +120423,17 @@
    "status": "PROVISIONAL",
    "grade": {
     "result": "DEVIATED",
-    "return_pct": -0.56,
+    "return_pct": 0.14,
     "reasons": [
-     "預測後最新 716（-0.56%）"
+     "預測後最新 721（+0.14%）"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-09",
      "open": 717.0,
      "high": 726.0,
-     "low": 712.0,
-     "last": 716.0,
+     "low": 720.0,
+     "last": 721.0,
      "close": null,
      "gap_pct": -0.97,
      "open_below_vwap": false,
@@ -120464,19 +120464,634 @@
    "status": "PROVISIONAL",
    "grade": {
     "result": "CORRECT",
+    "return_pct": 1.14,
+    "reasons": [
+     "預測後最新 712（+1.14%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 705.0,
+     "high": 724.0,
+     "low": 710.0,
+     "last": 712.0,
+     "close": null,
+     "gap_pct": 0.71,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1560|sim_committee|2026-12-09 09:32:39",
+   "timestamp": "2026-12-09 09:32:39",
+   "session": "盤中",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 719.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "現價719元高於均價698.6元，未達停利與停損，技術面守住均線，依鐵律6未滿240分鐘續抱觀望。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.97,
+    "reasons": [
+     "預測後最新 712（-0.97%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 705.0,
+     "high": 724.0,
+     "low": 710.0,
+     "last": 712.0,
+     "close": null,
+     "gap_pct": 0.71,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2379|sim_committee|2026-12-09 09:32:39",
+   "timestamp": "2026-12-09 09:32:39",
+   "session": "盤中",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 721.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "晨星轉折型態成立，投信連買2日籌碼稍穩，未跌破停損價687元，依鐵律續抱不隨意主觀賣出。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
     "return_pct": 0.0,
     "reasons": [
-     "預測後最新 704（+0.00%）"
+     "預測後最新 721（+0.00%）"
     ],
-    "graded_at": "2026-12-09 09:22:40",
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 717.0,
+     "high": 726.0,
+     "low": 720.0,
+     "last": 721.0,
+     "close": null,
+     "gap_pct": -0.97,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1560|sim_committee|2026-12-09 09:35:24",
+   "timestamp": "2026-12-09 09:35:24",
+   "session": "盤中",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 717.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "現價 717 元尚在均價 698.6 元之上，雖投信賣超但站穩 MA20 665.4 元支撐，未達停損或停利點，續抱防守。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.7,
+    "reasons": [
+     "預測後最新 712（-0.70%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 705.0,
+     "high": 724.0,
+     "low": 710.0,
+     "last": 712.0,
+     "close": null,
+     "gap_pct": 0.71,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2379|sim_committee|2026-12-09 09:35:24",
+   "timestamp": "2026-12-09 09:35:24",
+   "session": "盤中",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 722.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "近 3 日出現晨星轉折 K 線且投信連買 2 日，現價 722 元守穩月線與 VWAP，繼續持股等待反彈目標價。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.14,
+    "reasons": [
+     "預測後最新 721（-0.14%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 717.0,
+     "high": 725.0,
+     "low": 720.0,
+     "last": 721.0,
+     "close": null,
+     "gap_pct": -0.97,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1560|sim_committee|2026-12-09 09:42:37",
+   "timestamp": "2026-12-09 09:42:37",
+   "session": "盤中",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 713.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "股價位於713.0守住均線支撐，未達停損且風報比符合要求，續持觀察。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.14,
+    "reasons": [
+     "預測後最新 712（-0.14%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 705.0,
+     "high": 714.0,
+     "low": 710.0,
+     "last": 712.0,
+     "close": null,
+     "gap_pct": 0.71,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2379|sim_committee|2026-12-09 09:42:37",
+   "timestamp": "2026-12-09 09:42:37",
+   "session": "盤中",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 720.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "晨星轉折打底，投信連2買，未達硬性停損且滿足風報比>1.5，繼續持有。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.14,
+    "reasons": [
+     "預測後最新 721（+0.14%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 717.0,
+     "high": 724.0,
+     "low": 720.0,
+     "last": 721.0,
+     "close": null,
+     "gap_pct": -0.97,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1560|sim_committee|2026-12-09 09:54:24",
+   "timestamp": "2026-12-09 09:54:24",
+   "session": "盤中",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 712.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "目前微幅獲利1.53%，價格守住月線支撐，風報比2.11合規，維持HOLD續抱觀望。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 712（+0.00%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 705.0,
+     "high": 712.0,
+     "low": 710.0,
+     "last": 712.0,
+     "close": null,
+     "gap_pct": 0.71,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2379|sim_committee|2026-12-09 09:54:24",
+   "timestamp": "2026-12-09 09:54:24",
+   "session": "盤中",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 722.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "現價達買進區間且近3日出現晨星轉折，投信連買2日且五檔外盤強，HOLD續抱。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.14,
+    "reasons": [
+     "預測後最新 721（-0.14%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 717.0,
+     "high": 724.0,
+     "low": 720.0,
+     "last": 721.0,
+     "close": null,
+     "gap_pct": -0.97,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1560|sim_committee|2026-12-09 09:55:10",
+   "timestamp": "2026-12-09 09:55:10",
+   "session": "盤中",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 712.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "現價 712 元高於均價 698.6 元，盤整保有一倍上方空間。守住月線支撐 665.4 元，停損設 666.4 元，續抱等待攻頂。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 712（+0.00%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 705.0,
+     "high": 712.0,
+     "low": 710.0,
+     "last": 712.0,
+     "close": null,
+     "gap_pct": 0.71,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2379|sim_committee|2026-12-09 09:55:10",
+   "timestamp": "2026-12-09 09:55:10",
+   "session": "盤中",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 721.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "現價 721 元接近均價，晨星轉折確立且五檔買盤強勁（1.72），投信連買鎖碼。停損硬性設 687.0 元（幅度 4.7%），目標 775 元。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 721（+0.00%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 717.0,
+     "high": 724.0,
+     "low": 720.0,
+     "last": 721.0,
+     "close": null,
+     "gap_pct": -0.97,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1560|sim_committee|2026-12-09 10:04:32",
+   "timestamp": "2026-12-09 10:04:32",
+   "session": "盤中",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 708.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "現價708元仍處於買進成本698.6元上方，未達上漲3%禁買限制亦未破停損，繼續持股續抱觀望。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.56,
+    "reasons": [
+     "預測後最新 712（+0.56%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
     "actual": {
      "date": "2026-12-09",
      "open": 705.0,
      "high": 727.0,
      "low": 700.0,
-     "last": 704.0,
+     "last": 712.0,
      "close": null,
      "gap_pct": 0.71,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2379|sim_committee|2026-12-09 10:04:32",
+   "timestamp": "2026-12-09 10:04:32",
+   "session": "盤中",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 722.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "晨星轉折出現且投信連續買進，現價722元貼近成本720.6元，守住月線717元前提下持續持有。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.14,
+    "reasons": [
+     "預測後最新 721（-0.14%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 717.0,
+     "high": 724.0,
+     "low": 720.0,
+     "last": 721.0,
+     "close": null,
+     "gap_pct": -0.97,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1560|sim_committee|2026-12-09 10:14:33",
+   "timestamp": "2026-12-09 10:14:33",
+   "session": "盤中",
+   "stock_id": "1560",
+   "name": "中砂",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 712.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "股價站穩月線之上且趨勢維持盤整偏多，未達停損或停利目標，繼續持有觀望。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 712（+0.00%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 705.0,
+     "high": 727.0,
+     "low": 700.0,
+     "last": 712.0,
+     "close": null,
+     "gap_pct": 0.71,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2379|sim_committee|2026-12-09 10:14:33",
+   "timestamp": "2026-12-09 10:14:33",
+   "session": "盤中",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 721.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "出現晨星轉折且投信連買，未達硬性停損與停利點，續抱觀察上攻力道。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 721（+0.00%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 717.0,
+     "high": 735.0,
+     "low": 712.0,
+     "last": 721.0,
+     "close": null,
+     "gap_pct": -0.97,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2609|sim_committee|2026-12-09 10:14:33",
+   "timestamp": "2026-12-09 10:14:33",
+   "session": "盤中",
+   "stock_id": "2609",
+   "name": "陽明",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 57.9,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 57.9,
+   "stop_loss": 56.3,
+   "target_price": 62.8,
+   "rationale": "長紅吞噬轉折確立，融資退法人買籌碼乾淨，風報比2.09>1.5，符合買進標準。",
+   "target_date": "2026-12-09",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.17,
+    "reasons": [
+     "預測後最新 58（+0.17%）"
+    ],
+    "graded_at": "2026-12-09 10:14:33",
+    "actual": {
+     "date": "2026-12-09",
+     "open": 57.6,
+     "high": 58.4,
+     "low": 57.6,
+     "last": 58.0,
+     "close": null,
+     "gap_pct": -0.86,
      "open_below_vwap": false,
      "close_at_low": false,
      "foreign_net": null,
@@ -120563,5 +121178,5 @@
    }
   }
  },
- "updated_at": "2026-12-09 09:22:40"
+ "updated_at": "2026-12-09 10:14:33"
 }
