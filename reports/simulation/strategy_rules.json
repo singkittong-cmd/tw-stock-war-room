@@ -1,28 +1,29 @@
 {
-  "version": 9,
-  "updated_at": "2026-12-02 10:11:28",
+  "version": 10,
+  "updated_at": "2026-12-09 11:02:58",
   "updated_by": "gemini/gemini-3-flash-preview",
   "rules": {
     "max_single_position_pct": 20.0,
-    "stop_loss_pct": 8.0,
+    "stop_loss_pct": 10.0,
     "take_profit_pct": 15.0,
     "cash_reserve_pct": 50.0,
     "min_cash_reserve_pct": 50.0,
     "avoid_chase_pct": 3.0,
-    "min_hold_minutes": 240,
-    "cooldown_minutes_after_stop_loss": 1440,
+    "min_hold_minutes": 1440,
+    "cooldown_minutes_after_stop_loss": 2880,
     "disable_day_trading": true,
     "agent_weights": {
       "news": 0.8,
-      "chips": 0.6,
-      "kline": 0.6,
+      "chips": 0.7,
+      "kline": 0.7,
       "maga": 1.2
     },
     "custom_disciplines": [
-      "停損價與買價空間強制不得小於 3.5%，違反者直接否決交易。",
-      "禁止在空頭排列且投信連賣時建立多單。",
-      "買進後 240 分鐘內未達硬性停損，嚴禁以主觀理由出清部位。",
-      "單日交易上限維持 2 筆，嚴禁 30 分鐘內反覆進出同一標的。"
+      "買進後 1440 分鐘內（一完整交易日）嚴禁因技術面理由出清部位。",
+      "單日交易上限縮減至 1 筆，強迫提高選股精準度。",
+      "嚴禁對同一標的在 48 小時內進行重複進出操作。",
+      "若單筆虧損超過總淨值 1%，該成員發言權重減半三天。",
+      "所有進場必須附帶『不對稱風報比』證明，RR 須大於 2.5。"
     ]
   },
   "history": [
@@ -396,6 +397,43 @@
           "key": "custom_disciplines",
           "before": "停損價與買價空間強制不得小於 3.5%，違反者直接否決交易 (#T0028 證據)。；禁止在空頭排列且投信連賣時建立多單 (#T0026 證據)。；單日交易上限維持 2 筆，嚴禁 30 分鐘內反覆進出同一標的 (#T0022, #T0025 證據)。；大盤加權指數站上 MA20 時，最低現金水位下調至 40% 以釋放攻擊力。；若買進後 240 分鐘內未達硬性停損，嚴禁以主觀理由出清部位。",
           "after": "停損價與買價空間強制不得小於 3.5%，違反者直接否決交易。；禁止在空頭排列且投信連賣時建立多單。；買進後 240 分鐘內未達硬性停損，嚴禁以主觀理由出清部位。；單日交易上限維持 2 筆，嚴禁 30 分鐘內反覆進出同一標的。"
+        }
+      ]
+    },
+    {
+      "version": 10,
+      "at": "2026-12-09 11:02:58",
+      "by": "gemini/gemini-3-flash-preview",
+      "changes": [
+        {
+          "key": "stop_loss_pct",
+          "before": 8.0,
+          "after": 10.0
+        },
+        {
+          "key": "min_hold_minutes",
+          "before": 240,
+          "after": 1440
+        },
+        {
+          "key": "cooldown_minutes_after_stop_loss",
+          "before": 1440,
+          "after": 2880
+        },
+        {
+          "key": "agent_weights.chips",
+          "before": 0.6,
+          "after": 0.7
+        },
+        {
+          "key": "agent_weights.kline",
+          "before": 0.6,
+          "after": 0.7
+        },
+        {
+          "key": "custom_disciplines",
+          "before": "停損價與買價空間強制不得小於 3.5%，違反者直接否決交易。；禁止在空頭排列且投信連賣時建立多單。；買進後 240 分鐘內未達硬性停損，嚴禁以主觀理由出清部位。；單日交易上限維持 2 筆，嚴禁 30 分鐘內反覆進出同一標的。",
+          "after": "買進後 1440 分鐘內（一完整交易日）嚴禁因技術面理由出清部位。；單日交易上限縮減至 1 筆，強迫提高選股精準度。；嚴禁對同一標的在 48 小時內進行重複進出操作。；若單筆虧損超過總淨值 1%，該成員發言權重減半三天。；所有進場必須附帶『不對稱風報比』證明，RR 須大於 2.5。"
         }
       ]
     }
