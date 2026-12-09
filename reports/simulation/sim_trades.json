@@ -1126,5 +1126,29 @@
     "target_price": 789.0,
     "team_discussion": "籌碼王極力推薦投信鎖碼，K線技術人憂心未見紅K，巴董事長因投信權重拍板試單。",
     "buffett_verdict": "投信連 9 買鎖碼，股價回測 MA20 支撐。雖今日下跌但未破關鍵支撐，利用盤中回檔建立 13.8 萬部位，符合單檔上限與現金水位規定。｜停損 666.4｜目標 789.0｜風報比 3.61"
+  },
+  {
+    "trade_id": "T0048",
+    "timestamp": "2026-12-09 09:22:40",
+    "stock_id": "2379",
+    "name": "瑞昱",
+    "action": "BUY",
+    "price": 720.0,
+    "shares": 200,
+    "gross_amount": 144000,
+    "board_shares": 0,
+    "board_price": null,
+    "odd_shares": 200,
+    "odd_price": 720.0,
+    "odd_price_source": "零股成交價",
+    "price_note": "【零股價 $720（零股成交價）】×200 股",
+    "fee_and_tax": 123,
+    "net_amount": -144123,
+    "realized_pnl": 0,
+    "cash_after": 690207,
+    "stop_loss": 687.0,
+    "target_price": 775.0,
+    "team_discussion": "K線人看好晨星轉折，籌碼王認同投信連買，川大帝提示美股半導體拉回風險需嚴守停損。",
+    "buffett_verdict": "出現晨星轉折且達買進區，投信連買與外盤主動買進。風報比2.03符合要求，建倉14.32萬元符合風控。｜停損 687.0｜目標 775.0｜風報比 2.14"
   }
 ]
