@@ -2,21 +2,24 @@
   "last_run_started_at": "2026-11-10 14:11:21",
   "host": "cloud_tick_cli",
   "can_trade": false,
-  "morning_done_date": "2026-12-07",
+  "morning_done_date": "2026-12-09",
   "last_run": {
-    "finished_at": "2026-12-08 16:36:24",
+    "finished_at": "2026-12-09 16:00:11",
     "phase": "CLOSE",
-    "elapsed_sec": 60.0,
+    "elapsed_sec": 126.8,
     "host": "github_actions",
     "trades_today": 2,
     "errors": [],
     "log_tail": [
-      "[16:35:23] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
-      "[16:35:24] 💓 Streamlit 輕量 Ping：HTTP 200",
-      "[16:35:24] 🧾 今日已完成收盤結算（sim_nav_history 已有 2026-12-08）",
-      "[16:35:24] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
-      "[16:36:24] 🎯 Potential TOP 20：{'0050核心': 13, '高潛力動能': 7}｜保留模擬持倉 ['1560']"
+      "[15:58:03] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
+      "[15:58:04] 💓 Streamlit 輕量 Ping：HTTP 200",
+      "[15:58:04] 🧾 今日已完成收盤結算（sim_nav_history 已有 2026-12-09）",
+      "[15:58:05] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
+      "[15:59:57] 🎯 Potential TOP 20：{'0050核心': 14, '高潛力動能': 6}｜保留模擬持倉 ['1560', '2379', '2609']",
+      "[15:59:57] 📚 補課：今日 07:35 川大帝MAGA 早報沒有完成（排程延遲或漏掉），現在補跑一次",
+      "[15:59:57] 🦅 川大帝MAGA：抓取美股收盤（費半、TSM ADR 折溢價、NVDA/MU/VRT、美股新聞）",
+      "[16:00:11] ✅ 早報完成：美股 TOP 10（gemini），已鎖定今日早報"
     ]
   },
-  "close_reports_date": "2026-12-08"
+  "close_reports_date": "2026-12-09"
 }

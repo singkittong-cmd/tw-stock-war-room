@@ -1,48 +1,45 @@
 {
   "stock_id": "2609",
   "name": "陽明",
-  "generated_at": "2026-12-08 16:35:29",
-  "latest_bar_date": "2026-12-07",
+  "generated_at": "2026-12-09 15:59:59",
+  "latest_bar_date": "2026-12-09",
   "hits": 2,
-  "gaps": 1,
+  "gaps": 0,
   "total": 3,
-  "headline": "K線技術人：12-03 14:00 預判守 57.3 元支撐偏空（當時 58.4），2026-12-07實際最低 56.1、收 56.7（-2.91%） -> 觸發【支撐微幅跌破落差警示、觸發停損】",
-  "lessons": [
-    "支撐 57.3 微幅跌破：改以實際低點 56.1 重新定錨，並降低進場量",
-    "已觸及停損 57：依紀律出場，不攤平"
-  ],
+  "headline": "3 項結論全數無重大落差",
+  "lessons": [],
   "reviews": [
     {
       "member": "chips",
       "member_name": "籌碼王",
       "source": "standby",
-      "recorded_at": "2026-12-04 13:52:10",
-      "target_date": "2026-12-07",
+      "recorded_at": "2026-12-08 16:36:16",
+      "target_date": "2026-12-09",
       "prediction": {
-        "price_at": 57.7,
-        "direction": "中性",
+        "price_at": 58.1,
+        "direction": "偏多",
         "support": null,
         "resistance": null,
         "stop_loss": null,
-        "chip_view": "法人多空分歧｜外資 5 日 -3,018 張、投信 5 日 +9,517 張",
-        "note": "法人多空分歧｜外資 5 日 -3,018 張、投信 5 日 +9,517 張"
+        "chip_view": "土洋合買｜外資 5 日 +3,134 張、投信 5 日 +8,012 張",
+        "note": "土洋合買｜外資 5 日 +3,134 張、投信 5 日 +8,012 張"
       },
       "actual": {
         "dates": [
-          "2026-12-07"
+          "2026-12-09"
         ],
-        "close": 56.7,
-        "low": 56.1,
-        "high": 57.8,
+        "close": 58.0,
+        "low": 57.6,
+        "high": 58.4,
         "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
-      "verdict": "準確",
-      "score": 1,
-      "return_pct": -1.73,
+      "verdict": "持平",
+      "score": 0,
+      "return_pct": -0.17,
       "tags": [],
-      "gap_text": "12-04 13:52 預判中性（當時 57.7），2026-12-07實際最低 56.1、收 56.7（-1.73%）",
+      "gap_text": "12-08 16:36 預判偏多（當時 58.1），今日實際最低 57.6、收 58（-0.17%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -51,81 +48,74 @@
       "member": "kline",
       "member_name": "K線技術人",
       "source": "zhu_auto",
-      "recorded_at": "2026-12-03 14:00:00",
-      "target_date": "2026-12-04",
+      "recorded_at": "2026-12-08 14:00:00",
+      "target_date": "2026-12-09",
       "prediction": {
-        "price_at": 58.4,
+        "price_at": 58.1,
         "direction": "偏空",
         "support": 57.3,
         "resistance": 62.8,
-        "stop_loss": 57.0,
+        "stop_loss": 56.3,
         "chip_view": null,
-        "note": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜紅三兵"
+        "note": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑦假突破賣點｜長紅吞噬"
       },
       "actual": {
         "dates": [
-          "2026-12-04",
-          "2026-12-07"
+          "2026-12-09"
         ],
-        "close": 56.7,
-        "low": 56.1,
-        "high": 58.8,
+        "close": 58.0,
+        "low": 57.6,
+        "high": 58.4,
         "is_partial": false,
-        "foreign_net": 1168.0,
-        "trust_net": -35.0,
-        "chips_dates": [
-          "2026-12-04"
-        ]
+        "foreign_net": null,
+        "trust_net": null
       },
-      "verdict": "落差",
+      "verdict": "準確",
       "score": 0,
-      "return_pct": -2.91,
+      "return_pct": -0.17,
       "tags": [
-        "支撐微幅跌破落差警示",
-        "觸發停損"
+        "支撐守住"
       ],
-      "gap_text": "12-03 14:00 預判守 57.3 元支撐偏空（當時 58.4），2026-12-07實際最低 56.1、收 56.7（-2.91%） -> 觸發【支撐微幅跌破落差警示、觸發停損】",
+      "gap_text": "12-08 14:00 預判守 57.3 元支撐偏空（當時 58.1），今日實際最低 57.6、收 58（-0.17%） -> 觸發【支撐守住】",
       "corrections": [
-        "支撐 57.3 微幅跌破：改以實際低點 56.1 重新定錨，並降低進場量",
-        "已觸及停損 57：依紀律出場，不攤平"
+        "判斷準確，維持原邏輯"
       ]
     },
     {
       "member": "kline",
       "member_name": "K線技術人",
       "source": "standby",
-      "recorded_at": "2026-12-04 13:52:10",
-      "target_date": "2026-12-07",
+      "recorded_at": "2026-12-08 16:36:16",
+      "target_date": "2026-12-09",
       "prediction": {
-        "price_at": 57.7,
+        "price_at": 58.1,
         "direction": "中性",
-        "support": 51.5,
-        "resistance": 57.4,
-        "stop_loss": 49.45,
+        "support": 57.8,
+        "resistance": 62.8,
+        "stop_loss": 56.0,
         "chip_view": null,
-        "note": "觀望等待底部確認"
+        "note": "跌破月線回測季線"
       },
       "actual": {
         "dates": [
-          "2026-12-07"
+          "2026-12-09"
         ],
-        "close": 56.7,
-        "low": 56.1,
-        "high": 57.8,
+        "close": 58.0,
+        "low": 57.6,
+        "high": 58.4,
         "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.73,
+      "return_pct": -0.17,
       "tags": [
-        "支撐守住",
-        "觸及壓力回落"
+        "支撐假跌破（盤中跌破收回）"
       ],
-      "gap_text": "12-04 13:52 預判守 51.5 元支撐中性（當時 57.7），2026-12-07實際最低 56.1、收 56.7（-1.73%） -> 觸發【支撐守住、觸及壓力回落】",
+      "gap_text": "12-08 16:36 預判守 57.8 元支撐中性（當時 58.1），今日實際最低 57.6、收 58（-0.17%） -> 觸發【支撐假跌破（盤中跌破收回）】",
       "corrections": [
-        "判斷準確，維持原邏輯"
+        "57.8 支撐盤中失守但收回：支撐有效，盤中跌破需等收盤確認"
       ]
     }
   ]
