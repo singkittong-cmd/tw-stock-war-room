@@ -7285,13 +7285,13 @@
  "member_stats": {
   "news": {
    "name": "新聞達人",
-   "total": 42,
-   "correct": 13,
+   "total": 43,
+   "correct": 14,
    "deviated": 15,
    "wrong": 14,
-   "accuracy_pct": 31.0,
+   "accuracy_pct": 32.6,
    "recent10_pct": 40.0,
-   "last_result": "DEVIATED",
+   "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "TAIEX",
     "date": "2026-11-26",
@@ -7330,13 +7330,13 @@
   },
   "chairman": {
    "name": "巴董事長",
-   "total": 705,
-   "correct": 386,
+   "total": 706,
+   "correct": 387,
    "deviated": 285,
    "wrong": 34,
    "accuracy_pct": 54.8,
    "recent10_pct": 80.0,
-   "last_result": "DEVIATED",
+   "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "2603",
     "date": "2026-12-07",
@@ -7345,13 +7345,13 @@
   },
   "maga": {
    "name": "川大帝MAGA",
-   "total": 40,
-   "correct": 19,
+   "total": 41,
+   "correct": 20,
    "deviated": 13,
    "wrong": 8,
-   "accuracy_pct": 47.5,
+   "accuracy_pct": 48.8,
    "recent10_pct": 50.0,
-   "last_result": "DEVIATED",
+   "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "TAIEX",
     "date": "2026-12-03",
@@ -7359,5 +7359,5 @@
    }
   }
  },
- "updated_at": "2026-12-09 10:14:33"
+ "updated_at": "2026-12-10 10:15:15"
 }
