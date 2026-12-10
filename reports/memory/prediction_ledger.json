@@ -37892,7 +37892,58 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "台股下一交易日預估偏弱震盪整理，下檔關鍵支撐區間 38,300 - 38,500 元，上檔壓力看 MA20 39,977 元。"
+    },
+    {
+      "key": "maga|TAIEX|premarket|2026-12-10 19:35:28",
+      "member": "maga",
+      "member_name": "川大帝MAGA",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-10 19:35:28",
+      "target_date": "2026-12-11",
+      "price_at": 38880.12109375,
+      "direction": "偏多",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "費半 +3.29%、TSM 溢價 6.91%"
+    },
+    {
+      "key": "chairman|TAIEX|premarket|2026-12-10 19:35:28",
+      "member": "chairman",
+      "member_name": "巴董事長",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-10 19:35:28",
+      "target_date": "2026-12-11",
+      "price_at": 38880.12109375,
+      "direction": "偏多",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "台股下一交易日預計開高震盪，區間落於38,800至39,300點，月線39,767點為上檔壓力。"
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-10 19:35:27",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-10 19:35:27",
+      "target_date": "2026-12-11",
+      "price_at": 38880.12109375,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "分歧震盪：博通財報與AI題材釋利多，惟輝達財報警訊與美股盤前震盪壓抑台股大盤追高意願。"
     }
   ],
-  "updated_at": "2026-12-09 16:00:11"
+  "updated_at": "2026-12-10 19:35:28"
 }

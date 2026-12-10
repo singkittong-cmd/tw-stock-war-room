@@ -1,35 +1,36 @@
-# 📰 今日全市場重大財經新聞快報（2026-12-09 15:59）
+# 📰 今日全市場重大財經新聞快報（2026-12-10 19:35）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-依學習對帳原則，昨日空方判定雖方向正確，但低檔負乖離擴大時絕不追空，待收盤確認訊號與國際變數釐清後再行定奪。
+昨日看空後大盤反彈0.64%，依修正原則，空方訊號需等待收盤確認且低檔乖離過大時不追空。
 
-## 一句話結論（新聞情緒：偏空警戒）
-外資連4賣擴大且超級星期四Fed決策在即，基本面雖有設備與個股營收亮點但資金面承壓。
+## 一句話結論（新聞情緒：分歧震盪）
+博通財報與AI題材釋利多，惟輝達財報警訊與美股盤前震盪壓抑台股大盤追高意願。
 
 ## 今日財經新聞 TOP 10
-1. `[2026-12-09 15:54]` **恐怖星期四 該如何應對才能趨吉避凶??**（中性）— Fed利率決策與會後聲明即將出爐，市場觀望氣氛濃厚，資金傾向避險收縮。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6686085)
-2. `[2026-12-09 15:43]` **美股收紅台股反量縮跌343點！外資賣壓驟增43%**（利空）— 外資連4賣累計破1,126億且賣壓放大，台股呈現量縮逆勢走弱格局。 [🔗 來源：理財周刊](https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZM1FMeXJzZXJmckpwazNQMTU5TXVhSFl3LVJ0bHBOaXE3X0Z0TWs0dEs4MjNDRHl1UnJ0Wm5NQ0Z1WUdOQUR3TGRGQ082STFzMzc5LXlBbVVJUThFV0syeWc2cmk3ZjIxM3d1WXp3WQ?oc=5)
-3. `[2026-12-09 15:25]` **三大法人賣超354.94億元！台股量縮跌343點 迎戰「超級星期四」**（利空）— 法人單日合計大幅賣超逾350億元，關鍵事件前夕籌碼面全面偏向防守。 [🔗 來源：UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tSE1oYXFvWkhlcWNTYkFMdF9MellQSTE1THVqMkd1dF9IeDNOQU1Qd2JleUlKR1hFY2RwZG0zd2pjLVNNQlU2bGFnMFJNVkNR0gFWQVVfeXFMTXlFMzVIS1F5TzlWeWExd0hzMTFzS3RqS1NXbjIwZHBKVzVRaEdOdkhYcEpJUW1yMl9UOV96MGxHR2M1RUJSQ0UtTWgzTHB3cTJWTGk3a0E?oc=5)
-4. `[2026-12-09 15:51]` **一路旺5年！半導體設備商生意做不完 明年估衝2,790億鎂**（利多）— 半導體設備長期需求能見度延伸至5年，為相關資本支出概念股提供基本面支撐。 [🔗 來源：三立新聞](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Xd0lIZWx6d25fd2E5Ui1NZi0yaDZLdHI0aTBaNllHX2FvVE1Yb3ZtdzJLRVk2c21zbWxQNVNONVJHdFNydll1QmVhaw?oc=5)
-5. `[2026-12-09 15:40]` **方舟「木頭姐」大幅調倉 減碼輝達 加碼特斯拉與火箭實驗室**（利空）— 指標機構調倉減碼AI核心指標輝達，恐壓抑台系AI供應鏈評價擴張動能。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6685874)
-6. `[2026-12-09 15:24]` **營收速報 - 世界(5347)11月營收53.02億元年增率高達4…**（利多）— 成熟製程大廠世界先進11月營收顯著年增，顯示晶圓代工稼動率有回溫跡象。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6685959)
-7. `[2026-12-09 15:25]` **營收速報 - 台汽電(8926)11月營收52.10億元年增率高達…**（利多）— 台汽電單月營收爆發性增長，公用事業與綠能題材具備實質基本面挹注。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6685965)
-8. `[2026-12-09 15:54]` **李長榮集團總裁提台日半導體材料四要素 力拚跨國供應合作**（中性）— 台日半導體材料跨國合作深化，有利台系特用化學品打入先進製程供應鏈。 [🔗 來源：商傳媒](https://news.google.com/rss/articles/CBMiwwNBVV95cUxQZjBVeVp4N3QzclE0amttQ3RWcU5GQ1h5bS1JZlRKaHp5dkZTOU8tR3VyWDlvVlFSSGFPOXJUa3Q1RW1jaXZoVUUyb25jUlhIblRWT1ZYTktHLTVzVXRIWndwMHZ5bVppRW9YRnlYN1dKRFpkVjRpbUh0aDFsLWFodC1sbXhLVWozdXJraFJxS0tydHg3TGNqVFhCM3dBZzRHal81VjFTWVZ0M214dWFNcWFvcEJFZ1ZXM0ZpZjNmTl9CMTFpb2VLU2hrWlpOdVFIM29UTVV5Z2pzWGtsRk9MYTc5MkpDSXJnQngwSTl3a2pBbUh2NDVxZEgxa3RJQkE3MEtCV01tX005ejY0S3MySzFFT0NhZGpZLS11cVpQMDhvR1VHSlRwY1FBVTJONUhDQUJFdEQ2c3o5QkctWFUzT2Z5R0trNk13MGVqZnZSU09FQ2puaE1GdmdUMFphdVVXUlpkUXNJcWo2b3pJdFB5Vm1PaUJJWnM0elZob0NudEV4UjF3UDJoQUZQcFNkVGpwb28yWGtmNkptYTIwU3cxYWNtejhpZHE0RzY4VmdXVEhEQXdob3d3M2Z4ckY3TGg1UVRn?oc=5)
-9. `[2026-12-09 15:25]` **營收速報 - 盛群(6202)11月營收3.58億元年增率高達50…**（利多）— MCU微控制器廠盛群營收出現大幅年增，反映下游庫存去化告段落後拉貨改善。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6685961)
-10. `[2026-12-09 15:51]` **中信再推台股主動式ETF！00417A將於21日啟動募集**（中性）— 台股新主動式ETF將展開募集，中長線為台股現貨市場挹注新內資活水動能。 [🔗 來源：Yahoo股市](https://news.google.com/rss/articles/CBMitgJBVV95cUxOY3dFcjI3QUx0ZmNtSk5Qa3VnSER5SEZUUG5ORDRCNFNEdWttQXZpWVNIU3ZNNU1GT1F1aTRJN3dQR3pXZEExWWJVQXdqQnRkNHQtZHlMRnhSNlNTa1ZnYnItbUhLdURnMzQ1ZVMwQkFHZ24zOW1xZXRENU1jS3dlOWF2TUg4MnloNkx5MUdPS0dQUnlVaGYyckRyYkNUVzRUT1ZSMFRPZWRYcmc1djRBTWJVUWJ2VkVqVUxTTVNFNHg0YXhOS0dtdllBdEJPRnE1MWdseXJEZFh3ei1RU2h3UVNFU29PODF4VGNDNW5Tc285ejg0Nkgwbm1OU2VqaXV0bmtRb2RxTk9TMEg4c2NTSDFMYWRwTC1NQUh3V0JWdWNUWnN0dWg4TWFHUVlEYmE3a3FnaFdB?oc=5)
+1. `[2026-12-10 19:30]` **博通AI營收狂飆，上調2027財年指引至1250億美元**（利多）— 博通AI營收強勁增長，有利台股客製化晶片(ASIC)及高速傳輸供應鏈整體評價提升。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6688239)
+2. `[2026-12-10 19:01]` **輝達財報示警台灣部分出貨風險，經濟部緊急回應**（利空）— 先進晶片管制疑慮引發供應鏈關注，短線壓抑高階晶片與AI伺服器相關個股追價意願。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6675581)
+3. `[2026-12-10 19:12]` **亞馬遜推出行動AI裝置與智慧眼鏡計畫**（利多）— 亞馬遜擴大AI載具應用，有利於台股光學鏡頭、感測器及代工組裝供應鏈長期接單。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6689201)
+4. `[2026-12-10 19:21]` **中鋼構科技廠房擴建訂單能見度達明年第四季**（利多）— 半導體及科技廠房擴建需求持續，支撐鋼構與建廠供應鏈基本面表現穩定。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6689224)
+5. `[2026-12-10 19:30]` **DeepSeek傳擬赴上海上市估值達2500億美元**（利多）— 軟體AI巨頭資本化加速，帶動整體AI產業鏈資本支出與熱度維持不墜。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6689277)
+6. `[2026-12-10 19:17]` **山太士由光電跨足半導體探針清潔材料**（利多）— 半導體材料本土化與特化材料需求增長，個股基本面轉型題材發酵。 [🔗 來源：永豐金證券](https://news.google.com/rss/articles/CBMivARBVV95cUxOanhLdEcwSldTTVZrRGwzTHlEUE5mZWlBa2R4S3o4Wk9XV1BHb2xyWWxTRWNQTUxKTVlBaVBBMzRxeEFJUnVoakdVYjBVOENPbzBTSVZDd1k0NHgzZW9mT1FULU44VDdteFBreEJSaXViYU5RdnVlYzNIOWIxX3ZqMGNTM1ZQNV9DejVhOGE3SUpTV0NKZzVjUWsyRnRLTFF3WVh5ZTY1Y3d3T05JX1dCSTJiUFJ1TEZzd1IwZnBoeVRobDdqSjlmMGMxWHowNkhQbEQ4MmY4N3FYZV9vQ1V4dkFKSGo1VkNCMEFZZTNOc3lMcHVuQTFhbG9tamNBVGFfQ1dWSHE3WEVwd1dpUTNLdG9ZdzNvR3hUWEpVd18xTkpLM3E1SzNWRUZnRS1WMWx1VW1vUUpOTkQ0cHBObVJkV3VmcE5aM1JrUW56X0VvaFhLcXhCNUYzQzRtSWR4UWVCNkUxQl9NcE9VMHVJeUY3aXB0V2dBcUZIWjd2ZDlNYkxobUhPWjdqTnB3OHlzZG1VNmZJdVFzaFR2SlFSSVJyYTgwbU41NHg5ekhrY2c3M196czI0c3VCeElDSXJ2eGlaelJmbE0xendxMGM3emRSYjFRc053NXlNYXcxNWFRTUZRNGEwREpCUmhfUGxVQUFDcm5CckY4U3gyMmpjc2JCY0lVM0I4cXRrRUw1R1hXbmREV0JqQ3p1MTZfQzZzcENYR2k2OTBvcTdxT0VaRl9Cb21ZMzlCVTZsNERlSA?oc=5)
+7. `[2026-12-10 19:00]` **美股盤前那指期貨走弱，AI雲端股回檔**（利空）— 美股科技股盤前回檔將壓抑台股電子權值股開盤表現與資金流向。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6689097)
+8. `[2026-12-10 19:00]` **日本大型製造業景氣指數樂觀，晶片需求強勁**（利多）— 全球半導體景氣復甦明確，為台股半導體上中下游供應鏈提供基本面支撐。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6688402)
+9. `[2026-12-10 19:29]` **台灣大受惠併表獲利年增近一倍**（利多）— 電信及資訊服務業併購效益顯現，提供高殖利率防守型資金避風港。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6684349)
+10. `[2026-12-10 19:12]` **台股跌深示警，國安基金護盤不等於危機解除**（利空）— 提醒投資人高檔回檔時融資風險，大盤尚未脫離震盪打底階段。 [🔗 來源：Yahoo新聞](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOUFlRmNpRFhETDhzSnBZYnFRR09iZkVnM1Nrd2VDMmZBZVhXVHR1dTBZTEFmbDFiTmV5WGtUOG92b1hCUWRPYlFtRjRzcHpDUzJjOU5kUGlfaUw3eVlrcVVRbnZKcTBFVEltUnl4RVhISVQ4WTNZVXBWeS1pUXpFYTFzMVIxWUFmdHNpZzNsSGlFcklSSi1kd3RuNTdKTjEzTmxJQlA5TktWOEtJZ3gxb3R2Y3BTNFlvdUJkU1hYQlVoU3BSaWtxaG9nbm5WdEVOM2dqRXNPdGkwRy1BVEt2Snh1eE9Sc2JHUVB1TUhGcXEtMnVZQVBYMk9HSm9Fb2Z5eUNTOWtHZWRINng0M2ZiX3BsbnNpcXhuWGh4V0Mzc3FxQWlVNkE1WlRkZjNPSjlmQzQwRmdrRFNRRkJMYXRfd2ZuaWxRRlQzWmdtbjNRNTF1cGFsR0E3T19sUmRKS1FUanJucmNfVko2dW8?oc=5)
 
 ## 熱門題材
-- 半導體設備 (3一路旺5年)
-- 晶圓代工 (17世界先進5347)
-- 重電綠能 (11台汽電8926)
+- AI晶片與雲端 (博通/輝達)
+- AI穿戴與終端裝置 (亞馬遜)
+- 科技廠房建置 (中鋼構)
+- 半導體材料 (山太士)
 
 ## 非持股潛力觀察名單
-- 5347 世界：11月營收達53.02億元大幅年增，成熟製程基本面迎來回溫催化劑。
-- 8926 台汽電：11月營收大幅跳升至52.10億元，電廠工程與綠能入帳帶動營收創高。
+- 2013 中鋼構：科技廠房擴建需求明確，訂單能見度直達明年第四季。
+- 3595 山太士：成功切入半導體探針清潔材料，轉型題材提供營運新動能。
 
 ## 風險警示
-- 外資單日大幅提款357億元且連4日擴大賣超，權值股持續面臨被動調節壓力。
-- 美國超級星期四即將公布Fed利率決策與點陣圖，短線宏觀變數極高。
-- 空方訊號需收盤確認，且低檔乖離過大時不追空，切忌盲目摸底。
+- 輝達對台灣出貨管制疑慮干擾AI供應鏈信心
+- 美股科技股與AI雲端個股震盪加劇影響台股資金偏好
+- 加權指數仍處於空頭趨勢且低於20日均線，不可隨意追高
 
-> 由新聞達人（gemini・gemini-flash-latest）依 Python 濃縮新聞產生，出處連結與時間取自爬蟲原始資料，0 Claude Token。
+> 由新聞達人（gemini・gemini-3.5-flash）依 Python 濃縮新聞產生，出處連結與時間取自爬蟲原始資料，0 Claude Token。
