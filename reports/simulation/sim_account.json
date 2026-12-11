@@ -4,15 +4,32 @@
   "initial_capital": 1000000,
   "target_return_low_pct": 10.0,
   "target_return_high_pct": 20.0,
-  "cash_balance": 954267,
+  "cash_balance": 765027,
   "realized_pnl": -45733,
-  "unrealized_pnl": 0,
-  "market_value": 0,
-  "total_equity": 954267,
-  "total_return_pct": -4.57,
-  "holdings": [],
+  "unrealized_pnl": -886,
+  "market_value": 189080,
+  "total_equity": 954107,
+  "total_return_pct": -4.59,
+  "holdings": [
+    {
+      "stock_id": "1216",
+      "name": "統一",
+      "shares": 2400,
+      "avg_cost": 78.85,
+      "cost_total": 189240,
+      "entry_date": "2026-12-11",
+      "current_price": 78.8,
+      "odd_price": 78.7,
+      "stop_loss": 77.2,
+      "target_price": 87.0,
+      "buffett_thesis": "統一呈現紅三兵強勢型態，且五檔買盤積極。雖外資有隔日沖嫌疑，但股價站穩均線糾結區。符合單日一筆交易上限，且投入金額 189,120 元未超過單檔 20% 上限，作為防禦性配置。",
+      "market_value": 189080,
+      "unrealized_pnl": -886,
+      "unrealized_pct": -0.47
+    }
+  ],
   "status_note": "🟢 模擬室盤中交易運作中",
-  "updated_at": "2026-12-11 09:20:52",
-  "last_trade_timestamp": "2026-12-11 09:20:52",
-  "last_trade_id": "T0052"
+  "updated_at": "2026-12-11 12:36:50",
+  "last_trade_timestamp": "2026-12-11 12:36:50",
+  "last_trade_id": "T0053"
 }
