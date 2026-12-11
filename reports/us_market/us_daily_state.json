@@ -1,7 +1,7 @@
 {
-  "tw_trading_date": "2026-12-11",
-  "night_updated_at": null,
-  "morning_close_fetched_at": "2026-12-10 19:35:17",
+  "tw_trading_date": "2026-12-14",
+  "night_updated_at": "2026-12-11 20:20:38",
+  "morning_close_fetched_at": null,
   "morning_brief_completed": false,
   "morning_brief_completed_at": null
 }

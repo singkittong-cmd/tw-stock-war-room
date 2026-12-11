@@ -1,8 +1,8 @@
 {
   "stock_id": "1560",
   "name": "中砂",
-  "generated_at": "2026-12-10 19:35:20",
-  "latest_bar_date": "2026-12-09",
+  "generated_at": "2026-12-11 20:20:42",
+  "latest_bar_date": "2026-12-10",
   "hits": 3,
   "gaps": 0,
   "total": 3,
@@ -13,33 +13,36 @@
       "member": "chips",
       "member_name": "籌碼王",
       "source": "standby",
-      "recorded_at": "2026-12-08 16:36:16",
-      "target_date": "2026-12-09",
+      "recorded_at": "2026-12-09 15:59:55",
+      "target_date": "2026-12-10",
       "prediction": {
         "price_at": 700.0,
         "direction": "中性",
         "support": null,
         "resistance": null,
         "stop_loss": null,
-        "chip_view": "法人多空分歧｜外資 5 日 -1,197 張、投信 5 日 +835 張",
-        "note": "法人多空分歧｜外資 5 日 -1,197 張、投信 5 日 +835 張"
+        "chip_view": "法人多空分歧｜外資 5 日 -1,197 張、投信 5 日 +823 張",
+        "note": "法人多空分歧｜外資 5 日 -1,197 張、投信 5 日 +823 張"
       },
       "actual": {
         "dates": [
-          "2026-12-09"
+          "2026-12-10"
         ],
-        "close": 700.0,
-        "low": 697.0,
-        "high": 727.0,
+        "close": 702.0,
+        "low": 702.0,
+        "high": 748.0,
         "is_partial": false,
-        "foreign_net": null,
-        "trust_net": null
+        "foreign_net": -120.0,
+        "trust_net": 40.0,
+        "chips_dates": [
+          "2026-12-10"
+        ]
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 0.0,
+      "return_pct": 0.29,
       "tags": [],
-      "gap_text": "12-08 16:36 預判中性（當時 700），2026-12-09實際最低 697、收 700（+0.00%）",
+      "gap_text": "12-09 15:59 預判中性（當時 700），2026-12-10實際最低 702、收 702（+0.29%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -48,35 +51,38 @@
       "member": "kline",
       "member_name": "K線技術人",
       "source": "zhu_auto",
-      "recorded_at": "2026-12-08 14:00:00",
-      "target_date": "2026-12-09",
+      "recorded_at": "2026-12-09 14:00:00",
+      "target_date": "2026-12-10",
       "prediction": {
         "price_at": 700.0,
         "direction": "中性",
-        "support": 666.0,
+        "support": 664.0,
         "resistance": 789.0,
-        "stop_loss": 666.25,
+        "stop_loss": 664.4,
         "chip_view": null,
-        "note": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +5.1%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K"
+        "note": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +5.4%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K"
       },
       "actual": {
         "dates": [
-          "2026-12-09"
+          "2026-12-10"
         ],
-        "close": 700.0,
-        "low": 697.0,
-        "high": 727.0,
+        "close": 702.0,
+        "low": 702.0,
+        "high": 748.0,
         "is_partial": false,
-        "foreign_net": null,
-        "trust_net": null
+        "foreign_net": -120.0,
+        "trust_net": 40.0,
+        "chips_dates": [
+          "2026-12-10"
+        ]
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 0.0,
+      "return_pct": 0.29,
       "tags": [
         "支撐守住"
       ],
-      "gap_text": "12-08 14:00 預判守 666 元支撐中性（當時 700），2026-12-09實際最低 697、收 700（+0.00%） -> 觸發【支撐守住】",
+      "gap_text": "12-09 14:00 預判守 664 元支撐中性（當時 700），2026-12-10實際最低 702、收 702（+0.29%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -85,37 +91,41 @@
       "member": "kline",
       "member_name": "K線技術人",
       "source": "standby",
-      "recorded_at": "2026-12-08 16:36:16",
-      "target_date": "2026-12-09",
+      "recorded_at": "2026-12-09 15:59:55",
+      "target_date": "2026-12-10",
       "prediction": {
         "price_at": 700.0,
-        "direction": "偏多",
-        "support": 689.0,
-        "resistance": 789.0,
-        "stop_loss": 652.0,
+        "direction": "中性",
+        "support": 478.0,
+        "resistance": 665.0,
+        "stop_loss": 458.5,
         "chip_view": null,
-        "note": "強勢整理回測10日線"
+        "note": "觀望等待底部確認"
       },
       "actual": {
         "dates": [
-          "2026-12-09"
+          "2026-12-10"
         ],
-        "close": 700.0,
-        "low": 697.0,
-        "high": 727.0,
+        "close": 702.0,
+        "low": 702.0,
+        "high": 748.0,
         "is_partial": false,
-        "foreign_net": null,
-        "trust_net": null
+        "foreign_net": -120.0,
+        "trust_net": 40.0,
+        "chips_dates": [
+          "2026-12-10"
+        ]
       },
       "verdict": "準確",
-      "score": 0,
-      "return_pct": 0.0,
+      "score": 1,
+      "return_pct": 0.29,
       "tags": [
-        "支撐守住"
+        "支撐守住",
+        "突破壓力"
       ],
-      "gap_text": "12-08 16:36 預判守 689 元支撐偏多（當時 700），2026-12-09實際最低 697、收 700（+0.00%） -> 觸發【支撐守住】",
+      "gap_text": "12-09 15:59 預判守 478 元支撐中性（當時 700），2026-12-10實際最低 702、收 702（+0.29%） -> 觸發【支撐守住、突破壓力】",
       "corrections": [
-        "判斷準確，維持原邏輯"
+        "壓力 665 已突破：上修目標至下一個壓力"
       ]
     }
   ]

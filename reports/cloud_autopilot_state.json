@@ -4,19 +4,19 @@
   "can_trade": false,
   "morning_done_date": "2026-12-09",
   "last_run": {
-    "finished_at": "2026-12-10 19:35:38",
+    "finished_at": "2026-12-11 20:23:35",
     "phase": "CLOSE",
-    "elapsed_sec": 22.2,
+    "elapsed_sec": 177.6,
     "host": "github_actions",
-    "trades_today": 1,
+    "trades_today": 3,
     "errors": [],
     "log_tail": [
-      "[19:35:15] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
-      "[19:35:16] 💓 Streamlit 輕量 Ping：HTTP 200",
-      "[19:35:16] 🧾 今日已完成收盤結算（sim_nav_history 已有 2026-12-10）",
-      "[19:35:16] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
-      "[19:35:38] 🎯 Potential TOP 20：{'0050核心': 12, '高潛力動能': 8}｜保留模擬持倉 ['1560', '2609']"
+      "[20:20:36] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
+      "[20:20:37] 💓 Streamlit 輕量 Ping：HTTP 200",
+      "[20:20:37] 🧾 今日已完成收盤結算（sim_nav_history 已有 2026-12-11）",
+      "[20:20:37] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
+      "[20:23:35] 🎯 Potential TOP 20：{'0050核心': 13, '高潛力動能': 7}｜保留模擬持倉 ['1216']"
     ]
   },
-  "close_reports_date": "2026-12-10"
+  "close_reports_date": "2026-12-11"
 }

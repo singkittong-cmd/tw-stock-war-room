@@ -1,36 +1,32 @@
-# 📰 今日全市場重大財經新聞快報（2026-12-10 19:35）
+# 📰 今日全市場重大財經新聞快報（2026-12-11 20:20）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-昨日看空後大盤反彈0.64%，依修正原則，空方訊號需等待收盤確認且低檔乖離過大時不追空。
+昨日預期市場中性盤整但實際大跌5.31%，區間假設失效；今日起嚴格放棄區間判斷，全面依循趨勢方向與資金流向進行偏空警戒評估。
 
-## 一句話結論（新聞情緒：分歧震盪）
-博通財報與AI題材釋利多，惟輝達財報警訊與美股盤前震盪壓抑台股大盤追高意願。
+## 一句話結論（新聞情緒：偏空警戒）
+大盤崩跌逾兩千點失守月線，AI融資疑慮引發法人大賣，基本面良好但短期資金恐慌性撤出避險。
 
 ## 今日財經新聞 TOP 10
-1. `[2026-12-10 19:30]` **博通AI營收狂飆，上調2027財年指引至1250億美元**（利多）— 博通AI營收強勁增長，有利台股客製化晶片(ASIC)及高速傳輸供應鏈整體評價提升。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6688239)
-2. `[2026-12-10 19:01]` **輝達財報示警台灣部分出貨風險，經濟部緊急回應**（利空）— 先進晶片管制疑慮引發供應鏈關注，短線壓抑高階晶片與AI伺服器相關個股追價意願。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6675581)
-3. `[2026-12-10 19:12]` **亞馬遜推出行動AI裝置與智慧眼鏡計畫**（利多）— 亞馬遜擴大AI載具應用，有利於台股光學鏡頭、感測器及代工組裝供應鏈長期接單。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6689201)
-4. `[2026-12-10 19:21]` **中鋼構科技廠房擴建訂單能見度達明年第四季**（利多）— 半導體及科技廠房擴建需求持續，支撐鋼構與建廠供應鏈基本面表現穩定。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6689224)
-5. `[2026-12-10 19:30]` **DeepSeek傳擬赴上海上市估值達2500億美元**（利多）— 軟體AI巨頭資本化加速，帶動整體AI產業鏈資本支出與熱度維持不墜。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6689277)
-6. `[2026-12-10 19:17]` **山太士由光電跨足半導體探針清潔材料**（利多）— 半導體材料本土化與特化材料需求增長，個股基本面轉型題材發酵。 [🔗 來源：永豐金證券](https://news.google.com/rss/articles/CBMivARBVV95cUxOanhLdEcwSldTTVZrRGwzTHlEUE5mZWlBa2R4S3o4Wk9XV1BHb2xyWWxTRWNQTUxKTVlBaVBBMzRxeEFJUnVoakdVYjBVOENPbzBTSVZDd1k0NHgzZW9mT1FULU44VDdteFBreEJSaXViYU5RdnVlYzNIOWIxX3ZqMGNTM1ZQNV9DejVhOGE3SUpTV0NKZzVjUWsyRnRLTFF3WVh5ZTY1Y3d3T05JX1dCSTJiUFJ1TEZzd1IwZnBoeVRobDdqSjlmMGMxWHowNkhQbEQ4MmY4N3FYZV9vQ1V4dkFKSGo1VkNCMEFZZTNOc3lMcHVuQTFhbG9tamNBVGFfQ1dWSHE3WEVwd1dpUTNLdG9ZdzNvR3hUWEpVd18xTkpLM3E1SzNWRUZnRS1WMWx1VW1vUUpOTkQ0cHBObVJkV3VmcE5aM1JrUW56X0VvaFhLcXhCNUYzQzRtSWR4UWVCNkUxQl9NcE9VMHVJeUY3aXB0V2dBcUZIWjd2ZDlNYkxobUhPWjdqTnB3OHlzZG1VNmZJdVFzaFR2SlFSSVJyYTgwbU41NHg5ekhrY2c3M196czI0c3VCeElDSXJ2eGlaelJmbE0xendxMGM3emRSYjFRc053NXlNYXcxNWFRTUZRNGEwREpCUmhfUGxVQUFDcm5CckY4U3gyMmpjc2JCY0lVM0I4cXRrRUw1R1hXbmREV0JqQ3p1MTZfQzZzcENYR2k2OTBvcTdxT0VaRl9Cb21ZMzlCVTZsNERlSA?oc=5)
-7. `[2026-12-10 19:00]` **美股盤前那指期貨走弱，AI雲端股回檔**（利空）— 美股科技股盤前回檔將壓抑台股電子權值股開盤表現與資金流向。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6689097)
-8. `[2026-12-10 19:00]` **日本大型製造業景氣指數樂觀，晶片需求強勁**（利多）— 全球半導體景氣復甦明確，為台股半導體上中下游供應鏈提供基本面支撐。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6688402)
-9. `[2026-12-10 19:29]` **台灣大受惠併表獲利年增近一倍**（利多）— 電信及資訊服務業併購效益顯現，提供高殖利率防守型資金避風港。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6684349)
-10. `[2026-12-10 19:12]` **台股跌深示警，國安基金護盤不等於危機解除**（利空）— 提醒投資人高檔回檔時融資風險，大盤尚未脫離震盪打底階段。 [🔗 來源：Yahoo新聞](https://news.google.com/rss/articles/CBMi6wJBVV95cUxOOUFlRmNpRFhETDhzSnBZYnFRR09iZkVnM1Nrd2VDMmZBZVhXVHR1dTBZTEFmbDFiTmV5WGtUOG92b1hCUWRPYlFtRjRzcHpDUzJjOU5kUGlfaUw3eVlrcVVRbnZKcTBFVEltUnl4RVhISVQ4WTNZVXBWeS1pUXpFYTFzMVIxWUFmdHNpZzNsSGlFcklSSi1kd3RuNTdKTjEzTmxJQlA5TktWOEtJZ3gxb3R2Y3BTNFlvdUJkU1hYQlVoU3BSaWtxaG9nbm5WdEVOM2dqRXNPdGkwRy1BVEt2Snh1eE9Sc2JHUVB1TUhGcXEtMnVZQVBYMk9HSm9Fb2Z5eUNTOWtHZWRINng0M2ZiX3BsbnNpcXhuWGh4V0Mzc3FxQWlVNkE1WlRkZjNPSjlmQzQwRmdrRFNRRkJMYXRfd2ZuaWxRRlQzWmdtbjNRNTF1cGFsR0E3T19sUmRKS1FUanJucmNfVko2dW8?oc=5)
+1. `[2026-12-11 19:56]` **AI融資疑慮與升息隱憂致台股重挫2065點**（利空）— 市場擔憂AI資本支出融資壓力與Fed貨幣政策，導致三大法人大幅提款，台股面臨流動性修正。 [🔗 來源：公視新聞](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1hTE9NNDRaYUZwb2p2bHB3S0g5TVFqYXJoaW5wQ3AzOFFWVjlUbEJwWG9XTVltODlzX2ozNFlFMURQaFQtbkl4U0pXV1FBT0U?oc=5)
+2. `[2026-12-11 18:53]` **AI債務風暴來襲加重盤面避險情緒**（利空）— AI融資與債務問題引發市場疑慮，終場大跌2065點，資金轉向避風港觀望。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6691013)
+3. `[2026-12-11 19:05]` **輝達黃仁勳遭美議員點名面臨監管壓力**（利空）— 美議員對輝達晶片出口與政策表態強烈不滿，衝擊整體AI概念股供應鏈信心。 [🔗 來源：鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LS3IzWXFEblN0ZnZaWUdXdEVUY25GY1Q5TVppWUtHOERIaUFhVHh1dUltejBLSk0tck04N1BSRVBtdnZxWTJYV0VGTmhiZHM?oc=5)
+4. `[2026-12-11 19:45]` **金管會信心喊話並揭示台股基本面數據**（中性）— 主管機關強調上市櫃營收與基本面強勁，關注國際股市動態以穩定投資人信心。 [🔗 來源：Yahoo新聞](https://news.google.com/rss/articles/CBMivwJBVV95cUxQYTU1S2phNV9iTGl2VFlPbzBtRUxjSjRkQnc5RVJ3dlVyMGVRQlp4eS1hM2FGb25iQkkxM2dUMUoyVndPR1JmSkRxcmY2elVTXzZtWC1BYnFscEs3NXRHZ1VwOEhqT0RWZFFKTzlZNElicy1nUHhPcDFycGplX2tsTVhkSXppQi1JZFdFWjkxSjZXX3RjX3YzT2E0V1RlZy1kbW03aVJfTU9vZGZyckdRV1RkNFRwQVBhQ3lNbTVUVjlhenBGR0ZkNUVWVDJpOWlfU0lkYlJsT00za2dNNnYxS3M3Wk5sX21JWW1IRjAzT3doZC14WDE1b0ZwSFFmcWNUV1kzYzNDc0hWV1ZjaHI5LVFVeFpCdWFiRm9haFZsWkRtTkFTZUlFOU1rYXNYQmFvdUp4eEtMZVhIN19sVlJn?oc=5)
+5. `[2026-12-11 19:12]` **分析師示警大盤失守37K及關鍵轉折訊號**（利空）— 技術面失守三萬七關卡，法人警告若未見止跌訊號前仍有續跌風險。 [🔗 來源：東森新聞](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BU1ZsQ0ZkclBycTItaGhVMUpPeDUxbkU5ejgxelA3TXhDanQ5YU5QSHM4bmpPb2lUQjlra3JsbjhwUXV2a19vUlVIRTRJWkJTc05WNXpjbw?oc=5)
+6. `[2026-12-11 19:31]` **美擬擴大對ASML設備管制引發歐洲反彈**（利空）— 美國加碼半導體設備出口禁令引發地緣政治角力，增添半導體供應鏈不確定性。 [🔗 來源：鉅亨網](https://news.google.com/rss/articles/CBMiT0FVX3lxTE85QXlVNEFERU1Pdm8ybXZka2phM1NoUU1PU0lNVDVnZU5CWVphbjlBRHNlb1hxMXBlVU1uaGdnX0ZMOVEySS1yT0hQNUFGM0U?oc=5)
+7. `[2026-12-11 20:00]` **記憶體封測廠11月營收創新高卻遭外資連砍**（利空）— 基本面營收寫新高但遭外資連6賣跌破關鍵價位，顯示籌碼面主導短期股價修正。 [🔗 來源：Yahoo股市](https://news.google.com/rss/articles/CBMi4ANBVV95cUxQOHE5RFZBMEFmZHRKOXJzMXhQMDVSLVVDNG05bTZTamhZQ1IxSHlXSlZpU29WeEJoRnhZQnFtTElZM2NVX1VsLTZFMzI3Qzg4cENBa3ZQRlBZWjZkUlk5S3VONFl4WDhuMG9OLVA2d0NiNTVPa2l0YTVQTmZfeHdLVkFLX3VmNnpMUldVSGltbFExdUd5UlVVMDczUF9tVlAwNG5CVUt0Vm9SamY2OUtyZ21QRkh4MmhwUi1VWXA2OVJnTmNXN1pmWThWLXp4VWllcGZYbElqQU9YSnRwSVIwYldIYUJhTy1jNnFLOUd2bFVTWHdVeUJ6c2JGV19DaDJYSGJkRUx3N3oxd3JQQnQxZVpsTktaVlZkMlhFa1JPYkZQQV91Tmc2eWNXQ1ZHSE5BWGs5VDVUY19VdGpQTEVTYlRpZ0tLWUN2WldEVWhzbHFFNFBDME9HMFRwdEVyd3dLRl9tUlR2aWp0a3o4QnRzYXFia1g0UXF2RFdRdzE3LTZRcDFQVzRyNWh5XzNIc1oxMmlWUTlTVmdxNHdHQjM2VElXN01xU0QtdWRwNC13R1ktWmVlY0dmbTcyZHdOVWVSOXhfMWdna0ZxY1hsN09meTktdHdQcmdVdm50ZFFaVVU?oc=5)
+8. `[2026-12-11 18:42]` **外資自營商急砍94萬張與國家隊買超對峙**（中性）— 外資與自營商大幅提款，官股與國家隊資金進場護盤，籌碼面呈現強烈對立。 [🔗 來源：Yahoo新聞](https://news.google.com/rss/articles/CBMi3AJBVV95cUxOSkZfcUdrbWdxRE9GUUhyY2ZtRjJxd2lDT2RxQi0xcU5ieDNrbnU3bjMyUnBzb3pXNXAxd2VfNnRzbWhFeHhSZGdKc2xNTmotQ0tmV1JJc19DUnFUQnRLMEJrQWRtY2dudlk0NTlYbFlLc25ETWduZkVlX1VtYzN4Vm9XZGFvUWJfMWhlZjdWQlRoR1lDV1lSdnY2ZV9RWjhfOVhXcEItNUF0RHYza0RRbDdaUkcyM3JyUC1IOGFXYTNnN1VuQkROZjVpcEtMZllOc2d4VzUxak5lSW1MZmRuUG1hUWdOZEl5b2JtemxnUENHUU13X214RmYzeXdOUEpkTGhZam9sLWFOYkhjQjNrOUlKYmVJSjY0cEQxTkRFZTVJMjdib0thdFhHYTdDOXVVRWFrNVJjZXhLRkI2cllqaG5XM0dCSFdLVWlXLVVfdmU3V3M2QmFkRVJKS1I?oc=5)
+9. `[2026-12-11 18:58]` **晟德旗下寶濟藥業新藥授權獲得55億元**（利多）— 生技族群個股獲得重大授權金挹注，具備獨立基本面利多題材。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6684551)
+10. `[2026-12-11 18:55]` **永捷前11月營收年增57.35%寫佳績**（利多）— 營收維持強勁成長趨勢，展現個別族群在市場動盪中的基本面支撐。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6691014)
 
 ## 熱門題材
-- AI晶片與雲端 (博通/輝達)
-- AI穿戴與終端裝置 (亞馬遜)
-- 科技廠房建置 (中鋼構)
-- 半導體材料 (山太士)
+- 矽智財 (IP)
+- CPO光通訊 (CPO)
 
 ## 非持股潛力觀察名單
-- 2013 中鋼構：科技廠房擴建需求明確，訂單能見度直達明年第四季。
-- 3595 山太士：成功切入半導體探針清潔材料，轉型題材提供營運新動能。
+- 4128 晟德：旗下寶濟藥業新藥成功授權復星醫藥，總授權金額達55億元。
 
 ## 風險警示
-- 輝達對台灣出貨管制疑慮干擾AI供應鏈信心
-- 美股科技股與AI雲端個股震盪加劇影響台股資金偏好
-- 加權指數仍處於空頭趨勢且低於20日均線，不可隨意追高
+- AI資本支出與債務融資疑慮延燒，高本益比AI硬體族群持續承壓。
+- 外資單日大賣逾500億，市場流動性緊縮風險尚未解除。
 
 > 由新聞達人（gemini・gemini-3.5-flash）依 Python 濃縮新聞產生，出處連結與時間取自爬蟲原始資料，0 Claude Token。
