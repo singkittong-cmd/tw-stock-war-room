@@ -1,18 +1,6 @@
 {
  "lessons": [
   {
-   "prediction_id": "kline|6669|zhu_auto|2026-11-25 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "6669",
-   "name": null,
-   "target_date": "2026-11-26",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】11-25 14:00收盤後K線技術人對 6669 看空（當時 1440），看空後反漲 +9.03% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(11-25看空)看空後反漲 +9.03% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
    "prediction_id": "kline|6488|zhu_auto|2026-11-25 14:00:00",
    "member": "kline",
    "member_name": "K線技術人",
@@ -5999,6 +5987,18 @@
    "pattern": "看多落空",
    "principle": "【歷史落差檢討與修正原則】12-08 12:35盤中巴董事長對 1560 看多（當時 698），看多後收 700（+0.29%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
    "short": "巴董事長(12-08看多)看多後收 700（+0.29%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
+  },
+  {
+   "prediction_id": "news|TAIEX|news_brief|2026-12-09 15:59:47",
+   "member": "news",
+   "member_name": "新聞達人",
+   "stock_id": "TAIEX",
+   "name": "加權指數",
+   "target_date": "2026-12-10",
+   "result": "DEVIATED",
+   "pattern": "看空反漲",
+   "principle": "【歷史落差檢討與修正原則】12-09 15:59收盤後新聞達人對 TAIEX 看空（當時 38633.3），看空後反漲 +0.64% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
+   "short": "新聞達人(12-09看空)看空後反漲 +0.64% → 空方訊號需收盤確認，低檔乖離過大時不追空"
   }
  ],
  "by_stock": {
@@ -6418,9 +6418,9 @@
     "巴董事長(12-07看空)看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空"
    ],
    "news": [
-    "新聞達人(12-01看多)看多後收 41252（-0.69%）→ 給多方前先檢查 Priced-in、隔日沖與量能",
     "新聞達人(12-03觀望)預期盤整但實際波動 -2.61% → 區間假設失效，改依趨勢方向判斷",
-    "新聞達人(12-07看空)看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空"
+    "新聞達人(12-07看空)看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空",
+    "新聞達人(12-09看空)看空後反漲 +0.64% → 空方訊號需收盤確認，低檔乖離過大時不追空"
    ]
   },
   "3017": {
@@ -6992,7 +6992,7 @@
    "建議買進價失守": 1,
    "盤整失效": 14,
    "看多落空": 6,
-   "看空反漲": 9,
+   "看空反漲": 10,
    "尾盤收最低": 1
   },
   "3017": {
@@ -7285,13 +7285,13 @@
  "member_stats": {
   "news": {
    "name": "新聞達人",
-   "total": 43,
+   "total": 44,
    "correct": 14,
-   "deviated": 15,
+   "deviated": 16,
    "wrong": 14,
-   "accuracy_pct": 32.6,
+   "accuracy_pct": 31.8,
    "recent10_pct": 40.0,
-   "last_result": "CORRECT",
+   "last_result": "DEVIATED",
    "last_wrong": {
     "stock_id": "TAIEX",
     "date": "2026-11-26",
@@ -7330,11 +7330,11 @@
   },
   "chairman": {
    "name": "巴董事長",
-   "total": 706,
-   "correct": 387,
+   "total": 708,
+   "correct": 389,
    "deviated": 285,
    "wrong": 34,
-   "accuracy_pct": 54.8,
+   "accuracy_pct": 54.9,
    "recent10_pct": 80.0,
    "last_result": "CORRECT",
    "last_wrong": {
@@ -7345,12 +7345,12 @@
   },
   "maga": {
    "name": "川大帝MAGA",
-   "total": 41,
-   "correct": 20,
+   "total": 43,
+   "correct": 22,
    "deviated": 13,
    "wrong": 8,
-   "accuracy_pct": 48.8,
-   "recent10_pct": 50.0,
+   "accuracy_pct": 51.2,
+   "recent10_pct": 60.0,
    "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "TAIEX",
@@ -7359,5 +7359,5 @@
    }
   }
  },
- "updated_at": "2026-12-10 10:15:15"
+ "updated_at": "2026-12-11 09:20:58"
 }
