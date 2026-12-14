@@ -214,5 +214,13 @@
     "cash": 765027,
     "market_value": 189080,
     "return_pct": -4.59
+  },
+  {
+    "date": "2026-12-14",
+    "timestamp": "2026-12-14 19:00:42",
+    "total_equity": 953627,
+    "cash": 765027,
+    "market_value": 188600,
+    "return_pct": -4.64
   }
 ]

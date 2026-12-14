@@ -1,56 +1,29 @@
 {
   "thread_name": "SimRoomDaemon",
-  "pid": 308,
+  "pid": 257,
   "host": "streamlit_cloud",
   "autopilot_mode": "cloud_master",
-  "started_at": "2026-12-08 18:55:08",
-  "date": "2026-12-11",
-  "scans_today": 740,
-  "triggers_today": 50,
-  "meetings_today": 50,
-  "trades_today": 3,
-  "cooldowns": {
-    "2609": "2026-12-11 09:20:49",
-    "1560": "2026-12-11 09:20:49",
-    "2345": "2026-12-11 12:00:26",
-    "2603": "2026-12-11 09:34:44",
-    "2317": "2026-12-11 12:28:35",
-    "1216": "2026-12-11 10:10:43",
-    "2379": "2026-12-11 12:36:27"
-  },
-  "patrol_slot_done": 10,
-  "daily_close_settled_date": "2026-12-04",
-  "last_trigger": {
-    "at": "2026-12-11 12:36:27",
-    "items": [
-      {
-        "type": "HIT_ENTRY",
-        "stock_id": "2379",
-        "text": "瑞昱 現價 649.0 達建議買進價、五檔委買比 2.03",
-        "label": "🎯 達建議買進價"
-      }
-    ]
-  },
-  "last_meeting": {
-    "at": "2026-12-11 12:36:27",
-    "trigger": "🎯 達建議買進價 2379",
-    "executed": 1,
-    "rejected": 0,
-    "engine": "gemini",
-    "total_equity": 954107,
-    "errors": [],
-    "elapsed_sec": 22.6
-  },
+  "started_at": "2026-12-14 19:00:39",
+  "date": "2026-12-14",
+  "scans_today": 0,
+  "triggers_today": 0,
+  "meetings_today": 0,
+  "trades_today": 0,
+  "cooldowns": {},
+  "patrol_slot_done": null,
+  "daily_close_settled_date": "2026-12-14",
+  "last_trigger": null,
+  "last_meeting": null,
   "last_settlement": {
-    "date": "2026-12-04",
-    "at": "2026-12-04 13:51:30",
+    "date": "2026-12-14",
+    "at": "2026-12-14 19:00:39",
     "late": true,
-    "total_equity": 981444,
-    "return_pct": -1.86,
+    "total_equity": 953627,
+    "return_pct": -4.64,
     "errors": [],
     "learning": {
       "closed_now": 0,
-      "open": 50,
+      "open": 386,
       "lessons": 500
     }
   },
@@ -68,22 +41,11 @@
     "ok": true,
     "detail": "a1cd661"
   },
-  "last_error": {
-    "at": "2026-12-10 11:26:36",
-    "where": "背景投決會",
-    "error": "LLMError: 模型回覆不是合法 JSON 物件：JSON 三層修復皆失敗：Expecting ',' delimiter: line 1 column 1252 (char 1251)（開頭：'{\"reflection\":\"大盤空頭走勢下，個股盤整區間波動大，多方佈局必須嚴守價格與風報比。\",\"maga\":\"美股費半下跌0.7%，美股AI板塊呈現分化，'）"
-  },
-  "last_heartbeat": "2026-12-11 12:36:51",
-  "phase": "TRADING",
-  "status": "⚡ TRADING (盤中背景自動盯盤中，每 15 秒更新報價並檢查進出場，一路跑到 13:30 收盤)",
+  "last_error": null,
+  "last_heartbeat": "2026-12-14 19:00:44",
+  "phase": "STANDBY",
+  "status": "STANDBY_AFTER_HOURS (背景守護待命中，將於下個交易日 09:00:00 自動啟動盤中盯盤至 13:30 收盤)",
   "auto_trade_enabled": true,
   "provider": "gemini",
-  "next_open": "2026-12-14 09:00:00",
-  "prefetch_done": "streamlit_cloud|2026-12-11",
-  "last_tick_at": "2026-12-11 12:36:27",
-  "last_tick_elapsed_sec": 1.06,
-  "last_scan_errors": [],
-  "total_equity": 954267,
-  "holdings_count": 0,
-  "quote_delay": null
+  "next_open": "2026-12-15 09:00:00"
 }
