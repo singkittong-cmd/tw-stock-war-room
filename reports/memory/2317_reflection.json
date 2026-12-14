@@ -1,92 +1,86 @@
 {
   "stock_id": "2317",
   "name": "鴻海",
-  "generated_at": "2026-12-11 20:20:42",
-  "latest_bar_date": "2026-12-10",
+  "generated_at": "2026-12-14 19:00:59",
+  "latest_bar_date": "2026-12-14",
   "hits": 2,
   "gaps": 1,
   "total": 3,
-  "headline": "籌碼王：12-09 15:59 預判偏多（當時 215.5），2026-12-10實際最低 213、收 213（-1.16%） -> 觸發【方向落差】",
+  "headline": "籌碼王：12-11 20:23 預判偏空（當時 206），今日實際最低 209、收 209（+1.46%） -> 觸發【方向落差】",
   "lessons": [
-    "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+    "偏空過度：空方訊號需等收盤確認，避免錯殺"
   ],
   "reviews": [
     {
       "member": "chips",
       "member_name": "籌碼王",
       "source": "standby",
-      "recorded_at": "2026-12-09 15:59:55",
-      "target_date": "2026-12-10",
+      "recorded_at": "2026-12-11 20:23:33",
+      "target_date": "2026-12-14",
       "prediction": {
-        "price_at": 215.5,
-        "direction": "偏多",
+        "price_at": 206.0,
+        "direction": "偏空",
         "support": null,
         "resistance": null,
         "stop_loss": null,
-        "chip_view": "法人多空分歧｜外資 5 日 +8,056 張、投信 5 日 -2,995 張",
-        "note": "法人多空分歧｜外資 5 日 +8,056 張、投信 5 日 -2,995 張"
+        "chip_view": "法人調節中｜外資 5 日 -2,117 張、投信 5 日 -1,356 張",
+        "note": "法人調節中｜外資 5 日 -2,117 張、投信 5 日 -1,356 張"
       },
       "actual": {
         "dates": [
-          "2026-12-10"
+          "2026-12-14"
         ],
-        "close": 213.0,
-        "low": 213.0,
-        "high": 219.5,
+        "close": 209.0,
+        "low": 209.0,
+        "high": 209.0,
         "is_partial": false,
-        "foreign_net": -5074.0,
-        "trust_net": -749.0,
-        "chips_dates": [
-          "2026-12-10"
-        ]
+        "foreign_net": null,
+        "trust_net": null
       },
       "verdict": "落差",
       "score": -1,
-      "return_pct": -1.16,
+      "return_pct": 1.46,
       "tags": [
         "方向落差"
       ],
-      "gap_text": "12-09 15:59 預判偏多（當時 215.5），2026-12-10實際最低 213、收 213（-1.16%） -> 觸發【方向落差】",
+      "gap_text": "12-11 20:23 預判偏空（當時 206），今日實際最低 209、收 209（+1.46%） -> 觸發【方向落差】",
       "corrections": [
-        "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+        "偏空過度：空方訊號需等收盤確認，避免錯殺"
       ]
     },
     {
       "member": "kline",
       "member_name": "K線技術人",
       "source": "zhu_auto",
-      "recorded_at": "2026-12-09 14:00:00",
-      "target_date": "2026-12-10",
+      "recorded_at": "2026-12-11 14:00:00",
+      "target_date": "2026-12-14",
       "prediction": {
-        "price_at": 215.5,
+        "price_at": 206.0,
         "direction": "中性",
         "support": 204.0,
-        "resistance": 245.0,
+        "resistance": 238.0,
         "stop_loss": 204.0,
         "chip_view": null,
-        "note": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑥反彈不過賣點｜跳空向下缺口"
+        "note": "盤整趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -5.5%），未觸發八大法則訊號｜跳空向下缺口、長黑吞噬"
       },
       "actual": {
         "dates": [
-          "2026-12-10"
+          "2026-12-14"
         ],
-        "close": 213.0,
-        "low": 213.0,
-        "high": 219.5,
+        "close": 209.0,
+        "low": 209.0,
+        "high": 209.0,
         "is_partial": false,
-        "foreign_net": -5074.0,
-        "trust_net": -749.0,
-        "chips_dates": [
-          "2026-12-10"
-        ]
+        "foreign_net": null,
+        "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.16,
+      "return_pct": 1.46,
       "tags": [
         "支撐守住"
       ],
-      "gap_text": "12-09 14:00 預判守 204 元支撐中性（當時 215.5），2026-12-10實際最低 213、收 213（-1.16%） -> 觸發【支撐守住】",
+      "gap_text": "12-11 14:00 預判守 204 元支撐中性（當時 206），今日實際最低 209、收 209（+1.46%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -95,38 +89,35 @@
       "member": "kline",
       "member_name": "K線技術人",
       "source": "standby",
-      "recorded_at": "2026-12-09 15:59:55",
-      "target_date": "2026-12-10",
+      "recorded_at": "2026-12-11 20:23:33",
+      "target_date": "2026-12-14",
       "prediction": {
-        "price_at": 215.5,
+        "price_at": 206.0,
         "direction": "中性",
         "support": 201.5,
-        "resistance": 221.0,
+        "resistance": 218.0,
         "stop_loss": 193.5,
         "chip_view": null,
         "note": "觀望等待底部確認"
       },
       "actual": {
         "dates": [
-          "2026-12-10"
+          "2026-12-14"
         ],
-        "close": 213.0,
-        "low": 213.0,
-        "high": 219.5,
+        "close": 209.0,
+        "low": 209.0,
+        "high": 209.0,
         "is_partial": false,
-        "foreign_net": -5074.0,
-        "trust_net": -749.0,
-        "chips_dates": [
-          "2026-12-10"
-        ]
+        "foreign_net": null,
+        "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.16,
+      "return_pct": 1.46,
       "tags": [
         "支撐守住"
       ],
-      "gap_text": "12-09 15:59 預判守 201.5 元支撐中性（當時 215.5），2026-12-10實際最低 213、收 213（-1.16%） -> 觸發【支撐守住】",
+      "gap_text": "12-11 20:23 預判守 201.5 元支撐中性（當時 206），今日實際最低 209、收 209（+1.46%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]

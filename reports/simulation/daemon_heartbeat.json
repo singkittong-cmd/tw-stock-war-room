@@ -1,9 +1,9 @@
 {
   "thread_name": "SimRoomDaemon",
-  "pid": 257,
-  "host": "streamlit_cloud",
+  "pid": 3265,
+  "host": "github_actions",
   "autopilot_mode": "cloud_master",
-  "started_at": "2026-12-14 19:00:39",
+  "started_at": "2026-12-14 19:00:52",
   "date": "2026-12-14",
   "scans_today": 0,
   "triggers_today": 0,
@@ -16,14 +16,14 @@
   "last_meeting": null,
   "last_settlement": {
     "date": "2026-12-14",
-    "at": "2026-12-14 19:00:39",
+    "at": "2026-12-14 19:00:52",
     "late": true,
     "total_equity": 953627,
     "return_pct": -4.64,
     "errors": [],
     "learning": {
       "closed_now": 0,
-      "open": 386,
+      "open": 0,
       "lessons": 500
     }
   },
@@ -42,7 +42,7 @@
     "detail": "a1cd661"
   },
   "last_error": null,
-  "last_heartbeat": "2026-12-14 19:00:44",
+  "last_heartbeat": "2026-12-14 19:00:56",
   "phase": "STANDBY",
   "status": "STANDBY_AFTER_HOURS (背景守護待命中，將於下個交易日 09:00:00 自動啟動盤中盯盤至 13:30 收盤)",
   "auto_trade_enabled": true,
