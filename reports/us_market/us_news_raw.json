@@ -1,222 +1,234 @@
 {
-  "updated_at": "2026-12-16 09:02:53",
+  "updated_at": "2026-12-16 18:18:29",
   "errors": [],
   "count": 25,
   "news": [
     {
-      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 08:49",
-      "epoch": 1797382153,
-      "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures-fall-after.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports",
-      "source": "Reuters",
-      "pub_date": "2026-12-16 08:46",
-      "epoch": 1797381973,
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+      "title": "Stolen Nvidia chips worth $200 million recovered from trailers in California",
+      "source": "NBC News",
+      "pub_date": "2026-12-16 18:14",
+      "epoch": 1797416082,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXF5WThFMkZHUG5mSS1YcHlSU3kxVnlWWVFTWDAtTlZTZEtIYnZDTWQ0bmh3X1lMekFyTUp0LVhZNnFubFZUUUJFMmRqaW9hUndTbVVUMjhwZm4xVUxwWmZLck5Pb1p1MGtxdHNHaUNlTXR3TUJMMnZtd3ZpaElxaHZ4UFJQbzQ1cUNvU1BmRjhRWTlIc2JZVHplX2EzR3Y3LXB3b3ZwaWJ5QmUxaUE?oc=5",
       "symbols": []
     },
     {
-      "title": "2 arrested after $200M of stolen Nvidia chips recovered from stolen tractor-trailers in Fontana",
-      "source": "ABC7 Los Angeles",
-      "pub_date": "2026-12-16 08:34",
-      "epoch": 1797381297,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWZHOUpmRXpBcGVQZWxHMFYwXzk3azF0N0x2WVdfT1dTWjVBT0kwakJwS1BySlg2UDVqVWM0VDB4bWZkMUdGS2dKTVdRdTM3cTFQSjh1Uzg1QktIU0gtaDJzZzRGMm56b3pmNzVxYXg5d0VoY2U3UUo5bGstZ0FaQzBDLWVJaV9HQ2FEdldvSmJ5dWZ1VHN0cG50MU4xVzRpV213N3R3?oc=5",
+      "title": "Where Will Nvidia Stock Be at the End of 2027 After Its 49% Crash?",
+      "source": "The Motley Fool",
+      "pub_date": "2026-12-16 18:10",
+      "epoch": 1797415801,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkxhTVdLUlZydTgzODRvQ21mVFYtVjV3Q3RzalFVYlQ2Vm53NDctMERaNHlZeHpFRWxvVnltb1dLLV9WQTFHZW5KcHI5Z2hlTXFteTFQSmt4NWFtc2VFQjgyS2tTUFVzNGxHUUFiOTBnajZNV2JOWE1ObVI0bVhZMFJFS0FrcmtNOUxpcGZPbkE5MHJFT2h5VFVNYWFmR0N3dkViSFFyZnVORE0?oc=5",
       "symbols": []
     },
     {
-      "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 08:31",
-      "epoch": 1797381114,
-      "url": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
-      "source": "Bloomberg",
-      "pub_date": "2026-12-16 08:31",
-      "epoch": 1797381060,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNF9LUy0zNjlDNE9NaDM3SnBPRVBFZjk1cS0zcUZtT0Vsa3lRZHROZDhjaGhKUTd0eVowTEpoM1EwUTdKRUhvemE3TjlMNzQ1eVJyaFJQWlY3NTVBUENhcFVUc1NTRVB0RVNDd1lReGNFem8xMjQ4dlRBUklMUHdXNlVkRVl1Z2UtMWhEN3REaXRmVV8tS2F3QnJJYVBrR0ZxQWVpZ0wtNFppNXRNWE01cnlsTlg?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia chips worth more than $200M recovered in California cargo theft case",
-      "source": "FOX 11 Los Angeles",
-      "pub_date": "2026-12-16 08:19",
-      "epoch": 1797380355,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTQ5OUhLcW1tRjRmaDhNNjhrT0QwS2hROGxnN09TMEU5eW02UlM0SEZaSVY5Wnc1SDA3Q0cybF9UdXZYMmJXemR1YXBVaGN1TXFyUHhYSTRodzRrR3Y0Wk1ONFIxOTNpSnJCbWN0WU9USWNnbjR5ZXhhd0xBQUNFd2tfZGZPWmRFNGM3YTlSMVVDdE5BSzdoMGwwQTFvMEnSAaQBQVVfeXFMT2R6UFVyWVItVGlDN0pXSmRyMHZMN0FmS25hNmlsREd1TzhQMUJpMjVJaDZPZVdpRENfcVJFMzdsWHZzM210Q3Rpa0c5QjdtVHNFbzhISWJ0OWJLVF92TERrdElJcVg0U05jczAwZ0E0TFpVd19ZOVJucVF1T1JvSF8zczVZb3FtTXNpWkpRVTF4X2tISFl0RS0tN2JfV3BiQzd2cUs?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+      "title": "Why Are Nvidia’s Chips So Important to the A.I. Race?",
       "source": "The New York Times",
-      "pub_date": "2026-12-16 08:12",
-      "epoch": 1797379943,
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5",
+      "pub_date": "2026-12-16 18:06",
+      "epoch": 1797415615,
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FeGYyUjJkMlROZmtDUG8zdGZZeHM1bnlIQjQ5ZFJvY3llVXV5OWFRU0JmMU44SjZja0YwdkRJcEhvTXR1anFLRDF4cEtleG42OUlPcVNjTE1hQlZUNnd1N2hYTzJ6WU9hMXQwNnN6Q0txUElVdWZZ?oc=5",
       "symbols": []
     },
     {
-      "title": "TSMC Picks Site for $22.6 Billion Chipmaking Plant in Texas",
-      "source": "Bloomberg",
-      "pub_date": "2026-12-16 08:07",
-      "epoch": 1797379620,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+      "title": "The Terrifying and Turbulent Road Ahead for Nvidia and Jensen Huang",
+      "source": "Bloomberg.com",
+      "pub_date": "2026-12-16 18:00",
+      "epoch": 1797415210,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWRXQWdUTGctc2R4SW1kUl9OZWd6aVBERjQ0TjdHUVJKd3pfMTB6OHRkV012Qk9IOU16blZFcDUydEotUlM2Y0k4Y0F2Q2xFOVV5NWxDSXJwVFFfd2t1emxrQmFVdlprUUNid29XMGZQSHBhMV84ZHlGcDM4aXp1OVFReXBvRXBpV1pZLU82WVRxWUxpVWllZFhKQkxrNkVwWjNBVEFKam8tc2U5eGc?oc=5",
       "symbols": []
     },
     {
-      "title": "Abbott Says TSMC to Build $22.6 Billion Chipmaking Site in Texas",
-      "source": "Bloomberg",
-      "pub_date": "2026-12-16 08:07",
-      "epoch": 1797379620,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenV4aUlZMVIwN1U5cFN0OUsxekRRWkNxajJFNTUxbUFTSFNwQ1d6R3lfZDZ5aWNIYmU4UTljVnpJdGI1UHU4WHRfTlBiV2FSX3ZkWmI0bE5fRWxZR0dvMm9zdS0yeFliNUJVYk1HdlItYVBnX1NMNXhmSUVYWUY0RVBQR08ya0NjRXh4M3BRdVhWaFBtcTIzVDNmbnNsMk9LTm14NnZqXzJNcGE5clB6YWQ2ckQ?oc=5",
+      "title": "Here’s Some Incredible News for Micron Stock Investors. Is This the Time to Buy the Stock Hand Over Fist Before 2027?",
+      "source": "The Motley Fool",
+      "pub_date": "2026-12-16 18:00",
+      "epoch": 1797415202,
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcndiTVRDN3pWQnZIVlV6VlNVcC1rNDg1ckRpQUU5Q1luamJzWVlYblVLYVl3eXp3eVZqOVBwbklCZGowV1dTYnZFclVjTHZ2c3Jwbm5DWDgzZmt5OVRneGJqUTRoSjZFcjY5a2dPLW1OeVA5OHNqcG1hRzV1dnFzd3p6dUhSd3NkOWNsRm5OdWFrYlppMHZsQjVnd242cmdEdzZad0E2M3VtbWtPZFVJbzFzQXZBVGdBbzFENjl2VnFtVkZRbnNpNFZYTjg5RmlPZVdMSmdvWUVaTm5XRVZJRi1IUnFPSEx6dl85bElVbw?oc=5",
       "symbols": []
     },
     {
-      "title": "Broadcom Invests in Photonic Startup",
+      "title": "US Stock Futures Advance as AI Shares Recover While Bitcoin Remains Under Pressure: Dow Jones, S&P, Nasdaq, Wall Street",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:59",
+      "epoch": 1797415140,
+      "url": "https://investorshub.advfn.com/market-news/article/41941/us-stock-futures-advance-as-ai-shares-recover-while-bitcoin-remains-under-pressure-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Market Chatter: Nvidia CEO Discloses Additional Relationships With Foreign Nationals to House Panel",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:55",
+      "epoch": 1797414913,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-ceo-discloses-095513211.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+      "source": "The Guardian",
+      "pub_date": "2026-12-16 17:49",
+      "epoch": 1797414540,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTElmd19RRWx6eHZTYV9BdzczT2hweEtUS0tEYUdjOE9IRXBGeHFoOGlRMWpJVGFqUXRKTThqbEFwQU0yTDVGWXkycDZYam02VkprcjlVTlhZemw3aUJxelVVd09FdzVBd051cGM2TnkxSHNxTm5sZ3IxT1lwUjljdGtOT3RKZGRXYlhRQmRBOWFWOTY0Q1RyTHE3ZXpBbXZfdVN1aTlReGRBYVpPYjhzWlVDZlo4WW8?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia Gets Favorable Backing From EU Court Against EC's Decision to Review its Acquisition of Run:ai",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:48",
+      "epoch": 1797414495,
+      "url": "https://finance.yahoo.com/technology/articles/nvidia-gets-favorable-backing-eu-094815759.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:38",
+      "epoch": 1797413909,
+      "url": "https://finance.yahoo.com/markets/articles/futures-climb-amid-ai-stock-093829905.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why Jensen Huang’s Battle for Survival Is Hurting Nvidia Stock",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:38",
+      "epoch": 1797413880,
+      "url": "https://finance.yahoo.com/m/d90b7a7a-3e57-35b0-b61c-a9a69cc8c175/why-jensen-huang%E2%80%99s-battle-for.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:36",
+      "epoch": 1797413800,
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia boss Jensen Huang admits having more affairs - as shares fall further",
+      "source": "Sky News",
+      "pub_date": "2026-12-16 17:33",
+      "epoch": 1797413625,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa3FhUnhvV1FQdUlORnRFSjRUeS1pZUxYV3A3eFVoLXU0bnpvOHZsenRrb1g0OUQ4T1hkZ3BycWdqcHJyd09wdlUyTU9rU0ZZd21KVGRVSGgxdjBHMkpGS0lMMjJmX3JHTnVldlQ3bHFJRzlWLW4tRjJ3ZTBVYndNMFl4MVJRQ0l6dmxCUUFRSk1JdHpTZGFSV1RDNjBoUW9QLTBVLXJRX29sdXo5aUJN?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:30",
+      "epoch": 1797413402,
+      "url": "https://www.fool.com/investing/2026/12/16/should-you-buy-ai-stocks-for-2027-1-reason-for-and-1-reason-against/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why Broadcom Is a Top AI Stock for 2027",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:26",
+      "epoch": 1797413161,
+      "url": "https://www.fool.com/investing/2026/12/16/why-broadcom-is-a-top-ai-stock-for-2027/?.tsrc=rss",
+      "symbols": [
+        "AVGO"
+      ]
+    },
+    {
+      "title": "Nvidia, EU Both Get to Claim Court Wins Over Deal-Probe Blunder",
+      "source": "Bloomberg.com",
+      "pub_date": "2026-12-16 17:22",
+      "epoch": 1797412930,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWWxjSlhmMjNGeGdBN2htRmpBeWZpQ3V4MnNudk9RUk5GTmlLTXB0cHFVRENzWUpzS3ZwR3g5QUNKZ3hhV3I1Mzg2OHdhaE9LNDItUXBEN29EdEt5R3FOSjB3Z3JIVmRyVjlEQ0VrYkNJSUhsd3Y5Z0RCV1RUUWR1dnVNWDI2azlXeXJHdWpNc0t4aGRueE8wUmpjTU9USTNFWkdOQlpvNDJVR2pJODhWTHNTcw?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Tom Lee Says Wall Street Is ‘Over-Correcting’ On Fed Rate Hike Fears — He Is Still ‘Buying The AI Dip’",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 17:07",
+      "epoch": 1797412022,
+      "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-wall-street-over-correcting-fed-rate-hike-fears-still-buying-ai-dip/cNdG2zBRaRu?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "TSMC Picks Texas for New $22.6 Billion U.S. Chip Plant",
       "source": "The Information",
-      "pub_date": "2026-12-16 07:58",
-      "epoch": 1797379080,
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT1pVMHNmajVRQ05oTzFjWEV0aDRGOERpUFhVaXRfdko5eDhXQmlVZmpwcy01SGMxdThfT3lHNURsdHN2Z2FVUm5GOGN1R29oOTNQRjc2c0FlWHpoOUhESkxheTdHeFNjdnpmVG1UWHNCR09iVTRLT211UjF0c0ZmWnpnZ0xZUm9jYTZBdHZFTQ?oc=5",
+      "pub_date": "2026-12-16 17:04",
+      "epoch": 1797411840,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTI4QUVQZmZYUHc5YmdHbnpwVlc0VzlWM0FJMXpGMXlJUnVtb253ekEya21xbmZReWEtMFpBdlN1OXpHM2dXeEcwandSMDBrVUo4SEJrSjFjckJDTG1wLXRTRzc3aU5rcXgxWUdmdExBWENKTXRyV0xLV3dBUXd6bzZPbnV1VExJdC14Z0xRMWJXSk0?oc=5",
       "symbols": []
     },
     {
-      "title": "Gov. Abbott announces TSMC has selected Brazos County; commissioners approve agreement to negotiate",
-      "source": "KBTX News 3",
-      "pub_date": "2026-12-16 07:54",
-      "epoch": 1797378840,
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTkY1U0FJTFk4SHgyV29pUzVyRDNWMHdNaFlxZXlVRTVtRmxfV0FwUmprSHlzRjR6Q29QSnNPUEZHUTI1enAwRUQwQ3A3bHZMbHVmNWJtTWlJTThGQnFWVFQ2MkhsaXJKcmp0V1A0UlZzN1dDZF82RmJMek9nVldPQ1dBcFpsQm5SU29DQkFmRXhOZDJhc3lQV3pXNmZWNGZ2dnBibXM4YTFROXRGNVJzcEJZNDc1RlRFelV5bVVNVmwyd2V1VlHSAdoBQVVfeXFMUFEwZGJHdGpGX2hLWjdtbGZEVVJOOWUwbEo0dmJxN2c2aF9HcE5oVUd3TE1VbEJZSUxhNGZieElLdGJsVUNDSnYzb0Z3QUZXMUlrOWZhZ0ItM0w3VmtrcWxvbklrUFRvdmdMNzFjVHV0RnhGMzBqOXQ3dDY4REQySE1MeGU3LTRwdTNwc1VEOWhudW5Pand6YWFLV3JTR2M4cDVPMzBMS1IwaUJ3XzdpNFhiVE9aZG9TenVvSzNHaVNhVF9RRW84NnVNRzdnZllSc05FTGZLRFhSTHc?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Why Sandisk Stock Fell Today",
+      "title": "Opinion: Fast Custom Chips “Could Be Very Bad for TSMC,” per a Podcast Guest. Its Moat Rests on Slow Design",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 07:50",
-      "epoch": 1797378602,
-      "url": "https://www.fool.com/investing/2026/12/15/why-sandisk-stock-fell-today/?.tsrc=rss",
+      "pub_date": "2026-12-16 17:03",
+      "epoch": 1797411825,
+      "url": "https://www.tikr.com/blog/opinion-fast-custom-chips-could-be-very-bad-for-tsmc-per-a-podcast-guest-its-moat-rests-on-slow-design?ref=yahoofinance&tlnk=yf-261216-hmqvghvc&.tsrc=rss",
       "symbols": [
-        "MU"
+        "TSM"
       ]
     },
     {
-      "title": "$200 million in reported stolen Nvidia chips recovered in Inland Empire",
-      "source": "San Bernardino Sun",
-      "pub_date": "2026-12-16 07:48",
-      "epoch": 1797378525,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjRyVjFEeFNSUEtlMGpuTmZiRVFBWUFGMjRjeWZxY1lwX3VPQVRtQnhzclJiaFdHcFZ5TjNXXzlldDFhRXNvc3dxTUhaUGtlNWNNQXl1S181dFVzc25wZWgzWmFBSHFuV3phcUxhNllXSFRkS1I4UGpQVXI4XzZSclZVZWJ1VDdmMFF1SVN6aW44QXVBZUlPZjlnRm9OX2p6NkttUFR2dw?oc=5",
+      "title": "TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus",
+      "source": "WSJ",
+      "pub_date": "2026-12-16 16:59",
+      "epoch": 1797411540,
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
       "symbols": []
     },
     {
-      "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+      "title": "European shares slide for 5th session to 2-week lows amid AI woes",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 07:48",
-      "epoch": 1797378490,
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-reportedly-sweetens-payment-financing-terms-for-major-us-cloud-buyers-amid-chip-export-shifts/cN5ySalRab6?.tsrc=rss",
+      "pub_date": "2026-12-16 16:41",
+      "epoch": 1797410509,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-5th-session-084149385.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Alice Huang and Megaspeed Were a Central Pipeline of Nvidia Chips for China Despite Denials: Report",
+      "title": "Asian stocks extend selling as traders eye more rate hikes",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 07:48",
-      "epoch": 1797378482,
-      "url": "https://www.ibtimes.com/alice-huang-megaspeed-china-ai-chip-controls-3810911?.tsrc=rss",
+      "pub_date": "2026-12-16 16:31",
+      "epoch": 1797409916,
+      "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Gov. Abbott approves $22.6 billion TSMC semiconductor campus for Brazos County",
-      "source": "KXXV",
-      "pub_date": "2026-12-16 07:43",
-      "epoch": 1797378237,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0R2LUlacEZ5Q0VBTnY2UUdfRVBtangySFRzN3BTWm96RGtuSkd5ZE51ajB2dE5aLTBlSjNCWGpqcElwZ3lSdTJlSUd4cnZSWHZtaHZVWHRzYzN5ejlVVXFoU0YtR01iOFhNOWRQTmpQY0NzNmJQLW55c2RId0hLa05xTzBJNnBTRWFFcmVJdTlaZXhBQ0FCNU13V0RfSFFWZWZBVWhxTWd3ajZPTDhGVGZ6aw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia investors may be mistaking a warning for an opportunity",
+      "title": "Where Will Nvidia Stock Be in 3 Years?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 07:33",
-      "epoch": 1797377580,
-      "url": "https://www.thestreet.com/investing/nvidia-record-low-valuation-trap?.tsrc=rss",
+      "pub_date": "2026-12-16 16:30",
+      "epoch": 1797409802,
+      "url": "https://www.fool.com/investing/2026/12/16/where-will-nvidia-stock-be-in-3-years/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "The Bank of Nvidia Opens a Buy Now, Pay Later Department",
-      "source": "The Dark Side Of The Boom",
-      "pub_date": "2026-12-16 07:30",
-      "epoch": 1797377445,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDdXSGtCUnpJcHJON083MXBhY0tLb2I2YkUxQlNlTE9YRUM4ZGR6aDYybjh6UHEzU1BEN1pfRS1IY1hwNW9GUFZXUVJ4WHI0Q2ZVemdnbEQ5N29pelNZbEhzalBCZWI2ZnNIY1VZTnVHd19iajFKZkxLaHpYczZLQ1hLOU4?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Brazil, Canada and Mexico Are Starting Their Own Trade Club",
+      "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 07:23",
-      "epoch": 1797377023,
-      "url": "https://app.moby.co/home/news/news-2-brazil-canada-and-mexico-are-starting-their-own-trade-club?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "pub_date": "2026-12-16 16:16",
+      "epoch": 1797409012,
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/cNdGTNaRaRq?.tsrc=rss",
       "symbols": [
-        "NVDA"
+        "TSM"
       ]
     },
     {
-      "title": "Watch Trump Says Nvidia's Board Was Right to Bring Back Huang as CEO",
-      "source": "Bloomberg",
-      "pub_date": "2026-12-16 07:14",
-      "epoch": 1797376442,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEx2RjBBaGVDLW01aGVybmVWaWdLQ0V6SXczOXhmakRKNkVQTTFYLUdEcnQtT19tUXBPclFOdWVmQmJuWm5VWHBBTWV5a243M2didU1oSVVtUk5sOFFVTUN6SlM1V2o3Y0VqN2ZnYXlOWTBmYlc3YlRvaDhlazlZRGxxSEZPNW1KRjZJU3BaZ2I5RXQtSktjNXBsbnN2ZzVXTzdF?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Congress looks unlikely to pass annual defense bill this year, leaving chip restrictions and other business provisions in limbo",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 07:13",
-      "epoch": 1797376437,
-      "url": "https://finance.yahoo.com/markets/article/congress-looks-unlikely-to-pass-annual-defense-bill-this-year-leaving-chip-restrictions-and-other-business-provisions-in-limbo-231357923.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia: Once-In-A-Decade Opportunity (NASDAQ:NVDA)",
-      "source": "Seeking Alpha",
-      "pub_date": "2026-12-16 07:11",
-      "epoch": 1797376291,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTDRicWVROWVGSW1yejBHaXZrUmg1SnV2UHVITko1elI3Z2o5cVhIOS1URXF4MUprR1lQTzFyWlJITDNTSjVCUGJTaDd3andFaG5CTDRjVm1vT0R3T2hNREMyVXlGVGNsNENCQXZPM2hsbEczQzVhZEFGVjRTZXF2YzNn?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-      "source": "MarketWatch",
-      "pub_date": "2026-12-16 07:07",
-      "epoch": 1797376020,
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Trump Says Had To Back Nvidia CEO Jensen Huang To Avoid Financial Crisis",
-      "source": "NDTV",
-      "pub_date": "2026-12-16 07:01",
-      "epoch": 1797375663,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMm5vNkptV2pfQi1IUkhKOGM4SjYzN2s0MkNzQVBENGstdVBJUWoxYVpHVlpMVkhURFV4UjN2cEJ4YkNZTjdxNWRmMlpFWmlhUmpFSl9qRmsxMGhZSEROdmFRdXFQbV8xY21lVFBpOC0wbEFFSXM0QjJWRmJsa0FKZzcxNUlfcHJiQkNPX0p5dEY3OTdaSDR0ZGxrczkzTDhwN1RkV3FlS2N0N3FtVl84cmNGQdIBuwFBVV95cUxOOTRabGE2dUJiRm1jS1hGMzVaMWJ2SGg5NGZESTJzUG83ZEVUMjdYMlhZX0hOUndyTkNTRUR5aDlrTzlZSXEydkx1SkU4WVB2akZYOXFYNUpDamduNll4VFVsbVdBRzJNbV91MEhIMERnRFJrX0lGV1BSa1dVX0FNVm5JdV9uVktDNWNTWEctT1VtU25ndnRSM0dmSVlzcnZBOUh2LUVSMUlkM1JRLTNnaXhramtKNTdseWQ4?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
-      "source": "EE Times",
-      "pub_date": "2026-12-16 07:00",
-      "epoch": 1797375658,
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUVBnRnpTRk5uUGxRT3YzMGVsM0xHSzRocDVFWHZWYzBiUmEtNTk0S1lVaHFCMEdQUkg0VXdGOHVKVWx1bmtJLWVWd3VKQndob2FIeTlpZVhqWUpjMkIxcFlGaVBvN0FPT282NmJRWGtMN2JQNVlSTzk2czlGNUhEN05BOA?oc=5",
+      "title": "Watch Nvidia Shares Plunge 50% From High Over Jensen Huang Scandals",
+      "source": "Bloomberg.com",
+      "pub_date": "2026-12-16 16:16",
+      "epoch": 1797408987,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZzJWVVpOU3dDYXpScmtzMzVoSENEdVJ3b1Z2VXZDUmk5Y1FHZG92TnFRSFN3UHl0bWpPaUtEWERtZWV0cjlXOThhU1FRMU1JbXpOWHc4aHNkRjJQbjA4SGtud2JUMEJmT09GeDBjaDJva2xCY2NPdzY4bFZPSTZGbVVUTXl1a19x?oc=5",
       "symbols": []
     }
   ]

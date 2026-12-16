@@ -1,26 +1,29 @@
-# 🌅 今日台股盤前總結與當日走勢預判（2026-12-16）
+# 🌅 今日台股盤前總結與當日走勢預判（2026-12-17）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-記憶庫尚無可驗證的昨日結論
+昨日預判大盤守支撐失效，忽略低檔乖離過大應收盤確認，今日修正為無明確轉折訊號前絕不預設底部。
 
 ## 🦅 美股收盤後 TOP 10
-1. `[2026-12-16 06:15]` **費城半導體指數下跌 0.52%**（利空）— SOX回檔整理，壓抑台股半導體供應鏈短期反彈動能。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
-2. `[2026-12-16 05:00]` **台積電 ADR 下跌 1.79%，溢價收窄至 +5.10%**（利空）— TSM ADR走弱致溢價收窄，壓抑台積電(2330)開盤表現。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
-3. `[2026-12-16 05:00]` **輝達下跌 3.56%**（利空）— NVDA大幅拉回，打擊AI伺服器與代工廠緯創(3231)、廣達(2382)信心。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
-4. `[2026-12-16 05:00]` **美光逆勢上漲 0.49%**（利多）— MU抗跌走揚，對台股記憶體模組群聯(8299)、威剛(3260)提供支撐。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
-5. `[2026-12-16 05:00]` **Vertiv 下跌 1.38%**（利空）— 散熱龍頭VRT走弱，對台股散熱模組奇鋐(3017)、雙鴻(3324)形成壓力。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
-6. `[2026-12-16 08:07]` **台積電選定德州投資226億美元建廠**（利多）— TSMC海外擴廠產能資本支出確定，利多傳導至廠務與設備廠漢唐(2404)、帆宣(6196)。 [🔗 來源：Bloomberg](https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5)
-7. `[2026-12-16 07:58]` **博通投資光子技術初創公司**（利多）— AVGO加碼矽光子布局，長期利多傳導至CPO概念股聯亞(3081)、華星光(4979)。 [🔗 來源：The Information](https://news.google.com/rss/articles/CBMijwFBVV95cUxPT1pVMHNmajVRQ05oTzFjWEV0aDRGOERpUFhVaXRfdko5eDhXQmlVZmpwcy01SGMxdThfT3lHNURsdHN2Z2FVUm5GOGN1R29oOTNQRjc2c0FlWHpoOUhESkxheTdHeFNjdnpmVG1UWHNCR09iVTRLT211UjF0c0ZmWnpnZ0xZUm9jYTZBdHZFTQ?oc=5)
-8. `[2026-12-16 08:34]` **加州警方找回價值2億美元被盜輝達晶片**（中性）— 晶片失竊案破獲消弭供應鏈黑市疑慮，對AI供應鏈影響中性。 [🔗 來源：ABC7 Los Angeles](https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWZHOUpmRXpBcGVQZWxHMFYwXzk3azF0N0x2WVdfT1dTWjVBT0kwakJwS1BySlg2UDVqVWM0VDB4bWZkMUdGS2dKTVdRdTM3cTFQSjh1Uzg1QktIU0gtaDJzZzRGMm56b3pmNzVxYXg5d0VoY2U3UUo5bGstZ0FaQzBDLWVJaV9HQ2FEdldvSmJ5dWZ1VHN0cG50MU4xVzRpV213N3R3?oc=5)
-9. `[2026-12-16 05:00]` **超微上漲 1.78%**（利多）— AMD逆勢撐盤，有利台股ASIC與板卡廠商世芯-KY(3661)、健策(3653)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
-10. `[2026-12-16 05:00]` **博通微幅上漲 0.53%**（利多）— AVGO抗跌有利於台股網通及網通晶片封裝供應鏈立積(4968)、智邦(2345)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AVGO)
+1. `[2026-12-16 06:15]` **費城半導體指數修正**（利空）— SOX收8,840.19跌0.52%，半導體族群短期持續壓抑台股電子大盤表現。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
+2. `[2026-12-16 05:00]` **台積電ADR溢價收窄**（利空）— TSM ADR收317.41跌1.79%，溢價收窄至+3.96%，對台股2330台積電形成開盤貼壓。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
+3. `[2026-12-16 05:00]` **輝達股價回檔**（利空）— NVDA重挫3.56%收119.22，直接打擊台股AI伺服器與CPO封裝供應鏈。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
+4. `[2026-12-16 05:00]` **美光逆勢收紅**（利多）— MU上漲0.49%收743.26，記憶體報價支撐台股3260威剛、2408南亞科抗跌。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
+5. `[2026-12-16 05:00]` **Vertiv走弱**（利空）— VRT下跌1.38%收168.22，散熱與電氣設備拉回拖累台股3017奇鋐、3324雙鴻表現。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
+6. `[2026-12-16 17:48]` **輝達贏得歐盟法院訴訟支持**（利多）— 歐盟法院做出有利背書，緩減收購監管疑慮，有助於台股AI次產業中長期敘事修復。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/technology/articles/nvidia-gets-favorable-backing-eu-094815759.html?.tsrc=rss)
+7. `[2026-12-16 18:00]` **美光獲得利多消息注視**（利多）— 記憶體產業基本面與利多消息顯現，利於台股DRAM/NAND模組廠資金回流。 [🔗 來源：The Motley Fool](https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcndiTVRDN3pWQnZIVlV6VlNVcC1rNDg1ckRpQUU5Q1luamJzWVlYblVLYVl3eXp3eVZqOVBwbklCZGowV1dTYnZFclVjTHZ2c3Jwbm5DWDgzZmt5OVRneGJqUTRoSjZFcjY5a2dPLW1OeVA5OHNqcG1hRzV1dnFzd3p6dUhSd3NkOWNsRm5OdWFrYlppMHZsQjVnd242cmdEdzZad0E2M3VtbWtPZFVJbzFzQXZBVGdBbzFENjl2VnFtVkZRbnNpNFZYTjg5RmlPZVdMSmdvWUVaTm5XRVZJRi1IUnFPSEx6dl85bElVbw?oc=5)
+8. `[2026-12-16 17:38]` **期貨反彈與AI板塊止跌嘗試**（利多）— 美股期貨展現止跌回升意圖，有利台股開盤減緩恐慌性拋售賣壓。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/markets/articles/futures-climb-amid-ai-stock-093829905.html?.tsrc=rss)
+9. `[2026-12-16 05:00]` **超微逆勢走揚**（利多）— AMD逆勢上漲1.78%收415.79，帶動台股ASIC與伺服器板塊3661世芯-KY、3529力旺。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
+10. `[2026-12-16 05:00]` **應材回檔挫低**（利空）— AMAT重挫2.40%收290.13，壓制台股CoWoS與半導體設備廠3131弘塑、6187萬潤走勢。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMAT)
 
 ## 美股驅動因素
+- NVDA受監管與雜音利空重創3.56%，機構部位在極端樂觀後進行風險避險處置，壓制短期科技股估值。
+- AMD與美光逆勢撐盤，顯示機構資金未完全撤出半導體，而是在次產業間進行防守型轉移。
+- TSM ADR溢價率縮減至3.96%，過度擁擠的台積電多頭預期差獲得修正，短線回歸區間震盪。
 
 ## 台股大盤預判
-
+台股下一交易日預計開低後測試 34,800 元低點支撐，上方壓力看 37,200 元，整體維持空頭降維整理。
 
 ## 開盤策略
-
+減碼高乖離與弱勢設備股，嚴守停損，保留可用現金，未見轉折紅K前不進行盲目摸底。
 
 > 由川大帝MAGA（gemini・gemini-3.5-flash）依 Python 濃縮美股數據產生，出處連結與時間取自 Yahoo Finance／新聞原始資料，0 Claude Token。
