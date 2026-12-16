@@ -1,119 +1,109 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15 09:27:49",
-  "sox_chg_pct": -3.07,
-  "tsm_adr_chg_pct": -2.35,
-  "tsm_premium_pct": 6.57,
-  "us_key_drivers": [
-    "美股科技股與費半回檔修正，機構在低檔乖離過大時出現觀望，壓抑台股電子權值表現。",
-    "AI資料中心CapEx融資疑慮（N10）引發預期差調整，市場關注AI軟體回報率，致硬體設備端短線評價修正。",
-    "台積電ADR溢價收斂至+6.57%，雖然全球市占率達到74%強勢基本面（N2），但法人資金短期仍在調整部位。"
-  ],
-  "tw_index_forecast": "預計下一交易日台股開低震盪，下尋36,200元支撐，反彈壓力看37,000元區間。",
-  "opening_strategy": "開盤不追空，嚴格執行低檔乖離過大不追空原則；觀望權值股開盤表現，可用現金維持高度彈性，待技術轉折出現再行規劃。",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16 09:03:35",
+  "sox_chg_pct": -0.52,
+  "tsm_adr_chg_pct": -1.79,
+  "tsm_premium_pct": 5.1,
+  "us_key_drivers": [],
+  "tw_index_forecast": "",
+  "opening_strategy": "",
   "holdings_alert": [],
   "top_sector_picks": {
-    "favor": [
-      "矽智財：投信與外資資金進駐，逆勢表現相對抗跌",
-      "網通交換器：高頻高速升級趨勢明確，強勢格局未破"
-    ],
-    "avoid": [
-      "CoWoS設備：受到AMAT大跌與 CapEx 資金牆疑慮影響，短線賣壓重",
-      "CPO光通訊：大盤高檔回檔時修正幅度較大，籌碼未見鎖碼"
-    ]
+    "favor": [],
+    "avoid": []
   },
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費城半導體指數",
-      "point": "費半急跌3.07%收8886.08點，拖累台股半導體權值股開盤承壓",
+      "title": "費城半導體指數下跌 0.52%",
+      "point": "SOX回檔整理，壓抑台股半導體供應鏈短期反彈動能。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 06:15"
+      "pub_date": "2026-12-16 06:15"
     },
     {
       "ref": "Q2",
-      "title": "台積電 ADR",
-      "point": "TSM下滑2.35%，溢價縮至+6.57%，換算台股2136.74元，壓抑台積電(2330)向上動能",
+      "title": "台積電 ADR 下跌 1.79%，溢價收窄至 +5.10%",
+      "point": "TSM ADR走弱致溢價收窄，壓抑台積電(2330)開盤表現。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 05:00"
+      "pub_date": "2026-12-16 05:00"
     },
     {
       "ref": "Q3",
-      "title": "輝達",
-      "point": "NVDA重挫3.07%收123.62美元，衝擊台股AI伺服器供應鏈（廣達2382、緯創3231）氣勢",
+      "title": "輝達下跌 3.56%",
+      "point": "NVDA大幅拉回，打擊AI伺服器與代工廠緯創(3231)、廣達(2382)信心。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 05:00"
+      "pub_date": "2026-12-16 05:00"
     },
     {
       "ref": "Q7",
-      "title": "美光",
-      "point": "MU回檔2.26%收739.65美元，記憶體族群（南亞科2408、華邦電2344）續呈偏弱走勢",
-      "tag": "利空",
+      "title": "美光逆勢上漲 0.49%",
+      "point": "MU抗跌走揚，對台股記憶體模組群聯(8299)、威剛(3260)提供支撐。",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 05:00"
+      "pub_date": "2026-12-16 05:00"
     },
     {
       "ref": "Q11",
-      "title": "Vertiv",
-      "point": "VRT小跌0.99%收170.58美元，散熱與電路控制族群（奇鋐3017、雙鴻3324）受大盤影響震盪",
-      "tag": "中性",
+      "title": "Vertiv 下跌 1.38%",
+      "point": "散熱龍頭VRT走弱，對台股散熱模組奇鋐(3017)、雙鴻(3324)形成壓力。",
+      "tag": "利空",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 05:00"
+      "pub_date": "2026-12-16 05:00"
     },
     {
-      "ref": "N2",
-      "title": "TSMC全球晶圓代工市占率創新高",
-      "point": "台積電全球市占率達74%創新高，基本面強悍利好台積電(2330)與先進製程供應鏈",
+      "ref": "N8",
+      "title": "台積電選定德州投資226億美元建廠",
+      "point": "TSMC海外擴廠產能資本支出確定，利多傳導至廠務與設備廠漢唐(2404)、帆宣(6196)。",
       "tag": "利多",
-      "url": "http://www.intellinews.com/taiwans-tsmc-reaches-record-74-global-foundry-market-share/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 09:06"
-    },
-    {
-      "ref": "N6",
-      "title": "Nvidia股價評估與估值探討",
-      "point": "機構對NVDA估值分歧加劇，導致資金對台股AI硬體鏈短線態度偏向謹慎觀察",
-      "tag": "中性",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHp5eWtwMlRna2h3ZDI3MHVXRWUycFJaN2M4c0VBOVVUNmVBZU9YdG1lWTBUaHdoVGpwT0UwckpWNllCT25oQmxjV29LamhNbEV1ZFhsSExVODg5d1lLUTNTNjdOaWVWUFVXNDl2b0RjVGN3bjdRSnRTZVdsbFprNXUwZUxTSXIyRVVRbXUxYzFONFY1WkJXSlVVMnpIb2VESmxrTFRkU3pkeFVmVXp5Q0E0REw1dw?oc=5",
-      "source": "The Motley Fool",
-      "pub_date": "2026-12-15 09:00"
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd0s4dVh1VXlpbXFKc0ljMmd3aDZXemVYOUFodHVLaVdDVVl3VmVoY21pQ1IzdnFTOTRHN29WbnFwekFia3JaZjd2ZXlac0Mzdk9LMmNnV3lHcWhGLTMyalJJNThCY1dRZlgtNTB3T0tBbWNaN0l1eWg4Zk5sMmE0anYyc3pMdzZWaG56LUxOYVBWYnphMGxIeWx4OUEzdU5NMjBLTEJfQmtKTVNKVlE?oc=5",
+      "source": "Bloomberg",
+      "pub_date": "2026-12-16 08:07"
     },
     {
       "ref": "N10",
-      "title": "Chamath警告AI資料中心面臨資金牆壁",
-      "point": "資本支出疑慮引發美股科技股賣壓，影響台股CoWoS設備與伺服器模組評價",
-      "tag": "利空",
-      "url": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 08:07"
+      "title": "博通投資光子技術初創公司",
+      "point": "AVGO加碼矽光子布局，長期利多傳導至CPO概念股聯亞(3081)、華星光(4979)。",
+      "tag": "利多",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT1pVMHNmajVRQ05oTzFjWEV0aDRGOERpUFhVaXRfdko5eDhXQmlVZmpwcy01SGMxdThfT3lHNURsdHN2Z2FVUm5GOGN1R29oOTNQRjc2c0FlWHpoOUhESkxheTdHeFNjdnpmVG1UWHNCR09iVTRLT211UjF0c0ZmWnpnZ0xZUm9jYTZBdHZFTQ?oc=5",
+      "source": "The Information",
+      "pub_date": "2026-12-16 07:58"
     },
     {
-      "ref": "N12",
-      "title": "美光CEO談AI自我改善需求",
-      "point": "記憶體長期需求仍由AI帶動，然短期價格壓抑致台股記憶體模組與製造廠面臨拉回",
+      "ref": "N3",
+      "title": "加州警方找回價值2億美元被盜輝達晶片",
+      "point": "晶片失竊案破獲消弭供應鏈黑市疑慮，對AI供應鏈影響中性。",
       "tag": "中性",
-      "url": "https://www.tikr.com/blog/ai-is-at-the-cusp-of-recursive-self-improvement-says-microns-ceo-he-needs-that-to-keep-demand-running-hot?ref=yahoofinance&tlnk=yf-261214-3x3p6v9j&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 08:06"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWZHOUpmRXpBcGVQZWxHMFYwXzk3azF0N0x2WVdfT1dTWjVBT0kwakJwS1BySlg2UDVqVWM0VDB4bWZkMUdGS2dKTVdRdTM3cTFQSjh1Uzg1QktIU0gtaDJzZzRGMm56b3pmNzVxYXg5d0VoY2U3UUo5bGstZ0FaQzBDLWVJaV9HQ2FEdldvSmJ5dWZ1VHN0cG50MU4xVzRpV213N3R3?oc=5",
+      "source": "ABC7 Los Angeles",
+      "pub_date": "2026-12-16 08:34"
     },
     {
-      "ref": "Q10",
-      "title": "應用材料",
-      "point": "AMAT大跌4.07%收297.27美元，直接加重台股半導體設備族群（弘塑3131、辛耘3583）賣壓",
-      "tag": "利空",
-      "url": "https://finance.yahoo.com/quote/AMAT",
+      "ref": "Q4",
+      "title": "超微上漲 1.78%",
+      "point": "AMD逆勢撐盤，有利台股ASIC與板卡廠商世芯-KY(3661)、健策(3653)。",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/quote/AMD",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-15 05:00"
+      "pub_date": "2026-12-16 05:00"
+    },
+    {
+      "ref": "Q5",
+      "title": "博通微幅上漲 0.53%",
+      "point": "AVGO抗跌有利於台股網通及網通晶片封裝供應鏈立積(4968)、智邦(2345)。",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/quote/AVGO",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-16 05:00"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-15 09:27:49"
+  "us_top10_updated_at": "2026-12-16 09:03:35"
 }

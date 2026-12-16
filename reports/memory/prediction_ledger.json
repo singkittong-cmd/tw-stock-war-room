@@ -42669,7 +42669,41 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "預計下一交易日台股開低震盪，下尋36,200元支撐，反彈壓力看37,000元區間。"
+    },
+    {
+      "key": "maga|TAIEX|premarket|2026-12-16 09:03:35",
+      "member": "maga",
+      "member_name": "川大帝MAGA",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-16 09:03:35",
+      "target_date": "2026-12-16",
+      "price_at": 37028.171875,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "費半 -0.52%、TSM 溢價 5.1%"
+    },
+    {
+      "key": "chairman|TAIEX|premarket|2026-12-16 09:03:35",
+      "member": "chairman",
+      "member_name": "巴董事長",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-16 09:03:35",
+      "target_date": "2026-12-16",
+      "price_at": 37028.171875,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": null
     }
   ],
-  "updated_at": "2026-12-15 09:27:49"
+  "updated_at": "2026-12-16 09:03:35"
 }
