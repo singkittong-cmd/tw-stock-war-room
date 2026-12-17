@@ -1,119 +1,118 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-16 18:19:02",
-  "sox_chg_pct": -0.52,
-  "tsm_adr_chg_pct": -1.79,
-  "tsm_premium_pct": 3.96,
+  "generated_at": "2026-12-17 11:34:01",
+  "sox_chg_pct": 5.99,
+  "tsm_adr_chg_pct": 5.04,
+  "tsm_premium_pct": 6.0,
   "us_key_drivers": [
-    "NVDA受監管與雜音利空重創3.56%，機構部位在極端樂觀後進行風險避險處置，壓制短期科技股估值。",
-    "AMD與美光逆勢撐盤，顯示機構資金未完全撤出半導體，而是在次產業間進行防守型轉移。",
-    "TSM ADR溢價率縮減至3.96%，過度擁擠的台積電多頭預期差獲得修正，短線回歸區間震盪。"
+    "費半指數與台積電 ADR 大幅反彈，帶動市場從恐慌情緒快速修正為對 AI 與半導體的強烈補漲預期。",
+    "美光與威騰電子受蘋果合作案及財報前瞻激勵強彈，記憶體與儲存設備次產業機構部位顯著回補。",
+    "科技巨頭持續確認 CapEx 與 AI 政策對齊，強化伺服器、散熱與電源等硬體供應鏈的不對稱風報比。"
   ],
-  "tw_index_forecast": "台股下一交易日預計開低後測試 34,800 元低點支撐，上方壓力看 37,200 元，整體維持空頭降維整理。",
-  "opening_strategy": "減碼高乖離與弱勢設備股，嚴守停損，保留可用現金，未見轉折紅K前不進行盲目摸底。",
+  "tw_index_forecast": "台股下一交易日預計開高走高，關鍵點位看防守 37,500 點，上方目標衝刺月線 39,060 點。",
+  "opening_strategy": "依修正原則，昨日觀望錯過強彈後，今開盤若跳空開高，首筆買進量減半，待開盤 15 分鐘站穩加權均線後再行加碼可用現金。",
   "holdings_alert": [],
   "top_sector_picks": {
     "favor": [
-      "矽智財與ASIC：AMD逆勢上漲且強勢股資金進駐",
-      "記憶體模組：美光抗跌與利多消息推升抗跌屬性"
+      "記憶體模組：美光與威騰強彈激勵，法人資金加速回流",
+      "ASIC與矽智財：美股晶片股全數大漲，次產業強者恆強"
     ],
     "avoid": [
-      "CoWoS半導體設備：應材重挫且台股族群盤面疲弱",
-      "CPO光通訊：輝達回檔與短線籌碼鬆動衝擊估值"
+      "弱勢設備廠：技術面跌破月線且籌碼仍受散戶承接，暫不買進"
     ]
   },
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費城半導體指數修正",
-      "point": "SOX收8,840.19跌0.52%，半導體族群短期持續壓抑台股電子大盤表現。",
-      "tag": "利空",
+      "title": "費城半導體指數大漲 5.99%",
+      "point": "費半大幅強彈帶動整體半導體族群情緒向上，利好台股半導體與權值股族群",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 06:15"
+      "pub_date": "2026-12-17 06:15"
     },
     {
       "ref": "Q2",
-      "title": "台積電ADR溢價收窄",
-      "point": "TSM ADR收317.41跌1.79%，溢價收窄至+3.96%，對台股2330台積電形成開盤貼壓。",
-      "tag": "利空",
+      "title": "台積電 ADR 漲 5.04% 溢價 6.00%",
+      "point": "ADR 溢價擴大至 6.00%，直接對台股台積電(2330)形成強烈向上開高補漲拉升力道",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 05:00"
+      "pub_date": "2026-12-17 05:00"
     },
     {
       "ref": "Q3",
-      "title": "輝達股價回檔",
-      "point": "NVDA重挫3.56%收119.22，直接打擊台股AI伺服器與CPO封裝供應鏈。",
-      "tag": "利空",
+      "title": "輝達收 123.28 漲 3.41%",
+      "point": "AI 龍頭止跌回升，有助於修復台股 AI 伺服器代工及相關零組件供應鏈估值",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 05:00"
+      "pub_date": "2026-12-17 05:00"
     },
     {
       "ref": "Q7",
-      "title": "美光逆勢收紅",
-      "point": "MU上漲0.49%收743.26，記憶體報價支撐台股3260威剛、2408南亞科抗跌。",
+      "title": "美光上揚 7.87%",
+      "point": "記憶體大廠強勢上漲，全面刺激台股記憶體模組與製造相關代號開高拉升",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 05:00"
+      "pub_date": "2026-12-17 05:00"
     },
     {
       "ref": "Q11",
-      "title": "Vertiv走弱",
-      "point": "VRT下跌1.38%收168.22，散熱與電氣設備拉回拖累台股3017奇鋐、3324雙鴻表現。",
-      "tag": "利空",
+      "title": "Vertiv 飆漲 7.67%",
+      "point": "散熱與電力基礎設施強勁帶動台股散熱模組與機櫃電源次產業營運預期",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 05:00"
-    },
-    {
-      "ref": "N9",
-      "title": "輝達贏得歐盟法院訴訟支持",
-      "point": "歐盟法院做出有利背書，緩減收購監管疑慮，有助於台股AI次產業中長期敘事修復。",
-      "tag": "利多",
-      "url": "https://finance.yahoo.com/technology/articles/nvidia-gets-favorable-backing-eu-094815759.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 17:48"
-    },
-    {
-      "ref": "N5",
-      "title": "美光獲得利多消息注視",
-      "point": "記憶體產業基本面與利多消息顯現，利於台股DRAM/NAND模組廠資金回流。",
-      "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcndiTVRDN3pWQnZIVlV6VlNVcC1rNDg1ckRpQUU5Q1luamJzWVlYblVLYVl3eXp3eVZqOVBwbklCZGowV1dTYnZFclVjTHZ2c3Jwbm5DWDgzZmt5OVRneGJqUTRoSjZFcjY5a2dPLW1OeVA5OHNqcG1hRzV1dnFzd3p6dUhSd3NkOWNsRm5OdWFrYlppMHZsQjVnd242cmdEdzZad0E2M3VtbWtPZFVJbzFzQXZBVGdBbzFENjl2VnFtVkZRbnNpNFZYTjg5RmlPZVdMSmdvWUVaTm5XRVZJRi1IUnFPSEx6dl85bElVbw?oc=5",
-      "source": "The Motley Fool",
-      "pub_date": "2026-12-16 18:00"
+      "pub_date": "2026-12-17 05:00"
     },
     {
       "ref": "N10",
-      "title": "期貨反彈與AI板塊止跌嘗試",
-      "point": "美股期貨展現止跌回升意圖，有利台股開盤減緩恐慌性拋售賣壓。",
+      "title": "Micron Stock Jumps 8% on Apple Deal",
+      "point": "美光受蘋果合作訂單挹注暴漲，直接激勵台股記憶體供應鏈股價強勢上攻",
       "tag": "利多",
-      "url": "https://finance.yahoo.com/markets/articles/futures-climb-amid-ai-stock-093829905.html?.tsrc=rss",
+      "url": "https://beincrypto.com/micron-earnings-rally-or-sink-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 17:38"
+      "pub_date": "2026-12-17 10:11"
+    },
+    {
+      "ref": "N2",
+      "title": "Dow Jones Futures Rise With Micron Earnings",
+      "point": "市場聚焦美光財報效應與盤後指引，為台股記憶體與電子權值股提供法人生意願",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-17 11:09"
+    },
+    {
+      "ref": "N6",
+      "title": "Amazon, Microsoft Join Google, Meta In Trump AI Safety Pact",
+      "point": "美科技巨頭力挺 AI 政策宣示 CapEx 浪潮持續，支撐台股 ASIC 與高階伺服器拉貨",
+      "tag": "利多",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-17 10:22"
     },
     {
       "ref": "Q4",
-      "title": "超微逆勢走揚",
-      "point": "AMD逆勢上漲1.78%收415.79，帶動台股ASIC與伺服器板塊3661世芯-KY、3529力旺。",
+      "title": "超微大飆 9.30%",
+      "point": "AMD 強力反彈將帶動台股板卡及相關晶片代工組裝供應鏈短期動能",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/AMD",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 05:00"
+      "pub_date": "2026-12-17 05:00"
     },
     {
-      "ref": "Q10",
-      "title": "應材回檔挫低",
-      "point": "AMAT重挫2.40%收290.13，壓制台股CoWoS與半導體設備廠3131弘塑、6187萬潤走勢。",
-      "tag": "利空",
-      "url": "https://finance.yahoo.com/quote/AMAT",
+      "ref": "Q8",
+      "title": "威騰電子大漲 11.06%",
+      "point": "儲存設備群體爆發，大幅挹注台股控制晶片與快閃記憶體模組板塊多頭信心",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/quote/WDC",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-16 05:00"
+      "pub_date": "2026-12-17 05:00"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-16 18:19:02"
+  "us_top10_updated_at": "2026-12-17 11:34:01"
 }
