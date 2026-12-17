@@ -1,54 +1,29 @@
 {
   "thread_name": "SimRoomDaemon",
-  "pid": 253,
-  "host": "streamlit_cloud",
+  "pid": 2925,
+  "host": "github_actions",
   "autopilot_mode": "cloud_master",
-  "started_at": "2026-12-16 09:02:12",
-  "date": "2026-12-16",
-  "scans_today": 592,
-  "triggers_today": 10,
-  "meetings_today": 10,
-  "trades_today": 1,
-  "cooldowns": {
-    "2395": "2026-12-16 09:53:38",
-    "2317": "2026-12-16 09:53:38",
-    "1216": "2026-12-16 11:37:28"
-  },
-  "patrol_slot_done": 7,
-  "daily_close_settled_date": "2026-12-14",
-  "last_trigger": {
-    "at": "2026-12-16 11:37:28",
-    "items": [
-      {
-        "type": "STOP",
-        "stock_id": "1216",
-        "text": "現價 77.2 ≤ 停損 77.2",
-        "label": "🚨 觸及停損價"
-      }
-    ]
-  },
-  "last_meeting": {
-    "at": "2026-12-16 11:37:28",
-    "trigger": "🚨 觸及停損價 1216",
-    "executed": 1,
-    "rejected": 0,
-    "engine": "gemini",
-    "total_equity": 949554,
-    "errors": [
-      "零股報價：零股 MIS 暫停使用（連線失敗冷卻中）：ReadTimeout: HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=2.5)"
-    ],
-    "elapsed_sec": 38.3
-  },
+  "started_at": "2026-12-17 14:34:04",
+  "date": "2026-12-17",
+  "scans_today": 0,
+  "triggers_today": 0,
+  "meetings_today": 0,
+  "trades_today": 0,
+  "cooldowns": {},
+  "patrol_slot_done": null,
+  "daily_close_settled_date": "2026-12-17",
+  "last_trigger": null,
+  "last_meeting": null,
   "last_settlement": {
-    "date": "2026-12-14",
-    "at": "2026-12-14 19:00:52",
+    "date": "2026-12-17",
+    "at": "2026-12-17 14:34:04",
     "late": true,
-    "total_equity": 953627,
-    "return_pct": -4.64,
+    "total_equity": 949554,
+    "return_pct": -5.04,
     "errors": [],
     "learning": {
       "closed_now": 0,
-      "open": 0,
+      "open": 50,
       "lessons": 500
     }
   },
@@ -67,19 +42,10 @@
     "detail": "a1cd661"
   },
   "last_error": null,
-  "last_heartbeat": "2026-12-16 11:38:06",
-  "phase": "TRADING",
-  "status": "⚡ TRADING (盤中背景自動盯盤中，每 15 秒更新報價並檢查進出場，一路跑到 13:30 收盤)",
+  "last_heartbeat": "2026-12-17 14:34:09",
+  "phase": "STANDBY",
+  "status": "STANDBY_AFTER_HOURS (背景守護待命中，將於下個交易日 09:00:00 自動啟動盤中盯盤至 13:30 收盤)",
   "auto_trade_enabled": true,
   "provider": "gemini",
-  "next_open": "2026-12-17 09:00:00",
-  "prefetch_done": "streamlit_cloud|2026-12-16",
-  "last_tick_at": "2026-12-16 11:37:28",
-  "last_tick_elapsed_sec": 0.44,
-  "last_scan_errors": [
-    "零股報價：零股 MIS 暫停使用（連線失敗冷卻中）：ReadTimeout: HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=2.5)"
-  ],
-  "total_equity": 950587,
-  "holdings_count": 1,
-  "quote_delay": null
+  "next_open": "2026-12-18 09:00:00"
 }
