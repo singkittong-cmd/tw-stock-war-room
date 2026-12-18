@@ -1318,5 +1318,29 @@
     "target_price": 125.9,
     "team_discussion": "籌碼王與K線技術人一致看好轉折，新聞達人確認記憶體題材催化。",
     "buffett_verdict": "投信連買鎖碼且技術面出現晨星轉折，RR值4.89極佳。現價109.5未達3%追高限制，符合單檔20%上限與最低建倉要求。雖外資有隔日沖嫌疑，但投信大買足以抵銷風險。｜停損 101.5｜目標 125.9｜風報比 2.05"
+  },
+  {
+    "trade_id": "T0056",
+    "timestamp": "2026-12-18 11:57:57",
+    "stock_id": "2344",
+    "name": "華邦電",
+    "action": "ADD",
+    "price": 104.5,
+    "shares": 100,
+    "gross_amount": 10450,
+    "board_shares": 0,
+    "board_price": null,
+    "odd_shares": 100,
+    "odd_price": 104.5,
+    "odd_price_source": "【海外零股估算價】現價+1檔",
+    "price_note": "【零股價 $104.5（【海外零股估算價】現價+1檔）】×100 股",
+    "fee_and_tax": 20,
+    "net_amount": -10470,
+    "realized_pnl": 0,
+    "cash_after": 754878,
+    "stop_loss": 101.5,
+    "target_price": 119.6,
+    "team_discussion": "籌碼王看好投信鎖碼，K線技術人認同晨星轉折，新聞達人提醒注意隔日沖干擾。",
+    "buffett_verdict": "符合 RR>3 鐵律，投信連買鎖碼且技術面出現晨星轉折。今日逆勢下跌提供絕佳加碼點，且未觸及硬性停損。利用美股費半大漲背景，博取記憶體族群落後補漲之不對稱機會。｜停損 101.5｜目標 119.6｜風報比 6.24"
   }
 ]
