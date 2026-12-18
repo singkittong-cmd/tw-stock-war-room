@@ -1,29 +1,29 @@
 # 🌅 今日台股盤前總結與當日走勢預判（2026-12-18）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-昨日預判大盤看多方向正確，後續嚴格依趨勢方向判斷，在乖離未收斂前不因空頭結構預設立場猜頂
+昨日預判修正後維持多方趨勢觀察，今日跳空高開後應嚴格守住38,400元支撐，不再以區間盤整視之。
 
 ## 🦅 美股收盤後 TOP 10
-1. `[2026-12-17 06:15]` **費城半導體指數強彈5.99%**（利多）— SOX大漲近6%帶動全球半導體估值修復，利多台股半導體與權值類股 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
-2. `[2026-12-17 05:00]` **台積電ADR上漲5.04%維持5.8%溢價**（利多）— TSM換算現股2211.31元且溢價+5.80%，帶動台積電(2330)開盤補漲動能 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
-3. `[2026-12-17 05:00]` **輝達收漲3.41%至123.28美元**（利多）— AI龍頭止穩反彈，利多台股AI伺服器供應鏈如廣達(2382)與緯創(3231) [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
-4. `[2026-12-17 05:00]` **美光大漲7.87%收801.79美元**（利多）— 存儲大廠強勁拉升，直接激勵台股記憶體族群南亞科(2408)與華邦電(2344) [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
-5. `[2026-12-17 05:00]` **Vertiv大漲7.67%至181.13美元**（利多）— 散熱與電力基礎設施股價創高，利多台股散熱次產業奇鋐(3017)與雙鴻(3324) [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
-6. `[2026-12-17 05:00]` **超微大漲9.30%收454.45美元**（利多）— 晶片巨頭強彈帶動先進封裝需求，傳導至台股CoWoS相關設備廠辛耘(3583) [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
-7. `[2026-12-17 13:45]` **Anthropic洽購170億美元輝達晶片**（利多）— AI大模型算力CapEx擴張超預期，直接利多台股晶圓代工與組裝代工廠 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/anthropic-talks-buy-17-bln-054520701.html?.tsrc=rss)
-8. `[2026-12-17 13:34]` **台積電宣布在德州興建先進晶圓廠計畫**（利多）— 海外產能擴張推動資本支出，利多台股廠務及半導體設備耗材次產業 [🔗 來源：TSMC](https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5)
-9. `[2026-12-17 13:20]` **麥克貝瑞轉向做多輝達**（利多）— 知名機構大空頭翻多AI龍頭，大幅緩解市場空方情緒與機構部位避險壓力 [🔗 來源：Yahoo Finance](https://www.fool.com/investing/2026/12/17/the-big-short-s-michael-burry-just-went-long-nvidia-should-you-buy-the-ai-stock-now/?.tsrc=rss)
-10. `[2026-12-17 12:55]` **摩根大通看好記憶體晶片12月行情**（利多）— 外資機構定調存儲產業下行已priced-in，利多台股記憶體與模組族群 [🔗 來源：Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-december-gains-jpmorgan-bull-bear-cases-memory-chips-2027/cNdcPQrRacS?.tsrc=rss)
+1. `[2026-12-18 06:15]` **費城半導體指數大漲8.65%**（利多）— 費半指數強彈突破萬點收復失地，帶動台股半導體權值股整體評價回升。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
+2. `[2026-12-18 05:00]` **台積電ADR上漲7.10%溢價達11.47%**（利多）— ADR換算現價高達2363.09元且溢價擴大至雙位數，直接對台積電(2330)形成強烈比價推升力道。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
+3. `[2026-12-18 05:00]` **輝達股價強彈11.75%**（利多）— AI晶片龍頭展現暴力反彈，提振台股AI伺服器代工廠(2382、2317)與相關零組件評價。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
+4. `[2026-12-18 05:00]` **美光強升7.24%收859.81美元**（利多）— 記憶體報價與需求修復預期持續，帶動台股記憶體族群(2408、3260)維持反彈強勢。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
+5. `[2026-12-18 05:00]` **Vertiv大漲5.08%收190.33美元**（利多）— 散熱與電力基礎設施股價創高動能不墜，利多傳導至台股水冷散熱(3017、3324)族群。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
+6. `[2026-12-18 10:31]` **華爾街買方罷工基本結束晶片股創兩日最大漲幅**（利多）— 機構資金回流晶片板塊，科技股賣壓竭盡，利多加權指數權值族群反攻月線。 [🔗 來源：Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/tom-lee-buyer-strike-largely-over-chip-stocks-rally-warns-playing-defense/cNddI8bRaPc?.tsrc=rss)
+7. `[2026-12-18 09:35]` **美光斥資250億美元建置美國HBM封裝廠**（利多）— HBM擴產需求強勁推升先進封裝資本支出，利多台股先進封裝與測試設備(3131、3583)。 [🔗 來源：SiliconANGLE](https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFA1Z1JZc0JtS2g2eDRfanhfNGYyZS1ZdDkxRlA4ZHA0V203UlVVa0tBbEhOejBrUEUtVFRZaUpkcHVsMk5hdXdQSUdjV1BTRU1JQS1iXy1FMlFNMWwxek1qb1hMWFctNWl5Nm1jOVlaS1FVQUZNaEV6c1R2RzlXWmdNTWVNMW5UZWpLbjFVTWY4ZHpzNmxnbGVxcVUzVFFuUHRNWHlBSQ?oc=5)
+8. `[2026-12-18 10:38]` **期指與那斯達克走揚美光盤後反應財報**（利多）— 美股期指延續多頭攻勢，科技股預期差轉向樂觀，有利台股電子權值股開盤氣勢。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss)
+9. `[2026-12-18 05:00]` **博通上漲7.87%收389.05美元**（利多）— 網通與ASIC晶片大廠走揚，直接激勵台股CPO光通訊與ASIC設計服務(3450、3661)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AVGO)
+10. `[2026-12-18 05:00]` **艾司摩爾上漲5.02%收1396.20美元**（利多）— 半導體微影設備巨頭領跑，有利台股半導體設備與廠務耗材(3680、5536)信心提振。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/ASML)
 
 ## 美股驅動因素
-- 美股SOX暴力反彈近6%與TSM ADR溢價擴大至5.80%，強烈引導機構資金回流晶圓代工權值股
-- Anthropic傳出170億美元晶片採購案證實雲端CapEx無衰退跡象，打破市場先前過度悲觀的預期差
-- 機構部位空頭回補力道湧現，Michael Burry做多輝達引發空方部位平倉潮，帶動半導體全板塊技術性修復
+- 美股科技股賣盤竭盡與機構空頭回補，SOX大漲逾8%扭轉短期弱勢預期，引發買盤追價。
+- TSM ADR溢價擴大至11.47%，外資機構部位被迫在現貨市場進行套利回補，推升權值中樞。
+- 美光斥資250億美元推進HBM先進封裝，驗證AI記憶體資本支出Guidance未減，打消市場衰退疑慮。
 
 ## 台股大盤預判
-加權指數下一交易日受美股大漲激勵跳空開高，挑戰月線MA20 38,849點壓力區，關鍵支撐看今日收盤價38,267點，關鍵壓力看39,000點整數關卡
+加權指數跳空高開挑戰月線38,850元壓力，支撐上移至38,400元，預期呈現開高後震盪補量格局。
 
 ## 開盤策略
-開盤跳空高開後不盲目追高，等待第一盤急拉後回測今日跳空缺口不破時，再以可用現金分批進場布局強勢次產業，停損設在跌破前一交易日紅K低點
+開盤不盲目追高，等待早盤急衝後乖離收斂，聚焦ADR溢價受惠之晶圓代工與強勢記憶體族群分批進場，未見轉折前不預設立場。
 
 > 由川大帝MAGA（gemini・gemini-flash-latest）依 Python 濃縮美股數據產生，出處連結與時間取自 Yahoo Finance／新聞原始資料，0 Claude Token。
