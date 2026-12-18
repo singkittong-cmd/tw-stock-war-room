@@ -1,16 +1,59 @@
 {
-  "updated_at": "2026-12-18 13:52:59",
-  "elapsed_sec": 0.64,
+  "updated_at": "2026-12-18 13:57:29",
+  "elapsed_sec": 0.75,
   "source_counts": {
     "重大頭條": 15,
     "台股盤面與產業": 20,
     "國際與美股": 10,
-    "Google 財經頭條": 62,
+    "Google 財經頭條": 59,
     "Google 台股／法說／半導體／外資": 100
   },
   "errors": [],
   "count": 45,
   "news": [
+    {
+      "title": "凱基證券金融科技展吸睛 打造「投資本能實驗室」智慧投資新體驗",
+      "summary": "",
+      "published_at": "2026-12-18 13:57",
+      "pub_date": "2026-12-18 13:57",
+      "epoch": 1797573433,
+      "source": "鉅亨網",
+      "category": "重大頭條",
+      "stocks": [],
+      "keywords": [
+        "凱基證券",
+        "趨勢分析",
+        "金融科技展"
+      ],
+      "url": "https://news.cnyes.com/news/id/6698015",
+      "link": "https://news.cnyes.com/news/id/6698015"
+    },
+    {
+      "title": "台股收盤／黑翻紅上漲170點！營建股旺 記憶體、載板族群重挫",
+      "summary": "",
+      "published_at": "2026-12-18 13:54",
+      "pub_date": "2026-12-18 13:54",
+      "epoch": 1797573240,
+      "source": "TVBS新聞",
+      "category": "Google 台股／法說／半導體／外資",
+      "stocks": [],
+      "keywords": [],
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DcktDemg5MGw3UkNSdm5lR0Z3bUxNQkRnLWV3QXRfV3RoeW4talc2aXJWOFk0aHVtN1o0dEE4OEUwVkZzYzZ0ZW0tRU5OTFk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DcktDemg5MGw3UkNSdm5lR0Z3bUxNQkRnLWV3QXRfV3RoeW4talc2aXJWOFk0aHVtN1o0dEE4OEUwVkZzYzZ0ZW0tRU5OTFk?oc=5"
+    },
+    {
+      "title": "美股四巫日 VS. 富時指數調整生效 台股收盤上漲170點爆量突破兆元",
+      "summary": "",
+      "published_at": "2026-12-18 13:51",
+      "pub_date": "2026-12-18 13:51",
+      "epoch": 1797573062,
+      "source": "udn",
+      "category": "Google 台股／法說／半導體／外資",
+      "stocks": [],
+      "keywords": [],
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwV3NtdF9CWlBEV191LWt3d0hHcDY5OHRwR3JEbzMwMXJLWVhFNTRYRXQxcmlrTmxWMVFyXzJ4VGFWUnlKOGdTaTZkTVpxTGxU0gFWQVVfeXFMTmYyQS1JaWgtRzVsd1RMa0YtNmxvQkoxS0JhUzByM2tJYkxTY2R5dU4wUkFRMnVfekNtVV95YW1Xa3MyM29Eb0ZyMnIyLTJlT3JDZE95RGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwV3NtdF9CWlBEV191LWt3d0hHcDY5OHRwR3JEbzMwMXJLWVhFNTRYRXQxcmlrTmxWMVFyXzJ4VGFWUnlKOGdTaTZkTVpxTGxU0gFWQVVfeXFMTmYyQS1JaWgtRzVsd1RMa0YtNmxvQkoxS0JhUzByM2tJYkxTY2R5dU4wUkFRMnVfekNtVV95YW1Xa3MyM29Eb0ZyMnIyLTJlT3JDZE95RGc?oc=5"
+    },
     {
       "title": "收盤速報／台股一度漲逾千點、收盤僅漲170點 美股夜盤轉跌，美光重挫7%",
       "summary": "",
@@ -136,6 +179,19 @@
       ],
       "url": "https://news.cnyes.com/news/id/6697578",
       "link": "https://news.cnyes.com/news/id/6697578"
+    },
+    {
+      "title": "美股強彈台股開高走低！終場收漲170點 台積電收2125元 | 股匯投資 | 財經",
+      "summary": "",
+      "published_at": "2026-12-18 13:39",
+      "pub_date": "2026-12-18 13:39",
+      "epoch": 1797572363,
+      "source": "NOWnews今日新聞",
+      "category": "Google 台股／法說／半導體／外資",
+      "stocks": [],
+      "keywords": [],
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDLTNGNVdUQkxiNi02UG1OZHlkQW5UYU1ZYXc5c0ZtUnVQbGlJZDRtQmFxZldZMktMbVFlMngyX2h1NkMyUnFwQmhJZEU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDLTNGNVdUQkxiNi02UG1OZHlkQW5UYU1ZYXc5c0ZtUnVQbGlJZDRtQmFxZldZMktMbVFlMngyX2h1NkMyUnFwQmhJZEU?oc=5"
     },
     {
       "title": "台股收漲170.15點 收38437.38點",
@@ -362,7 +418,7 @@
       "pub_date": "2026-12-18 12:50",
       "epoch": 1797569457,
       "source": "Yahoo股市",
-      "category": "Google 台股／法說／半導體／外資",
+      "category": "Google 財經頭條",
       "stocks": [],
       "keywords": [],
       "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNS05KelREbHRhZHJIc1RkNmI1WUxPTF82M3oyclZuSWNZNlJZam5pNExJM19LM0g4d2ZXVG9tYXBXQnpGR0I3eEVBaVhBMTFjMVVWUUNGX29CVGZFYjhxelRGQ254RldHbjVuSHlEN0NyNXRET0pqUW13cXBFMm9PNVNNR1FhdEt6V1d3c241TW9QNXVFY1lMa0hTWjdhVDJyYk15S05rY3NIajc2N0x4U2ZVNWEydFBUT2NTUkVmMWZ6R3BTcHo5VFV3Ry1Va1dxdDJBWGl1MzNPTktZRHdXNExiZG1kMWpiSFBZNy1ZNEd4UGNYVnVYM3pMUExXUjAzNFFJSlV5TkZudERqZllaR3hRX0hlZFhyYm5DWWJMSHdrcGtteEllOFMtNGljbTNScXdLWGVibGMwanM4S3ltNE00Y1hqaDNjUG5HUVNXUVlOejhWR0dkc0RzeWdUdGpHeUZPT3JFVGxnNlBRZ2lGa0NWcUxta0hucmdlcHpIVVE4UEhsM3B3OGlwQlk1OWt2YkhoRUs4a1pXWUJISFZYeVo1Q29CR2RKV0pkVHlxQlVjSWdleUZXMm9GTjJLa1J2Yk5xNWxKd0c0VDU4MWc?oc=5",
@@ -392,19 +448,6 @@
       ],
       "url": "https://news.cnyes.com/news/id/6697849",
       "link": "https://news.cnyes.com/news/id/6697849"
-    },
-    {
-      "title": "台股午盤／一度翻黑、又翻紅上漲149點 營建股噴、機器人概念股漲停",
-      "summary": "",
-      "published_at": "2026-12-18 12:46",
-      "pub_date": "2026-12-18 12:46",
-      "epoch": 1797569160,
-      "source": "TVBS新聞",
-      "category": "Google 台股／法說／半導體／外資",
-      "stocks": [],
-      "keywords": [],
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DcktDemg5MGw3UkNSdm5lR0Z3bUxNQkRnLWV3QXRfV3RoeW4talc2aXJWOFk0aHVtN1o0dEE4OEUwVkZzYzZ0ZW0tRU5OTFk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DcktDemg5MGw3UkNSdm5lR0Z3bUxNQkRnLWV3QXRfV3RoeW4talc2aXJWOFk0aHVtN1o0dEE4OEUwVkZzYzZ0ZW0tRU5OTFk?oc=5"
     },
     {
       "title": "高價餐飲風向變了？高端燒肉品牌老乾杯曝1-2家店想轉型做定食店",
@@ -438,19 +481,6 @@
       "keywords": [],
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3VlY3WkhZbXJuUFBUcGVGOTFFaVJLc2laWkU2Y2lmTUh3dnBEeVhnYlgtMzhySm4wTzBkNGFYME1qUThza3Jyc3JROGlWVW_SAU5BVV95cUxPajJFWE13NVJYeHA1OV9jc25QRDN0Z0lMNzQwUWZTLXVYWVZ0Z1loeVBzZUYycjhycGFhQjRTcy04dmY3R2h2aDJQSU5ZTlE?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3VlY3WkhZbXJuUFBUcGVGOTFFaVJLc2laWkU2Y2lmTUh3dnBEeVhnYlgtMzhySm4wTzBkNGFYME1qUThza3Jyc3JROGlWVW_SAU5BVV95cUxPajJFWE13NVJYeHA1OV9jc25QRDN0Z0lMNzQwUWZTLXVYWVZ0Z1loeVBzZUYycjhycGFhQjRTcy04dmY3R2h2aDJQSU5ZTlE?oc=5"
-    },
-    {
-      "title": "《日股早盤》AI/半導體領軍 日經漲586點；商社揚",
-      "summary": "",
-      "published_at": "2026-12-18 12:34",
-      "pub_date": "2026-12-18 12:34",
-      "epoch": 1797568455,
-      "source": "台視全球資訊網",
-      "category": "Google 台股／法說／半導體／外資",
-      "stocks": [],
-      "keywords": [],
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEdEdjVXVXRaakNaRGlvOXBwd3R3WXdIQm1QZDRhc19FLWxSU1hYSE9hQ21ObGJwMzZ6WjZ4X1JCNGhpN0FOMzcwS2xTTlMtSnJDeVBFcGJjNWlTYTMxajZURU5WemlzZjUtek1ydGVpVXJ3UEx2Tnp2RnpjZnp1MlE2RWlJNDMyRDlJS19Nc3Z4S2wtVVowcV9ibFA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEdEdjVXVXRaakNaRGlvOXBwd3R3WXdIQm1QZDRhc19FLWxSU1hYSE9hQ21ObGJwMzZ6WjZ4X1JCNGhpN0FOMzcwS2xTTlMtSnJDeVBFcGJjNWlTYTMxajZURU5WemlzZjUtek1ydGVpVXJ3UEx2Tnp2RnpjZnp1MlE2RWlJNDMyRDlJS19Nc3Z4S2wtVVowcV9ibFA?oc=5"
     },
     {
       "title": "看好台股狂抄底 1300萬全押「帳戶慘綠30%」！他崩潰：沒遵守紀律",
@@ -548,8 +578,21 @@
       "category": "Google 台股／法說／半導體／外資",
       "stocks": [],
       "keywords": [],
-      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNUG1ZcE9YcjcxTXhvc292T3RWWW9OZGFDSVZBUW1UMnNHZEZZcFAzZHlJb21YRmhuM3BTMU9NTFgycEJBd2hFazNnZXFsOEFtb3BTM2FxVFpMakRFc1ZrbEg4SFM4cFJCVEl3Q1hpaXh5U2YwOUdOYlRMV2RwblFjQnU5TGU0X01yQndFM0VLZEVIcGdPUVdvRW5IM3lHTm9ER09HXzhKbC1OV3lFamFmbmNFZE5tVk9ab0RhVktrUEZjWUVPVGxJRFhCZnVfSmRRTnl4RExSSDVJNEVmRi0zZ201SC1FdnVUVkNPdlB4WUM2cVZhWC01NGp1cExvOTdEOTctYW9oQ3ZqTFhwRnRXS0xjaUJSZW1ad2hMRkUzY0dkTlVma1FoN0wteHpjSndRajk5MTUtNXIxVWRjUDF5cmNxa1AwcTFob0lxTTZ5MXk4VE5Wc050WEpTb2lvaUlvQ21JYnJxcmhUcTI2cDNTblMzZENQUmQ5elBJX3FTMm9aajJaMlRaYWhMN2VXQjd2dTRjU044bHNFbzNuNHZJSHlwNHhRN2tteFhZeXVSMFlYbHRCUkpxRXpwQVVWVEt6MS1F?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNUG1ZcE9YcjcxTXhvc292T3RWWW9OZGFDSVZBUW1UMnNHZEZZcFAzZHlJb21YRmhuM3BTMU9NTFgycEJBd2hFazNnZXFsOEFtb3BTM2FxVFpMakRFc1ZrbEg4SFM4cFJCVEl3Q1hpaXh5U2YwOUdOYlRMV2RwblFjQnU5TGU0X01yQndFM0VLZEVIcGdPUVdvRW5IM3lHTm9ER09HXzhKbC1OV3lFamFmbmNFZE5tVk9ab0RhVktrUEZjWUVPVGxJRFhCZnVfSmRRTnl4RExSSDVJNEVmRi0zZ201SC1FdnVUVkNPdlB4WUM2cVZhWC01NGp1cExvOTdEOTctYW9oQ3ZqTFhwRnRXS0xjaUJSZW1ad2hMRkUzY0dkTlVma1FoN0wteHpjSndRajk5MTUtNXIxVWRjUDF5cmNxa1AwcTFob0lxTTZ5MXk4VE5Wc050WEpTb2lvaUlvQ21JYnJxcmhUcTI2cDNTblMzZENQUmQ5elBJX3FTMm9aajJaMlRaYWhMN2VXQjd2dTRjU044bHNFbzNuNHZJSHlwNHhRN2tteFhZeXVSMFlYbHRCUkpxRXpwQVVWVEt6MS1F?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxOSFd2R3BIWElwZUNmSEZqVmsteUlYcVFhWUxUZFUyejhpUUFUN2FZN1lXbnhhZmJ3aks4aFlJWmVxeW9sYUNVTzVfQnVILTdROEhwQVJUcUd1VGhPdS0tajBmMDFTSGZCYnFodFRiMFFfOFBTZV9kcVA5YXpWZXdkUUI0RnVpcWtGZHlrUUhFVDBzLUtCOWxYZHJkQ2J5dnBUVm81T3hxa1BfSW56OUJzdmFkdlNScDNQalVzajVkZlFaVm1XMFNhYWQ4NU1Vdk93YWdyQjhRNEpHT19PZ3lEbGs1ci12M0pkQ1VqdU44b0Rkajl3eVBQcTZBN3B1TVZHZ01TdEhaUURjX3hnUnFjU1JyaWlmTm55eGloOEY5MjBIbndmMEc5dmdseTVvUWk4d21lRFlrUk9YLW9QSU9GNU9Id3lnR0F6LUxFWnZ6RTlWOV94Q3JjaXdqVm51ZFFOSlN1VGo0X2JjbUR2UjhGX2JraUdEUS1uMTEtUXV6TWpUUEdISXpxRjc5LU9xdHhWWHkzQ1BTNWo5d2ViQzJ4Qm1RcTlhTEJWeUJYLUpzMFV4VG4tVUlQOW5vOHBVNjE3eG5ueA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxOSFd2R3BIWElwZUNmSEZqVmsteUlYcVFhWUxUZFUyejhpUUFUN2FZN1lXbnhhZmJ3aks4aFlJWmVxeW9sYUNVTzVfQnVILTdROEhwQVJUcUd1VGhPdS0tajBmMDFTSGZCYnFodFRiMFFfOFBTZV9kcVA5YXpWZXdkUUI0RnVpcWtGZHlrUUhFVDBzLUtCOWxYZHJkQ2J5dnBUVm81T3hxa1BfSW56OUJzdmFkdlNScDNQalVzajVkZlFaVm1XMFNhYWQ4NU1Vdk93YWdyQjhRNEpHT19PZ3lEbGs1ci12M0pkQ1VqdU44b0Rkajl3eVBQcTZBN3B1TVZHZ01TdEhaUURjX3hnUnFjU1JyaWlmTm55eGloOEY5MjBIbndmMEc5dmdseTVvUWk4d21lRFlrUk9YLW9QSU9GNU9Id3lnR0F6LUxFWnZ6RTlWOV94Q3JjaXdqVm51ZFFOSlN1VGo0X2JjbUR2UjhGX2JraUdEUS1uMTEtUXV6TWpUUEdISXpxRjc5LU9xdHhWWHkzQ1BTNWo5d2ViQzJ4Qm1RcTlhTEJWeUJYLUpzMFV4VG4tVUlQOW5vOHBVNjE3eG5ueA?oc=5"
+    },
+    {
+      "title": "第2戶房貸成數解禁別急著換屋！房仲揭「先買後賣」3大資金風險",
+      "summary": "",
+      "published_at": "2026-12-18 12:10",
+      "pub_date": "2026-12-18 12:10",
+      "epoch": 1797567049,
+      "source": "Yahoo股市",
+      "category": "Google 財經頭條",
+      "stocks": [],
+      "keywords": [],
+      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOalBqb2huczFjdDJwaEJPMFQwMVNyeERSVjVaeTRTa25jVzZSZUNPbzBESy05cnVFdHA3U3V0bFVIMk5WUzR2cmFsdzJIMjRpcmo2WVhRMmQzNXVESFhWYzNLUWU2TmZTS2ZXcTlBVEx6ak5kazhpSDF5SFR2X05wRWFkNmpoME1DWGlIUkx1cEk0ZHlYRTRra1c0ZzU2aG5yMVdKeGp5TTJfeTQyTVFxRmlud3FTVExNSzROWFBwQkk1c2gzNmprQ2VuSDQzYkc4SDRCdnJTNmMwNGkxWkNiVi1fY1IxS0lYYXkwUVNYMlFRSHI0SUdOQlIwcHRHUFY0MVlKT3NCdmJsUTBrWlc1SjJROEdBWnpseGY3VmFXWWJqZ01UWU1XbmdhckhxMEs3LXZrUHlobkpGQjViQUZ0ak9tanR3RkpkNElmUE5HSDRHY3h5bEtMWUF6MlhNclR2RlJjZUItV2xtRFNOVWxCeUlJU1Q4UlAtYk5vUkhuOWVDbjBDeXlvVlJXYlVBZV82SXVleGxjRUpPT3puWVhXUGlfQ1dvdzkzU21SMGFB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOalBqb2huczFjdDJwaEJPMFQwMVNyeERSVjVaeTRTa25jVzZSZUNPbzBESy05cnVFdHA3U3V0bFVIMk5WUzR2cmFsdzJIMjRpcmo2WVhRMmQzNXVESFhWYzNLUWU2TmZTS2ZXcTlBVEx6ak5kazhpSDF5SFR2X05wRWFkNmpoME1DWGlIUkx1cEk0ZHlYRTRra1c0ZzU2aG5yMVdKeGp5TTJfeTQyTVFxRmlud3FTVExNSzROWFBwQkk1c2gzNmprQ2VuSDQzYkc4SDRCdnJTNmMwNGkxWkNiVi1fY1IxS0lYYXkwUVNYMlFRSHI0SUdOQlIwcHRHUFY0MVlKT3NCdmJsUTBrWlc1SjJROEdBWnpseGY3VmFXWWJqZ01UWU1XbmdhckhxMEs3LXZrUHlobkpGQjViQUZ0ak9tanR3RkpkNElmUE5HSDRHY3h5bEtMWUF6MlhNclR2RlJjZUItV2xtRFNOVWxCeUlJU1Q4UlAtYk5vUkhuOWVDbjBDeXlvVlJXYlVBZV82SXVleGxjRUpPT3puWVhXUGlfQ1dvdzkzU21SMGFB?oc=5"
     },
     {
       "title": "台股大暴走！記憶體領殺 指數高點急殺近1300點翻黑 | 自由電子報",
@@ -571,7 +614,7 @@
       "pub_date": "2026-12-18 12:08",
       "epoch": 1797566880,
       "source": "自由財經",
-      "category": "Google 台股／法說／半導體／外資",
+      "category": "Google 財經頭條",
       "stocks": [],
       "keywords": [],
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxTUNNZ216eHd2ZVZFNk5tZzJLUkVRX2lYSE9zVmhTcndLYWVHaElRU3FzRHl6WWpWdUxkc3BabmFGSTFlRHBsUXROZFZiTkhQaFdTcVJqdTh4X21EUWtn0gFkQVVfeXFMTkZXLVdDMWZNZUYyOW41SUNiN2x5TTNiSllnZmU3WGJjaVRpSU1mSUlBeFZzcXhtaGNLaExWQndhaWY3Z21POGdtVVZuU3hHVENqQWQ3QWZlbGNWT2RMX1RxWUR4Ug?oc=5",
@@ -662,50 +705,6 @@
       ],
       "url": "https://news.cnyes.com/news/id/6697902",
       "link": "https://news.cnyes.com/news/id/6697902"
-    },
-    {
-      "title": "祖克柏家庭再添新成員！迎來首個兒子Leo 名字與羅馬皇帝有關？",
-      "summary": "Meta執行長祖克柏宣布與華裔妻子普莉希拉迎來第4個孩子Leo，首次得子。&#10;Meta發言人證實新生兒為男孩；普莉希拉3次流產後，2015、2017、2023年已育3女。&#10;報導指此家庭新成員出現在Meta加碼AI基礎設施投入之際，外界關注品牌與治理敘事。",
-      "published_at": "2026-12-18 12:00",
-      "pub_date": "2026-12-18 12:00",
-      "epoch": 1797566404,
-      "source": "鉅亨網",
-      "category": "重大頭條",
-      "stocks": [],
-      "keywords": [
-        "meta",
-        "祖克柏",
-        "Leo",
-        "AI"
-      ],
-      "url": "https://news.cnyes.com/news/id/6697790",
-      "link": "https://news.cnyes.com/news/id/6697790"
-    },
-    {
-      "title": "鴻海子公司爆內鬼「走私輝達晶片」！謝金河揭台廠代價",
-      "summary": "",
-      "published_at": "2026-12-18 11:57",
-      "pub_date": "2026-12-18 11:57",
-      "epoch": 1797566279,
-      "source": "Yahoo股市",
-      "category": "Google 財經頭條",
-      "stocks": [],
-      "keywords": [],
-      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMW9pSVFwNmV5Wk5TUUtqV0xpdVFDeExlcjZLazFHa0lHMzljaU5LbEZPWnVmZHQtME4zd21JQ0N1SnRRM3A4VG5Td0JQUnV1dEZiZTJoRzVmUm9kRGJOdGx6RVNadE50eUpxdmw1TFljb1pLaUQwc1R2MklVSTl3VklIOWhDcWNKRFAtV2d5UWdFVzZXSERFUmJnWklaV0NQRGVkNXVxX25yQ2hOUTREcU9PelluRV9aamc0N2xKXzN2YUNyWG42blAxTGtIYmRZS1V5aFMwOVFqNVlQTVByUVpBdUxZSldWLVdGRkdpcXZlUnhCSlZ5R1dmdk5ubzdJdU9TeTFTVjNFMHpmZUM1RW1UMlF0OFozaE9sOVdsSHpoQ1FuQVVmZTk2T2JkQWZ4S1l2NjZBMEFZbmt3YmF0c2FZUjNuLXZ2SHVBSVQxMXRkdDl1a3NWZ0ZHbE9oQWJwT0ZqY3p3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNMW9pSVFwNmV5Wk5TUUtqV0xpdVFDeExlcjZLazFHa0lHMzljaU5LbEZPWnVmZHQtME4zd21JQ0N1SnRRM3A4VG5Td0JQUnV1dEZiZTJoRzVmUm9kRGJOdGx6RVNadE50eUpxdmw1TFljb1pLaUQwc1R2MklVSTl3VklIOWhDcWNKRFAtV2d5UWdFVzZXSERFUmJnWklaV0NQRGVkNXVxX25yQ2hOUTREcU9PelluRV9aamc0N2xKXzN2YUNyWG42blAxTGtIYmRZS1V5aFMwOVFqNVlQTVByUVpBdUxZSldWLVdGRkdpcXZlUnhCSlZ5R1dmdk5ubzdJdU9TeTFTVjNFMHpmZUM1RW1UMlF0OFozaE9sOVdsSHpoQ1FuQVVmZTk2T2JkQWZ4S1l2NjZBMEFZbmt3YmF0c2FZUjNuLXZ2SHVBSVQxMXRkdDl1a3NWZ0ZHbE9oQWJwT0ZqY3p3?oc=5"
-    },
-    {
-      "title": "中國股市：滬綜指早盤小幅收升，能源和半導體板塊走強",
-      "summary": "",
-      "published_at": "2026-12-18 11:57",
-      "pub_date": "2026-12-18 11:57",
-      "epoch": 1797566234,
-      "source": "TradingView",
-      "category": "Google 台股／法說／半導體／外資",
-      "stocks": [],
-      "keywords": [],
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qdkxEUkxBYU04aU9EVzR3YzdoSXZiMERab3RHQVBnLUluR2wwVTE5a1Z3WHljSTFlVVhPcS1CbDRwVVktd1JzQ1hpZjMzeGdkQmVFcEJFbS1udXhnQy1feGxUem1kV2QzQXp4ZkpFZ2Z2cE5RR3Rn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qdkxEUkxBYU04aU9EVzR3YzdoSXZiMERab3RHQVBnLUluR2wwVTE5a1Z3WHljSTFlVVhPcS1CbDRwVVktd1JzQ1hpZjMzeGdkQmVFcEJFbS1udXhnQy1feGxUem1kV2QzQXp4ZkpFZ2Z2cE5RR3Rn?oc=5"
     }
   ]
 }

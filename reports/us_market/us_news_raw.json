@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-18 13:52:59",
+  "updated_at": "2026-12-18 13:57:30",
   "errors": [],
   "count": 25,
   "news": [
+    {
+      "title": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-18 13:40",
+      "epoch": 1797572448,
+      "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-sp500-target-7500-santa-rally-nvda-crwv-bears-profit-ai-rout-s3-founder/cNddfpdRaPg?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
     {
       "title": "Is Nvidia Stock Worth Selling for a Tax Loss Before the Year Ends?",
       "source": "Yahoo Finance",
@@ -30,6 +40,14 @@
       "symbols": [
         "NVDA"
       ]
+    },
+    {
+      "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+      "source": "WSJ",
+      "pub_date": "2026-12-18 13:00",
+      "epoch": 1797570016,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEFtcDRjclVUY3g0SmowNTJVN2hfSzZzREVRdTBaVk5WU3ZaVE5idUhuMl9LeGN3QlJ4SVRkckpUb0FYTFdPZDB4UVdkeVZ1MzE3N0tKamIxRng2WDg5OXVvMFl6NFlLbHgyMFdnb0FyaXExLTZuTFdHYkJNSHNaR1pJR2V1b0Ezb3JYWWVscm9pcG5vMk5NUnM1dnBQQVltdHJZ?oc=5",
+      "symbols": []
     },
     {
       "title": "Chamath Palihapitiya Warns AI ‘Downward Spiral’ Risks Recession — But Nvidia’s Chip Demand Defies Dot-Com Fears",
@@ -140,6 +158,14 @@
       ]
     },
     {
+      "title": "Investigations deepen around Nvidia and Jensen Huang",
+      "source": "The Verge",
+      "pub_date": "2026-12-18 12:02",
+      "epoch": 1797566524,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "symbols": []
+    },
+    {
       "title": "If You'd Invested $1,000 in an S&P 500 ETF 10 Years Ago, You'd Have This Much Today",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-18 11:50",
@@ -215,36 +241,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-gets-032016301.html?.tsrc=rss",
       "symbols": [
         "AMD"
-      ]
-    },
-    {
-      "title": "Bill Ackman Just Called the Market Bottom. Time To Buy?",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-18 11:20",
-      "epoch": 1797564002,
-      "url": "https://www.fool.com/investing/2026/12/17/bill-ackman-just-called-the-market-bottom-time-to-buy/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "BlackBerry Sees New Growth Beyond Cars – CEO Says ‘Stay Tuned’ On Nvidia, Qualcomm-Led Opportunities",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-18 11:11",
-      "epoch": 1797563500,
-      "url": "https://stocktwits.com/news-articles/markets/equity/blackberry-qnx-ceo-nvidia-qualcomm-growth-industrial-automation/cNdd7AFRaP5?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Astera Labs (ALAB) Turns Heads as Xi-Trump Deal Fuels China Hopes",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-18 11:04",
-      "epoch": 1797563051,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/astera-labs-alab-turns-heads-030411796.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
       ]
     }
   ]

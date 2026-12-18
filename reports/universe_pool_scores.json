@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 13:55:47",
+  "generated_at": "2026-12-18 13:58:02",
   "source": "tools/universe_pool.py",
   "universe_size": 50,
   "scored": 50,
@@ -35,10 +35,10 @@
     "2002"
   ],
   "fetch": {
-    "elapsed_sec": 2.05,
+    "elapsed_sec": 0.02,
     "failed": []
   },
-  "elapsed_sec": 2.09,
+  "elapsed_sec": 0.05,
   "scores": [
     {
       "stock_id": "2330",
