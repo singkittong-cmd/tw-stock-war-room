@@ -46120,7 +46120,24 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "加權指數跳空高開挑戰月線38,850元壓力，支撐上移至38,400元，預期呈現開高後震盪補量格局。"
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-18 13:55:45",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-18 13:55:45",
+      "target_date": "2026-12-21",
+      "price_at": 38314.6015625,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "分歧震盪：台股盤中衝破3萬9後賣壓湧現，漲幅大幅收斂，顯示高檔追價意願不足且面臨均線壓力。"
     }
   ],
-  "updated_at": "2026-12-18 10:50:22"
+  "updated_at": "2026-12-18 13:55:45"
 }

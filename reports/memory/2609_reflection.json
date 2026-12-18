@@ -1,7 +1,7 @@
 {
   "stock_id": "2609",
   "name": "陽明",
-  "generated_at": "2026-12-18 10:47:32",
+  "generated_at": "2026-12-18 13:53:01",
   "latest_bar_date": "2026-12-18",
   "hits": 3,
   "gaps": 0,
@@ -28,18 +28,18 @@
         "dates": [
           "2026-12-18"
         ],
-        "close": 59.3,
+        "close": 59.4,
         "low": 58.5,
         "high": 59.5,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 1.02,
+      "return_pct": 1.19,
       "tags": [],
-      "gap_text": "12-17 14:34 預判中性（當時 58.7），今日盤中實際最低 58.5、現價 59.3（+1.02%）",
+      "gap_text": "12-17 14:34 預判中性（當時 58.7），今日實際最低 58.5、收 59.4（+1.19%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -63,20 +63,20 @@
         "dates": [
           "2026-12-18"
         ],
-        "close": 59.3,
+        "close": 59.4,
         "low": 58.5,
         "high": 59.5,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 1.02,
+      "return_pct": 1.19,
       "tags": [
         "支撐守住"
       ],
-      "gap_text": "12-17 14:00 預判守 56.4 元支撐偏多（當時 58.7），今日盤中實際最低 58.5、現價 59.3（+1.02%） -> 觸發【支撐守住】",
+      "gap_text": "12-17 14:00 預判守 56.4 元支撐偏多（當時 58.7），今日實際最低 58.5、收 59.4（+1.19%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -100,21 +100,21 @@
         "dates": [
           "2026-12-18"
         ],
-        "close": 59.3,
+        "close": 59.4,
         "low": 58.5,
         "high": 59.5,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 1.02,
+      "return_pct": 1.19,
       "tags": [
         "支撐守住",
         "觸及壓力回落"
       ],
-      "gap_text": "12-17 14:34 預判守 56.2 元支撐偏多（當時 58.7），今日盤中實際最低 58.5、現價 59.3（+1.02%） -> 觸發【支撐守住、觸及壓力回落】",
+      "gap_text": "12-17 14:34 預判守 56.2 元支撐偏多（當時 58.7），今日實際最低 58.5、收 59.4（+1.19%） -> 觸發【支撐守住、觸及壓力回落】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]

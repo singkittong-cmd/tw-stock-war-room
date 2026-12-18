@@ -26,8 +26,8 @@
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費城半導體指數大漲8.65%",
-      "point": "費半指數強彈突破萬點收復失地，帶動台股半導體權值股整體評價回升。",
+      "title": "費城半導體指數飆升 8.65%",
+      "point": "SOX 強力反彈重回萬點，將帶動台股半導體族群與權值股集體開高。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
@@ -35,8 +35,8 @@
     },
     {
       "ref": "Q2",
-      "title": "台積電ADR上漲7.10%溢價達11.47%",
-      "point": "ADR換算現價高達2363.09元且溢價擴大至雙位數，直接對台積電(2330)形成強烈比價推升力道。",
+      "title": "台積電 ADR 換算溢價達 11.47%",
+      "point": "TSM 大漲 7.1% 且溢價擴大，預示 2330 台積電開盤將有強勁補漲動能。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
@@ -44,8 +44,8 @@
     },
     {
       "ref": "Q3",
-      "title": "輝達股價強彈11.75%",
-      "point": "AI晶片龍頭展現暴力反彈，提振台股AI伺服器代工廠(2382、2317)與相關零組件評價。",
+      "title": "輝達 NVDA 暴漲 11.75%",
+      "point": "AI 龍頭止跌回升，緩解市場對 AI 泡沫疑慮，利多台股 AI 伺服器供應鏈。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
@@ -53,8 +53,8 @@
     },
     {
       "ref": "Q7",
-      "title": "美光強升7.24%收859.81美元",
-      "point": "記憶體報價與需求修復預期持續，帶動台股記憶體族群(2408、3260)維持反彈強勢。",
+      "title": "美光 MU 上漲 7.24%",
+      "point": "記憶體巨頭反彈，有助於台股記憶體族群如南亞科、華邦電止跌。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
@@ -62,59 +62,59 @@
     },
     {
       "ref": "Q11",
-      "title": "Vertiv大漲5.08%收190.33美元",
-      "point": "散熱與電力基礎設施股價創高動能不墜，利多傳導至台股水冷散熱(3017、3324)族群。",
+      "title": "Vertiv VRT 上漲 5.08%",
+      "point": "散熱指標股持續走強，傳導至台股散熱族群如奇鋐、雙鴻維持多方熱度。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-18 05:00"
     },
     {
-      "ref": "N4",
-      "title": "華爾街買方罷工基本結束晶片股創兩日最大漲幅",
-      "point": "機構資金回流晶片板塊，科技股賣壓竭盡，利多加權指數權值族群反攻月線。",
-      "tag": "利多",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-buyer-strike-largely-over-chip-stocks-rally-warns-playing-defense/cNddI8bRaPc?.tsrc=rss",
+      "ref": "N3",
+      "title": "美股期指盤後小幅回落",
+      "point": "大漲後出現獲利了結賣壓，台股開高後需防範追高風險與盤中震盪。",
+      "tag": "中性",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-s-and-p-500-dow-futures-decline-overnight-after-market-rally-on-tech-led-rebound-bb-mu-nke-mrna-in-focus/cNddOtERaP9?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-18 10:31"
+      "pub_date": "2026-12-18 13:05"
     },
     {
       "ref": "N12",
-      "title": "美光斥資250億美元建置美國HBM封裝廠",
-      "point": "HBM擴產需求強勁推升先進封裝資本支出，利多台股先進封裝與測試設備(3131、3583)。",
-      "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFA1Z1JZc0JtS2g2eDRfanhfNGYyZS1ZdDkxRlA4ZHA0V203UlVVa0tBbEhOejBrUEUtVFRZaUpkcHVsMk5hdXdQSUdjV1BTRU1JQS1iXy1FMlFNMWwxek1qb1hMWFctNWl5Nm1jOVlaS1FVQUZNaEV6c1R2RzlXWmdNTWVNMW5UZWpLbjFVTWY4ZHpzNmxnbGVxcVUzVFFuUHRNWHlBSQ?oc=5",
-      "source": "SiliconANGLE",
-      "pub_date": "2026-12-18 09:35"
+      "title": "美光盤後因財報指引下挫",
+      "point": "雖然收盤大漲但盤後利空可能壓抑台股記憶體模組廠的開高力道。",
+      "tag": "利空",
+      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-18 12:05"
     },
     {
-      "ref": "N1",
-      "title": "期指與那斯達克走揚美光盤後反應財報",
-      "point": "美股期指延續多頭攻勢，科技股預期差轉向樂觀，有利台股電子權值股開盤氣勢。",
-      "tag": "利多",
-      "url": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
+      "ref": "N11",
+      "title": "日銀升息至 31 年新高",
+      "point": "亞洲市場資金流動性受日圓波動影響，需觀察外資在台股的提款壓力。",
+      "tag": "中性",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rise-tracking-wall-041215199.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-18 10:38"
+      "pub_date": "2026-12-18 12:12"
     },
     {
       "ref": "Q5",
-      "title": "博通上漲7.87%收389.05美元",
-      "point": "網通與ASIC晶片大廠走揚，直接激勵台股CPO光通訊與ASIC設計服務(3450、3661)。",
+      "title": "博通 AVGO 上漲 7.87%",
+      "point": "網通晶片大廠走強，利多台股 CPO 與光通訊族群持續上攻。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/AVGO",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-18 05:00"
     },
     {
-      "ref": "Q9",
-      "title": "艾司摩爾上漲5.02%收1396.20美元",
-      "point": "半導體微影設備巨頭領跑，有利台股半導體設備與廠務耗材(3680、5536)信心提振。",
+      "ref": "Q12",
+      "title": "美超微 SMCI 反彈 10.42%",
+      "point": "跌深反彈帶動投機氣氛，對台股二線 AI 組裝廠有情緒激勵作用。",
       "tag": "利多",
-      "url": "https://finance.yahoo.com/quote/ASML",
+      "url": "https://finance.yahoo.com/quote/SMCI",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-18 05:00"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-18 10:50:22"
+  "us_top10_updated_at": "2026-12-18 13:53:24"
 }

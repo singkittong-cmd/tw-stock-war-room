@@ -4,21 +4,19 @@
   "can_trade": false,
   "morning_done_date": "2026-12-18",
   "last_run": {
-    "finished_at": "2026-12-18 10:50:23",
-    "phase": "TRADING",
-    "elapsed_sec": 367.7,
+    "finished_at": "2026-12-18 13:55:52",
+    "phase": "CLOSE",
+    "elapsed_sec": 173.8,
     "host": "github_actions",
-    "trades_today": 1,
+    "trades_today": 3,
     "errors": [],
     "log_tail": [
-      "[10:44:14] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 ⚡ 盤中（檢查報價與進出場）",
-      "[10:44:15] 💓 Streamlit 輕量 Ping：HTTP 200",
-      "[10:47:30] ⚡ Tick 完成：總淨值 946398｜持倉 1 檔｜耗時 13.34 秒｜投決會（🕒 定時巡檢）成交 0 筆、否決 1 筆",
-      "[10:47:30] 🤫 沒有成交：盤中靜默，不 commit",
-      "[10:47:30] 📚 補課：今日 07:35 川大帝MAGA 早報沒有完成（排程延遲或漏掉），現在補跑一次",
-      "[10:47:30] 🦅 川大帝MAGA：抓取美股收盤（費半、TSM ADR 折溢價、NVDA/MU/VRT、美股新聞）",
-      "[10:50:23] ✅ 早報完成：美股 TOP 10（gemini），已鎖定今日早報"
+      "[13:52:57] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
+      "[13:52:58] 💓 Streamlit 輕量 Ping：HTTP 200",
+      "[13:52:58] 🧾 今日已完成收盤結算（sim_nav_history 已有 2026-12-18）",
+      "[13:52:58] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
+      "[13:55:52] 🎯 Potential TOP 20：{'0050核心': 16, '高潛力動能': 4}｜保留模擬持倉 ['2344', '2327']"
     ]
   },
-  "close_reports_date": "2026-12-17"
+  "close_reports_date": "2026-12-18"
 }
