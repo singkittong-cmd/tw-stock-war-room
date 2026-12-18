@@ -1342,5 +1342,29 @@
     "target_price": 119.6,
     "team_discussion": "籌碼王看好投信鎖碼，K線技術人認同晨星轉折，新聞達人提醒注意隔日沖干擾。",
     "buffett_verdict": "符合 RR>3 鐵律，投信連買鎖碼且技術面出現晨星轉折。今日逆勢下跌提供絕佳加碼點，且未觸及硬性停損。利用美股費半大漲背景，博取記憶體族群落後補漲之不對稱機會。｜停損 101.5｜目標 119.6｜風報比 6.24"
+  },
+  {
+    "trade_id": "T0057",
+    "timestamp": "2026-12-18 12:59:44",
+    "stock_id": "2327",
+    "name": "國巨*",
+    "action": "BUY",
+    "price": 346.5,
+    "shares": 400,
+    "gross_amount": 138600,
+    "board_shares": 0,
+    "board_price": null,
+    "odd_shares": 400,
+    "odd_price": 346.5,
+    "odd_price_source": "零股成交價",
+    "price_note": "【零股價 $346.5（零股成交價）】×400 股",
+    "fee_and_tax": 118,
+    "net_amount": -138718,
+    "realized_pnl": 0,
+    "cash_after": 616160,
+    "stop_loss": 320.62,
+    "target_price": 400.0,
+    "team_discussion": "新聞達人與籌碼王看好題材與外盤力道，K線技術人提醒仍處盤整區間。",
+    "buffett_verdict": "國巨現價 348.5 進入建議買進區間，RR 達 4.86 符合不對稱風報比。雖投信連賣，但外資急翻 6 次且五檔外盤主動買進。美股被動元件相關板塊隨費半轉強，具備補漲預期差。單筆建倉約 13.9 萬符合鐵律。｜停損 320.62｜目標 400.0｜風報比 1.85"
   }
 ]
