@@ -47701,7 +47701,58 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "預判台股下一交易日呈現高檔震盪震幅放大，預估走勢區間為 39,200 至 39,800 點，上方月線 38,970 已轉為強支撐。"
+    },
+    {
+      "key": "maga|TAIEX|premarket|2026-12-21 14:21:39",
+      "member": "maga",
+      "member_name": "川大帝MAGA",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-21 14:21:39",
+      "target_date": "2026-12-22",
+      "price_at": 39520.69140625,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "費半 +0.14%、TSM 溢價 6.9%"
+    },
+    {
+      "key": "chairman|TAIEX|premarket|2026-12-21 14:21:39",
+      "member": "chairman",
+      "member_name": "巴董事長",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-21 14:21:39",
+      "target_date": "2026-12-22",
+      "price_at": 39520.69140625,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "台股下一交易日預計在39,300至39,700點之間震盪，關鍵防守點為MA20位置39,105點，上方壓力為前高39,621點。"
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-21 14:16:33",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-21 14:16:33",
+      "target_date": "2026-12-22",
+      "price_at": 39520.69140625,
+      "direction": "偏多",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "中立偏多：電子權值強勢大反攻領漲大盤，記憶體與矽晶圓2027長線供需展望樂觀注入基本面活水。"
     }
   ],
-  "updated_at": "2026-12-21 10:43:45"
+  "updated_at": "2026-12-21 14:21:40"
 }
