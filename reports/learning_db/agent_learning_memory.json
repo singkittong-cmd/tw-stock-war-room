@@ -1,618 +1,6 @@
 {
  "lessons": [
   {
-   "prediction_id": "kline|2330|zhu_auto|2026-12-04 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2330",
-   "name": null,
-   "target_date": "2026-12-07",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-04 14:00收盤後K線技術人對 2330 觀望（當時 2315），預期盤整但實際波動 -4.97% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-04觀望)預期盤整但實際波動 -4.97% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|2454|zhu_auto|2026-12-04 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2454",
-   "name": null,
-   "target_date": "2026-12-07",
-   "result": "DEVIATED",
-   "pattern": "建議買進價失守",
-   "principle": "【歷史落差檢討與修正原則】12-04 14:00收盤後K線技術人對 2454 觀望（當時 4100），建議買進價 3855 失守（最低 3580）→ 下次建議買進價下移至 3580 附近，買進量減半。",
-   "short": "K線技術人(12-04觀望)建議買進價 3855 失守（最低 3580）→ 下次建議買進價下移至 3580 附近，買進量減半"
-  },
-  {
-   "prediction_id": "kline|2454|zhu_auto|2026-12-04 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2454",
-   "name": null,
-   "target_date": "2026-12-07",
-   "result": "DEVIATED",
-   "pattern": "觸及停損",
-   "principle": "【歷史落差檢討與修正原則】12-04 14:00收盤後K線技術人對 2454 觀望（當時 4100），觸及停損價 4050 → 依紀律停損，不攤平。",
-   "short": "K線技術人(12-04觀望)觸及停損價 4050 → 依紀律停損，不攤平"
-  },
-  {
-   "prediction_id": "kline|2454|zhu_auto|2026-12-04 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2454",
-   "name": null,
-   "target_date": "2026-12-07",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-04 14:00收盤後K線技術人對 2454 觀望（當時 4100），預期盤整但實際波動 -7.93% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-04觀望)預期盤整但實際波動 -7.93% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|3324|zhu_auto|2026-12-04 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "3324",
-   "name": null,
-   "target_date": "2026-12-07",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-04 14:00收盤後K線技術人對 3324 觀望（當時 962），預期盤整但實際波動 -9.88% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-04觀望)預期盤整但實際波動 -9.88% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|1519|zhu_auto|2026-12-04 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "1519",
-   "name": null,
-   "target_date": "2026-12-07",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-04 14:00收盤後K線技術人對 1519 觀望（當時 550），預期盤整但實際波動 -6.91% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-04觀望)預期盤整但實際波動 -6.91% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "chairman|2408|sim_committee|2026-12-07 10:15:38",
-   "member": "chairman",
-   "member_name": "巴董事長",
-   "stock_id": "2408",
-   "name": null,
-   "target_date": "2026-12-07",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 10:15盤中巴董事長對 2408 看空（當時 341.5），看空後反漲 +0.29% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "巴董事長(12-07看空)看空後反漲 +0.29% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|1216|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "1216",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 1216 觀望（當時 75.8），預期盤整但實際波動 +2.64% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 +2.64% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|2368|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2368",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2368 看空（當時 782），看空後反漲 +0.64% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +0.64% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|2345|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2345",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2345 看空（當時 1470），看空後反漲 +2.72% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +2.72% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|2303|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2303",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2303 觀望（當時 87），預期盤整但實際波動 +2.18% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 +2.18% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|6187|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "6187",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 6187 觀望（當時 731），預期盤整但實際波動 +2.74% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 +2.74% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|2330|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2330",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2330 觀望（當時 2165），預期盤整但實際波動 -1.62% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 -1.62% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|2454|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2454",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看多落空",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2454 看多（當時 3770），看多後收 3775（+0.13%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
-   "short": "K線技術人(12-07看多)看多後收 3775（+0.13%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
-  },
-  {
-   "prediction_id": "kline|2609|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2609",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2609 看空（當時 57.3），看空後反漲 +1.40% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +1.40% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|3529|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "3529",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "觸及停損",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 3529 觀望（當時 2850），觸及停損價 2850 → 依紀律停損，不攤平。",
-   "short": "K線技術人(12-07觀望)觸及停損價 2850 → 依紀律停損，不攤平"
-  },
-  {
-   "prediction_id": "kline|3529|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "3529",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 3529 觀望（當時 2850），預期盤整但實際波動 +3.51% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 +3.51% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|6669|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "6669",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 6669 看空（當時 1440），看空後反漲 +4.51% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +4.51% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|6488|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "6488",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 6488 看空（當時 533），看空後反漲 +1.50% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +1.50% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|3008|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "3008",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 3008 看空（當時 4105），看空後反漲 +3.05% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +3.05% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|1560|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "1560",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 1560 觀望（當時 715），預期盤整但實際波動 -2.10% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 -2.10% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|8299|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "8299",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 8299 觀望（當時 1750），預期盤整但實際波動 -5.14% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 -5.14% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|2395|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2395",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2395 看空（當時 605），看空後反漲 +8.10% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +8.10% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|3231|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "3231",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 3231 看空（當時 157），看空後反漲 +1.27% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +1.27% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|1503|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "1503",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 1503 看空（當時 158），看空後反漲 +2.53% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +2.53% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|6223|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "6223",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "觸及停損",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 6223 觀望（當時 4460），觸及停損價 4301.75 → 依紀律停損，不攤平。",
-   "short": "K線技術人(12-07觀望)觸及停損價 4301.75 → 依紀律停損，不攤平"
-  },
-  {
-   "prediction_id": "kline|6223|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "6223",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 6223 觀望（當時 4460），預期盤整但實際波動 -5.27% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 -5.27% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|2881|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2881",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "方向落差",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2881 看空（當時 125.5），實際 +0.00% 與預期不符 → 降低此類訊號權重。",
-   "short": "K線技術人(12-07看空)實際 +0.00% 與預期不符 → 降低此類訊號權重"
-  },
-  {
-   "prediction_id": "kline|3017|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "3017",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 3017 看空（當時 2570），看空後反漲 +1.75% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +1.75% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|3034|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "3034",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 3034 看空（當時 438.5），看空後反漲 +2.74% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +2.74% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|2882|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2882",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2882 看空（當時 93.9），看空後反漲 +1.49% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +1.49% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|2382|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2382",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2382 看空（當時 262），看空後反漲 +1.72% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +1.72% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|5274|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "5274",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 5274 看空（當時 10955），看空後反漲 +2.37% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +2.37% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|2891|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2891",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2891 看空（當時 61.5），看空後反漲 +0.33% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +0.33% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|3450|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "3450",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 3450 看空（當時 281），看空後反漲 +3.20% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +3.20% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|2379|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2379",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2379 看空（當時 692），看空後反漲 +4.62% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +4.62% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|2884|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2884",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2884 看空（當時 38.35），看空後反漲 +0.39% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +0.39% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|2357|zhu_auto|2026-12-07 14:00:00",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2357",
-   "name": null,
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 14:00收盤後K線技術人對 2357 看空（當時 750），看空後反漲 +2.40% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "K線技術人(12-07看空)看空後反漲 +2.40% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "news|TAIEX|news_brief|2026-12-07 17:00:28",
-   "member": "news",
-   "member_name": "新聞達人",
-   "stock_id": "TAIEX",
-   "name": "加權指數",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:00收盤後新聞達人對 TAIEX 看空（當時 38886.3），看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "新聞達人(12-07看空)看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "maga|TAIEX|premarket|2026-12-07 17:00:44",
-   "member": "maga",
-   "member_name": "川大帝MAGA",
-   "stock_id": "TAIEX",
-   "name": "加權指數",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:00收盤後川大帝MAGA對 TAIEX 看空（當時 38886.3），看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "川大帝MAGA(12-07看空)看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "chairman|TAIEX|premarket|2026-12-07 17:00:44",
-   "member": "chairman",
-   "member_name": "巴董事長",
-   "stock_id": "TAIEX",
-   "name": "加權指數",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:00收盤後巴董事長對 TAIEX 看空（當時 38886.3），看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "巴董事長(12-07看空)看空後反漲 +0.23% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|1216|standby|2026-12-07 17:01:55",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "1216",
-   "name": "統一",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後K線技術人對 1216 觀望（當時 75.7），預期盤整但實際波動 +2.77% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "K線技術人(12-07觀望)預期盤整但實際波動 +2.77% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "chips|1216|standby|2026-12-07 17:01:55",
-   "member": "chips",
-   "member_name": "籌碼王",
-   "stock_id": "1216",
-   "name": "統一",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後籌碼王對 1216 觀望（當時 75.7），預期盤整但實際波動 +2.77% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "籌碼王(12-07觀望)預期盤整但實際波動 +2.77% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|2603|standby|2026-12-07 17:01:55",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "2603",
-   "name": "長榮",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看多落空",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後K線技術人對 2603 看多（當時 260），看多後收 259.5（-0.19%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
-   "short": "K線技術人(12-07看多)看多後收 259.5（-0.19%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
-  },
-  {
-   "prediction_id": "chips|3443|standby|2026-12-07 17:01:55",
-   "member": "chips",
-   "member_name": "籌碼王",
-   "stock_id": "3443",
-   "name": "創意",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "外資一日行情",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後籌碼王對 3443 看多（當時 6460），隔日外資反手賣超 -167 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方。",
-   "short": "籌碼王(12-07看多)隔日外資反手賣超 -167 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方"
-  },
-  {
-   "prediction_id": "chips|3443|standby|2026-12-07 17:01:55",
-   "member": "chips",
-   "member_name": "籌碼王",
-   "stock_id": "3443",
-   "name": "創意",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "跳空低開",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後籌碼王對 3443 看多（當時 6460），12-08 開盤跳空 -1.32% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進。",
-   "short": "籌碼王(12-07看多)12-08 開盤跳空 -1.32% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進"
-  },
-  {
-   "prediction_id": "chips|3529|standby|2026-12-07 17:01:55",
-   "member": "chips",
-   "member_name": "籌碼王",
-   "stock_id": "3529",
-   "name": "力旺",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後籌碼王對 3529 觀望（當時 2850），預期盤整但實際波動 +3.51% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "籌碼王(12-07觀望)預期盤整但實際波動 +3.51% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "kline|1560|standby|2026-12-07 17:01:55",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "1560",
-   "name": "中砂",
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "看多落空",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後K線技術人對 1560 看多（當時 715），看多後收 700（-2.10%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
-   "short": "K線技術人(12-07看多)看多後收 700（-2.10%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
-  },
-  {
-   "prediction_id": "chips|1560|standby|2026-12-07 17:01:55",
-   "member": "chips",
-   "member_name": "籌碼王",
-   "stock_id": "1560",
-   "name": "中砂",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "盤整失效",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後籌碼王對 1560 觀望（當時 715），預期盤整但實際波動 -2.10% → 區間假設失效，改依趨勢方向判斷。",
-   "short": "籌碼王(12-07觀望)預期盤整但實際波動 -2.10% → 區間假設失效，改依趨勢方向判斷"
-  },
-  {
-   "prediction_id": "chips|2317|standby|2026-12-07 17:01:55",
-   "member": "chips",
-   "member_name": "籌碼王",
-   "stock_id": "2317",
-   "name": "鴻海",
-   "target_date": "2026-12-08",
-   "result": "DEVIATED",
-   "pattern": "看空反漲",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後籌碼王對 2317 看空（當時 214），看空後反漲 +1.40% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
-   "short": "籌碼王(12-07看空)看空後反漲 +1.40% → 空方訊號需收盤確認，低檔乖離過大時不追空"
-  },
-  {
-   "prediction_id": "kline|6223|standby|2026-12-07 17:01:55",
-   "member": "kline",
-   "member_name": "K線技術人",
-   "stock_id": "6223",
-   "name": "旺矽",
-   "target_date": "2026-12-08",
-   "result": "WRONG",
-   "pattern": "跳空低開",
-   "principle": "【歷史落差檢討與修正原則】12-07 17:01收盤後K線技術人對 6223 看多（當時 4460），12-08 開盤跳空 -4.93% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進。",
-   "short": "K線技術人(12-07看多)12-08 開盤跳空 -4.93% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進"
-  },
-  {
    "prediction_id": "kline|6223|standby|2026-12-07 17:01:55",
    "member": "kline",
    "member_name": "K線技術人",
@@ -5999,6 +5387,618 @@
    "pattern": "看空反漲",
    "principle": "【歷史落差檢討與修正原則】12-16 18:19收盤後籌碼王對 2408 看空（當時 300），看空後反漲 +5.83% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
    "short": "籌碼王(12-16看空)看空後反漲 +5.83% → 空方訊號需收盤確認，低檔乖離過大時不追空"
+  },
+  {
+   "prediction_id": "kline|2344|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2344",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 2344 觀望（當時 105），預期盤整但實際波動 -3.33% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 -3.33% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2379|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2379",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 2379 觀望（當時 682），預期盤整但實際波動 +3.08% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +3.08% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|6187|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "6187",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "觸及停損",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 6187 觀望（當時 725），觸及停損價 713 → 依紀律停損，不攤平。",
+   "short": "K線技術人(12-17觀望)觸及停損價 713 → 依紀律停損，不攤平"
+  },
+  {
+   "prediction_id": "kline|6187|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "6187",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 6187 觀望（當時 725），預期盤整但實際波動 -2.34% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 -2.34% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|3443|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "3443",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "觸及停損",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 3443 觀望（當時 6960），觸及停損價 6785 → 依紀律停損，不攤平。",
+   "short": "K線技術人(12-17觀望)觸及停損價 6785 → 依紀律停損，不攤平"
+  },
+  {
+   "prediction_id": "kline|3443|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "3443",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 3443 觀望（當時 6960），預期盤整但實際波動 -2.87% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 -2.87% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2395|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2395",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 2395 觀望（當時 720），預期盤整但實際波動 +7.78% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +7.78% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|3529|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "3529",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 3529 觀望（當時 3265），預期盤整但實際波動 +6.28% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +6.28% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|4979|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "4979",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 4979 觀望（當時 264.5），預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2317|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2317",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 2317 觀望（當時 217），預期盤整但實際波動 +2.53% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +2.53% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2609|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2609",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "看多落空",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 2609 看多（當時 58.7），看多後收 58.7（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
+   "short": "K線技術人(12-17看多)看多後收 58.7（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
+  },
+  {
+   "prediction_id": "kline|2002|zhu_auto|2026-12-17 14:00:00",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2002",
+   "name": null,
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:00收盤後K線技術人對 2002 觀望（當時 17.1），預期盤整但實際波動 +2.34% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +2.34% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2609|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2609",
+   "name": "陽明",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "看多落空",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 2609 看多（當時 58.7），看多後收 58.7（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
+   "short": "K線技術人(12-17看多)看多後收 58.7（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
+  },
+  {
+   "prediction_id": "chips|1519|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "1519",
+   "name": "華城",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "看空反漲",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 1519 看空（當時 584），看空後反漲 +5.65% → 空方訊號需收盤確認，低檔乖離過大時不追空。",
+   "short": "籌碼王(12-17看空)看空後反漲 +5.65% → 空方訊號需收盤確認，低檔乖離過大時不追空"
+  },
+  {
+   "prediction_id": "kline|2327|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2327",
+   "name": "國巨",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "看多落空",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 2327 看多（當時 351），看多後收 346.5（-1.28%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
+   "short": "K線技術人(12-17看多)看多後收 346.5（-1.28%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
+  },
+  {
+   "prediction_id": "kline|3443|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "3443",
+   "name": "創意",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "看多落空",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 3443 看多（當時 6895），看多後收 6760（-1.96%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
+   "short": "K線技術人(12-17看多)看多後收 6760（-1.96%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
+  },
+  {
+   "prediction_id": "chips|3443|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "3443",
+   "name": "創意",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "外資一日行情",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 3443 看多（當時 6895），隔日外資反手賣超 -40 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方。",
+   "short": "籌碼王(12-17看多)隔日外資反手賣超 -40 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方"
+  },
+  {
+   "prediction_id": "kline|2344|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "建議買進價失守",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 2344 看多（當時 112.5），建議買進價 105 失守（最低 101.5）→ 下次建議買進價下移至 101.5 附近，買進量減半。",
+   "short": "K線技術人(12-17看多)建議買進價 105 失守（最低 101.5）→ 下次建議買進價下移至 101.5 附近，買進量減半"
+  },
+  {
+   "prediction_id": "kline|2344|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "觸及停損",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 2344 看多（當時 112.5），觸及停損價 101.5 → 依紀律停損，不攤平。",
+   "short": "K線技術人(12-17看多)觸及停損價 101.5 → 依紀律停損，不攤平"
+  },
+  {
+   "prediction_id": "chips|2344|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "外資一日行情",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 2344 看多（當時 112.5），隔日外資反手賣超 -28,630 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方。",
+   "short": "籌碼王(12-17看多)隔日外資反手賣超 -28,630 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方"
+  },
+  {
+   "prediction_id": "chips|2395|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "2395",
+   "name": "研華",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 2395 觀望（當時 706），預期盤整但實際波動 +9.92% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "籌碼王(12-17觀望)預期盤整但實際波動 +9.92% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|6669|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "6669",
+   "name": "緯穎",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 6669 觀望（當時 1565），預期盤整但實際波動 +2.24% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +2.24% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chips|6669|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "6669",
+   "name": "緯穎",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 6669 觀望（當時 1565），預期盤整但實際波動 +2.24% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "籌碼王(12-17觀望)預期盤整但實際波動 +2.24% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2379|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 2379 觀望（當時 680），預期盤整但實際波動 +3.38% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +3.38% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chips|2379|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "2379",
+   "name": "瑞昱",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 2379 觀望（當時 680），預期盤整但實際波動 +3.38% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "籌碼王(12-17觀望)預期盤整但實際波動 +3.38% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|1503|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "1503",
+   "name": "士電",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 1503 觀望（當時 164），預期盤整但實際波動 +1.52% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +1.52% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chips|1503|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "1503",
+   "name": "士電",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 1503 觀望（當時 164），預期盤整但實際波動 +1.52% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "籌碼王(12-17觀望)預期盤整但實際波動 +1.52% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2382|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2382",
+   "name": "廣達",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 2382 觀望（當時 270.5），預期盤整但實際波動 +3.88% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +3.88% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|4979|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "4979",
+   "name": "華星光",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 4979 觀望（當時 264.5），預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chips|4979|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "4979",
+   "name": "華星光",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 4979 觀望（當時 264.5），預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "籌碼王(12-17觀望)預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2317|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2317",
+   "name": "鴻海",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 2317 觀望（當時 216），預期盤整但實際波動 +3.01% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 +3.01% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "kline|2603|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "2603",
+   "name": "長榮",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "看多落空",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 2603 看多（當時 252），看多後收 251.5（-0.20%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
+   "short": "K線技術人(12-17看多)看多後收 251.5（-0.20%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
+  },
+  {
+   "prediction_id": "kline|3017|standby|2026-12-17 14:34:56",
+   "member": "kline",
+   "member_name": "K線技術人",
+   "stock_id": "3017",
+   "name": "奇鋐",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後K線技術人對 3017 觀望（當時 2580），預期盤整但實際波動 -2.91% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "K線技術人(12-17觀望)預期盤整但實際波動 -2.91% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chips|3017|standby|2026-12-17 14:34:56",
+   "member": "chips",
+   "member_name": "籌碼王",
+   "stock_id": "3017",
+   "name": "奇鋐",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-17 14:34收盤後籌碼王對 3017 觀望（當時 2580），預期盤整但實際波動 -2.91% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "籌碼王(12-17觀望)預期盤整但實際波動 -2.91% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 09:28:07",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "尾盤收最低",
+   "principle": "【歷史落差檢討與修正原則】12-18 09:28盤中巴董事長對 2344 看多（當時 108.26），盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認。",
+   "short": "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 09:28:07",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "建議買進價失守",
+   "principle": "【歷史落差檢討與修正原則】12-18 09:28盤中巴董事長對 2344 看多（當時 108.26），建議買進價 108.265 失守（最低 101.5）→ 下次建議買進價下移至 101.5 附近，買進量減半。",
+   "short": "巴董事長(12-18看多)建議買進價 108.265 失守（最低 101.5）→ 下次建議買進價下移至 101.5 附近，買進量減半"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 09:28:07",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "觸及停損",
+   "principle": "【歷史落差檢討與修正原則】12-18 09:28盤中巴董事長對 2344 看多（當時 108.26），觸及停損價 101.5 → 依紀律停損，不攤平。",
+   "short": "巴董事長(12-18看多)觸及停損價 101.5 → 依紀律停損，不攤平"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 10:58:08",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-18 10:58盤中巴董事長對 2344 觀望（當時 106），預期盤整但實際波動 -4.25% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "巴董事長(12-18觀望)預期盤整但實際波動 -4.25% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:00:23",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:00盤中巴董事長對 2344 觀望（當時 105），預期盤整但實際波動 -3.33% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "巴董事長(12-18觀望)預期盤整但實際波動 -3.33% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:06:15",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "尾盤收最低",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:06盤中巴董事長對 2344 看多（當時 105.5），盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認。",
+   "short": "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:15:40",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:15盤中巴董事長對 2344 觀望（當時 106.5），預期盤整但實際波動 -4.69% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "巴董事長(12-18觀望)預期盤整但實際波動 -4.69% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:17:28",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "尾盤收最低",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:17盤中巴董事長對 2344 看多（當時 105.5），盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認。",
+   "short": "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:18:18",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:18盤中巴董事長對 2344 觀望（當時 105.5），預期盤整但實際波動 -3.79% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "巴董事長(12-18觀望)預期盤整但實際波動 -3.79% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:36:11",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:36盤中巴董事長對 2344 觀望（當時 105.5），預期盤整但實際波動 -3.79% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "巴董事長(12-18觀望)預期盤整但實際波動 -3.79% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:57:57",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "尾盤收最低",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:57盤中巴董事長對 2344 看多（當時 104.5），盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認。",
+   "short": "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:57:57",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "建議買進價失守",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:57盤中巴董事長對 2344 看多（當時 104.5），建議買進價 104.5 失守（最低 101.5）→ 下次建議買進價下移至 101.5 附近，買進量減半。",
+   "short": "巴董事長(12-18看多)建議買進價 104.5 失守（最低 101.5）→ 下次建議買進價下移至 101.5 附近，買進量減半"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 11:57:57",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "觸及停損",
+   "principle": "【歷史落差檢討與修正原則】12-18 11:57盤中巴董事長對 2344 看多（當時 104.5），觸及停損價 101.5 → 依紀律停損，不攤平。",
+   "short": "巴董事長(12-18看多)觸及停損價 101.5 → 依紀律停損，不攤平"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 12:49:24",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "尾盤收最低",
+   "principle": "【歷史落差檢討與修正原則】12-18 12:49盤中巴董事長對 2344 看多（當時 105），盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認。",
+   "short": "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認"
+  },
+  {
+   "prediction_id": "chairman|2344|sim_committee|2026-12-18 12:52:18",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2344",
+   "name": "華邦電",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-18 12:52盤中巴董事長對 2344 觀望（當時 104），預期盤整但實際波動 -2.40% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "巴董事長(12-18觀望)預期盤整但實際波動 -2.40% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chairman|2603|sim_committee|2026-12-18 12:55:34",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2603",
+   "name": "長榮",
+   "target_date": "2026-12-18",
+   "result": "WRONG",
+   "pattern": "尾盤收最低",
+   "principle": "【歷史落差檢討與修正原則】12-18 12:55盤中巴董事長對 2603 看多（當時 257），盤中認為有撐，尾盤卻收最低 251.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認。",
+   "short": "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 251.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認"
+  },
+  {
+   "prediction_id": "chairman|2327|sim_committee|2026-12-18 12:59:44",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "2327",
+   "name": "國巨",
+   "target_date": "2026-12-18",
+   "result": "DEVIATED",
+   "pattern": "看多落空",
+   "principle": "【歷史落差檢討與修正原則】12-18 12:59盤中巴董事長對 2327 看多（當時 346.5），看多後收 346.5（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
+   "short": "巴董事長(12-18看多)看多後收 346.5（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
   }
  ],
  "by_stock": {
@@ -6022,9 +6022,9 @@
   },
   "2327": {
    "chairman": [
-    "巴董事長(11-06觀望)建議買進價 407 失守（最低 364.5）→ 下次建議買進價下移至 364.5 附近，買進量減半",
     "巴董事長(11-09觀望)預期盤整但實際波動 +9.89% → 區間假設失效，改依趨勢方向判斷",
-    "巴董事長(11-10看空)看空後反漲 +1.44% → 空方訊號需收盤確認，低檔乖離過大時不追空"
+    "巴董事長(11-10看空)看空後反漲 +1.44% → 空方訊號需收盤確認，低檔乖離過大時不追空",
+    "巴董事長(12-18看多)看多後收 346.5（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
    ],
    "news": [
     "新聞達人(10-29看多)10-30 開盤跳空 -4.24% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進"
@@ -6035,9 +6035,9 @@
     "籌碼王(12-16觀望)預期盤整但實際波動 +4.31% → 區間假設失效，改依趨勢方向判斷"
    ],
    "kline": [
-    "K線技術人(12-11觀望)預期盤整但實際波動 -2.11% → 區間假設失效，改依趨勢方向判斷",
     "K線技術人(12-14觀望)預期盤整但實際波動 +1.85% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +4.31% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +4.31% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17看多)看多後收 346.5（-1.28%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
    ]
   },
   "3264": {
@@ -6182,9 +6182,9 @@
   },
   "2317": {
    "kline": [
-    "K線技術人(12-15觀望)觸及停損價 206 → 依紀律停損，不攤平",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +5.37% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +1.89% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +1.89% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +2.53% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +3.01% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chips": [
     "籌碼王(12-07看空)看空後反漲 +1.40% → 空方訊號需收盤確認，低檔乖離過大時不追空",
@@ -6235,14 +6235,14 @@
   },
   "2379": {
    "kline": [
-    "K線技術人(12-15觀望)觸及停損價 628 → 依紀律停損，不攤平",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +7.26% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +1.64% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +1.64% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +3.08% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +3.38% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chips": [
-    "籌碼王(12-11觀望)預期盤整但實際波動 +2.18% → 區間假設失效，改依趨勢方向判斷",
     "籌碼王(12-14觀望)預期盤整但實際波動 -4.26% → 區間假設失效，改依趨勢方向判斷",
-    "籌碼王(12-16觀望)預期盤整但實際波動 +1.64% → 區間假設失效，改依趨勢方向判斷"
+    "籌碼王(12-16觀望)預期盤整但實際波動 +1.64% → 區間假設失效，改依趨勢方向判斷",
+    "籌碼王(12-17觀望)預期盤整但實際波動 +3.38% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chairman": [
     "巴董事長(12-10觀望)預期盤整但實際波動 -2.39% → 區間假設失效，改依趨勢方向判斷",
@@ -6264,14 +6264,14 @@
   },
   "3443": {
    "kline": [
-    "K線技術人(12-10看多)12-11 開盤跳空 -9.97% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進",
-    "K線技術人(12-15觀望)觸及停損價 6003 → 依紀律停損，不攤平",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +15.11% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +15.11% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)觸及停損價 6785 → 依紀律停損，不攤平",
+    "K線技術人(12-17看多)看多後收 6760（-1.96%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
    ],
    "chips": [
-    "籌碼王(12-07看多)隔日外資反手賣超 -167 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方",
     "籌碼王(12-09看多)隔日外資反手賣超 -352 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方",
-    "籌碼王(12-10看多)12-11 開盤跳空 -9.97% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進"
+    "籌碼王(12-10看多)12-11 開盤跳空 -9.97% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進",
+    "籌碼王(12-17看多)隔日外資反手賣超 -40 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方"
    ]
   },
   "6488": {
@@ -6288,19 +6288,19 @@
   },
   "2344": {
    "kline": [
-    "K線技術人(12-11觀望)預期盤整但實際波動 -4.55% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-14觀望)預期盤整但實際波動 -3.01% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +9.76% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +9.76% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 -3.33% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17看多)建議買進價 105 失守（最低 101.5）→ 下次建議買進價下移至 101.5 附近，買進量減半"
    ],
    "chips": [
-    "籌碼王(11-10看空)看空後反漲 +1.11% → 空方訊號需收盤確認，低檔乖離過大時不追空",
     "籌碼王(12-10觀望)預期盤整但實際波動 -7.34% → 區間假設失效，改依趨勢方向判斷",
-    "籌碼王(12-11觀望)預期盤整但實際波動 -4.55% → 區間假設失效，改依趨勢方向判斷"
+    "籌碼王(12-11觀望)預期盤整但實際波動 -4.55% → 區間假設失效，改依趨勢方向判斷",
+    "籌碼王(12-17看多)隔日外資反手賣超 -28,630 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方"
    ],
    "chairman": [
-    "巴董事長(11-12觀望)預期盤整但實際波動 -6.59% → 區間假設失效，改依趨勢方向判斷",
-    "巴董事長(11-12觀望)預期盤整但實際波動 -6.59% → 區間假設失效，改依趨勢方向判斷",
-    "巴董事長(11-12觀望)預期盤整但實際波動 -6.59% → 區間假設失效，改依趨勢方向判斷"
+    "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認",
+    "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 101.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認",
+    "巴董事長(12-18觀望)預期盤整但實際波動 -2.40% → 區間假設失效，改依趨勢方向判斷"
    ]
   },
   "8299": {
@@ -6327,9 +6327,9 @@
     "籌碼王(11-27看空)實際 -0.18% 與預期不符 → 降低此類訊號權重"
    ],
    "kline": [
-    "K線技術人(12-10觀望)預期盤整但實際波動 -2.43% → 區間假設失效，改依趨勢方向判斷",
     "K線技術人(12-14觀望)預期盤整但實際波動 -2.45% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +2.46% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +2.46% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +3.88% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chairman": [
     "巴董事長(11-26觀望)預期盤整但實際波動 +4.66% → 區間假設失效，改依趨勢方向判斷",
@@ -6398,9 +6398,9 @@
   },
   "6187": {
    "kline": [
-    "K線技術人(12-15觀望)預期盤整但實際波動 -1.71% → 區間假設失效，改依趨勢方向判斷",
     "K線技術人(12-16觀望)預期盤整但實際波動 +14.94% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +6.25% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +6.25% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)觸及停損價 713 → 依紀律停損，不攤平"
    ],
    "chips": [
     "籌碼王(12-07觀望)預期盤整但實際波動 +2.60% → 區間假設失效，改依趨勢方向判斷",
@@ -6435,14 +6435,14 @@
     "新聞達人(11-03看多)看多後收 2935（-5.17%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
    ],
    "chips": [
-    "籌碼王(11-27觀望)預期盤整但實際波動 +7.66% → 區間假設失效，改依趨勢方向判斷",
     "籌碼王(12-09看多)隔日外資反手賣超 -190 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方",
-    "籌碼王(12-10觀望)預期盤整但實際波動 -9.86% → 區間假設失效，改依趨勢方向判斷"
+    "籌碼王(12-10觀望)預期盤整但實際波動 -9.86% → 區間假設失效，改依趨勢方向判斷",
+    "籌碼王(12-17觀望)預期盤整但實際波動 -2.91% → 區間假設失效，改依趨勢方向判斷"
    ],
    "kline": [
-    "K線技術人(12-11觀望)預期盤整但實際波動 +2.19% → 區間假設失效，改依趨勢方向判斷",
     "K線技術人(12-14觀望)預期盤整但實際波動 -5.57% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +9.32% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +9.32% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 -2.91% → 區間假設失效，改依趨勢方向判斷"
    ]
   },
   "3711": {
@@ -6527,9 +6527,9 @@
   },
   "2609": {
    "kline": [
-    "K線技術人(12-15看多)12-16 開盤跳空 -2.48% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +7.51% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +5.39% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +5.39% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17看多)看多後收 58.7（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能",
+    "K線技術人(12-17看多)看多後收 58.7（+0.00%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
    ],
    "chips": [
     "籌碼王(12-11看空)看空後反漲 +3.26% → 空方訊號需收盤確認，低檔乖離過大時不追空",
@@ -6544,14 +6544,14 @@
   },
   "2395": {
    "kline": [
-    "K線技術人(12-14看多)12-15 開盤跳空 -1.63% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進",
     "K線技術人(12-15觀望)預期盤整但實際波動 +2.69% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +6.49% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +6.49% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +7.78% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chips": [
-    "籌碼王(11-18觀望)預期盤整但實際波動 -5.94% → 區間假設失效，改依趨勢方向判斷",
     "籌碼王(12-14觀望)預期盤整但實際波動 -2.37% → 區間假設失效，改依趨勢方向判斷",
-    "籌碼王(12-16觀望)預期盤整但實際波動 +2.77% → 區間假設失效，改依趨勢方向判斷"
+    "籌碼王(12-16觀望)預期盤整但實際波動 +2.77% → 區間假設失效，改依趨勢方向判斷",
+    "籌碼王(12-17觀望)預期盤整但實際波動 +9.92% → 區間假設失效，改依趨勢方向判斷"
    ]
   },
   "2615": {
@@ -6579,9 +6579,9 @@
   },
   "3529": {
    "kline": [
-    "K線技術人(12-15觀望)觸及停損價 3160 → 依紀律停損，不攤平",
     "K線技術人(12-16觀望)預期盤整但實際波動 -3.46% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16看多)看多後收 3210（-8.81%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
+    "K線技術人(12-16看多)看多後收 3210（-8.81%）→ 給多方前先檢查 Priced-in、隔日沖與量能",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +6.28% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chips": [
     "籌碼王(12-10看多)12-11 開盤跳空 -6.83% → 收盤後看多前先核對美股費半與 TSM ADR，跳空風險高時降為觀望、首筆買進量減半，開盤 15 分鐘站回 VWAP 再買進",
@@ -6647,9 +6647,9 @@
   },
   "2603": {
    "kline": [
-    "K線技術人(12-14看多)看多後收 247（-1.79%）→ 給多方前先檢查 Priced-in、隔日沖與量能",
     "K線技術人(12-15觀望)預期盤整但實際波動 -1.81% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +7.01% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +7.01% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17看多)看多後收 251.5（-0.20%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
    ],
    "chips": [
     "籌碼王(12-04看多)隔日外資反手賣超 -776 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方",
@@ -6657,19 +6657,20 @@
     "籌碼王(12-14觀望)預期盤整但實際波動 -1.79% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chairman": [
-    "巴董事長(12-02觀望)預期盤整但實際波動 +1.59% → 區間假設失效，改依趨勢方向判斷",
     "巴董事長(12-02看空)看空後反漲 +2.20% → 空方訊號需收盤確認，低檔乖離過大時不追空",
-    "巴董事長(12-04看多)看多後收 262.5（-1.50%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
+    "巴董事長(12-04看多)看多後收 262.5（-1.50%）→ 給多方前先檢查 Priced-in、隔日沖與量能",
+    "巴董事長(12-18看多)盤中認為有撐，尾盤卻收最低 251.5 → 13:00 後未站回 VWAP 不加碼，支撐需收盤確認"
    ]
   },
   "6669": {
    "kline": [
-    "K線技術人(11-27觀望)預期盤整但實際波動 +3.89% → 區間假設失效，改依趨勢方向判斷",
     "K線技術人(12-07看空)看空後反漲 +4.51% → 空方訊號需收盤確認，低檔乖離過大時不追空",
-    "K線技術人(12-16看空)看空後反漲 +3.99% → 空方訊號需收盤確認，低檔乖離過大時不追空"
+    "K線技術人(12-16看空)看空後反漲 +3.99% → 空方訊號需收盤確認，低檔乖離過大時不追空",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +2.24% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chips": [
-    "籌碼王(11-27觀望)預期盤整但實際波動 +3.89% → 區間假設失效，改依趨勢方向判斷"
+    "籌碼王(11-27觀望)預期盤整但實際波動 +3.89% → 區間假設失效，改依趨勢方向判斷",
+    "籌碼王(12-17觀望)預期盤整但實際波動 +2.24% → 區間假設失效，改依趨勢方向判斷"
    ]
   },
   "8046": {
@@ -6696,14 +6697,14 @@
   },
   "1503": {
    "kline": [
-    "K線技術人(12-15觀望)預期盤整但實際波動 +1.90% → 區間假設失效，改依趨勢方向判斷",
     "K線技術人(12-16觀望)預期盤整但實際波動 +7.54% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +2.18% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +2.18% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +1.52% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chips": [
-    "籌碼王(12-11觀望)預期盤整但實際波動 +1.61% → 區間假設失效，改依趨勢方向判斷",
     "籌碼王(12-14觀望)預期盤整但實際波動 -2.22% → 區間假設失效，改依趨勢方向判斷",
-    "籌碼王(12-16觀望)預期盤整但實際波動 +2.18% → 區間假設失效，改依趨勢方向判斷"
+    "籌碼王(12-16觀望)預期盤整但實際波動 +2.18% → 區間假設失效，改依趨勢方向判斷",
+    "籌碼王(12-17觀望)預期盤整但實際波動 +1.52% → 區間假設失效，改依趨勢方向判斷"
    ]
   },
   "3583": {
@@ -6762,9 +6763,9 @@
     "K線技術人(12-15觀望)觸及停損價 492.38 → 依紀律停損，不攤平"
    ],
    "chips": [
-    "籌碼王(12-01看多)看多後收 524（-5.92%）→ 給多方前先檢查 Priced-in、隔日沖與量能",
     "籌碼王(12-08觀望)預期盤整但實際波動 -3.24% → 區間假設失效，改依趨勢方向判斷",
-    "籌碼王(12-16看空)看空後反漲 +9.98% → 空方訊號需收盤確認，低檔乖離過大時不追空"
+    "籌碼王(12-16看空)看空後反漲 +9.98% → 空方訊號需收盤確認，低檔乖離過大時不追空",
+    "籌碼王(12-17看空)看空後反漲 +5.65% → 空方訊號需收盤確認，低檔乖離過大時不追空"
    ]
   },
   "2884": {
@@ -6790,21 +6791,21 @@
   },
   "4979": {
    "kline": [
-    "K線技術人(12-15觀望)觸及停損價 239.5 → 依紀律停損，不攤平",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +17.82% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-16觀望)預期盤整但實際波動 +9.98% → 區間假設失效，改依趨勢方向判斷"
+    "K線技術人(12-16觀望)預期盤整但實際波動 +9.98% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chips": [
-    "籌碼王(12-11觀望)預期盤整但實際波動 -9.93% → 區間假設失效，改依趨勢方向判斷",
     "籌碼王(12-14觀望)預期盤整但實際波動 -9.91% → 區間假設失效，改依趨勢方向判斷",
-    "籌碼王(12-16觀望)預期盤整但實際波動 +9.98% → 區間假設失效，改依趨勢方向判斷"
+    "籌碼王(12-16觀望)預期盤整但實際波動 +9.98% → 區間假設失效，改依趨勢方向判斷",
+    "籌碼王(12-17觀望)預期盤整但實際波動 +2.08% → 區間假設失效，改依趨勢方向判斷"
    ]
   },
   "2002": {
    "kline": [
     "K線技術人(12-01觀望)預期盤整但實際波動 -1.69% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-01觀望)預期盤整但實際波動 -1.69% → 區間假設失效，改依趨勢方向判斷",
-    "K線技術人(12-10觀望)建議買進價 17.55 失守（最低 17.1）→ 下次建議買進價下移至 17.1 附近，買進量減半"
+    "K線技術人(12-10觀望)建議買進價 17.55 失守（最低 17.1）→ 下次建議買進價下移至 17.1 附近，買進量減半",
+    "K線技術人(12-17觀望)預期盤整但實際波動 +2.34% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chips": [
     "籌碼王(11-30看多)隔日外資反手賣超 -19,389 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方",
@@ -6832,7 +6833,8 @@
    "觸及停損": 6,
    "盤整失效": 11,
    "跳空低開": 1,
-   "看空反漲": 9
+   "看空反漲": 9,
+   "看多落空": 1
   },
   "3264": {
    "建議買進價失守": 4,
@@ -6886,7 +6888,7 @@
    "外資一日行情": 1
   },
   "2317": {
-   "盤整失效": 8,
+   "盤整失效": 9,
    "觸及停損": 2,
    "外資一日行情": 2,
    "看多落空": 6,
@@ -6917,7 +6919,7 @@
   },
   "2379": {
    "看多落空": 6,
-   "盤整失效": 22,
+   "盤整失效": 23,
    "跳空低開": 2,
    "觸及停損": 7,
    "外資一日行情": 3,
@@ -6936,12 +6938,13 @@
    "尾盤收最低": 1
   },
   "3443": {
-   "盤整失效": 24,
+   "盤整失效": 25,
    "跳空低開": 6,
    "建議買進價失守": 7,
-   "觸及停損": 13,
-   "外資一日行情": 4,
-   "看空反漲": 2
+   "觸及停損": 14,
+   "外資一日行情": 5,
+   "看空反漲": 2,
+   "看多落空": 1
   },
   "6488": {
    "看空反漲": 10,
@@ -6950,14 +6953,15 @@
    "盤整失效": 10
   },
   "2344": {
-   "盤整失效": 14,
-   "外資一日行情": 1,
+   "盤整失效": 15,
+   "外資一日行情": 2,
    "跳空低開": 1,
-   "建議買進價失守": 5,
-   "觸及停損": 7,
+   "建議買進價失守": 6,
+   "觸及停損": 8,
    "看多落空": 1,
    "看空反漲": 7,
-   "方向落差": 2
+   "方向落差": 2,
+   "尾盤收最低": 1
   },
   "8299": {
    "盤整失效": 21,
@@ -6971,7 +6975,7 @@
   },
   "2382": {
    "看多落空": 4,
-   "盤整失效": 14,
+   "盤整失效": 15,
    "觸及停損": 6,
    "建議買進價失守": 2,
    "尾盤收最低": 1,
@@ -7009,8 +7013,8 @@
   },
   "6187": {
    "建議買進價失守": 7,
-   "觸及停損": 9,
-   "盤整失效": 17,
+   "觸及停損": 10,
+   "盤整失效": 18,
    "看空反漲": 6,
    "看多落空": 2
   },
@@ -7025,7 +7029,7 @@
   "3017": {
    "跳空低開": 2,
    "外資一日行情": 3,
-   "盤整失效": 17,
+   "盤整失效": 18,
    "看多落空": 1,
    "觸及停損": 4,
    "建議買進價失守": 2,
@@ -7078,11 +7082,11 @@
    "盤整失效": 8,
    "看空反漲": 7,
    "方向落差": 1,
-   "看多落空": 2,
+   "看多落空": 3,
    "跳空低開": 2
   },
   "2395": {
-   "盤整失效": 7,
+   "盤整失效": 8,
    "看空反漲": 7,
    "跳空低開": 2
   },
@@ -7098,7 +7102,7 @@
    "方向落差": 1
   },
   "3529": {
-   "盤整失效": 11,
+   "盤整失效": 12,
    "看空反漲": 6,
    "觸及停損": 2,
    "跳空低開": 2,
@@ -7141,13 +7145,13 @@
    "盤整失效": 10,
    "看空反漲": 6,
    "跳空低開": 2,
-   "看多落空": 9,
-   "尾盤收最低": 1,
+   "看多落空": 10,
+   "尾盤收最低": 2,
    "外資一日行情": 1
   },
   "6669": {
    "看空反漲": 6,
-   "盤整失效": 1
+   "盤整失效": 2
   },
   "8046": {
    "看空反漲": 5
@@ -7164,7 +7168,7 @@
    "看空反漲": 7,
    "建議買進價失守": 1,
    "觸及停損": 1,
-   "盤整失效": 5
+   "盤整失效": 6
   },
   "3583": {
    "看空反漲": 6,
@@ -7193,7 +7197,7 @@
    "跳空低開": 1
   },
   "1519": {
-   "看空反漲": 6,
+   "看空反漲": 7,
    "盤整失效": 8,
    "觸及停損": 5,
    "看多落空": 2
@@ -7212,13 +7216,13 @@
    "看空反漲": 5,
    "建議買進價失守": 2,
    "觸及停損": 5,
-   "盤整失效": 9,
+   "盤整失效": 10,
    "看多落空": 2,
    "跳空低開": 1
   },
   "2002": {
    "看空反漲": 5,
-   "盤整失效": 5,
+   "盤整失效": 6,
    "方向落差": 2,
    "建議買進價失守": 2,
    "觸及停損": 2,
@@ -7281,7 +7285,7 @@
    "建議買進價常被跌破（2 次）：建議買進價下移一檔支撐"
   ],
   "3443": [
-   "外資常一日行情（已 4 次）：籌碼王對外資單日買超評分減半",
+   "外資常一日行情（已 5 次）：籌碼王對外資單日買超評分減半",
    "收盤後看多常遇隔日跳空低開（6 次）：首筆買進量減半、等開盤 15 分鐘",
    "建議買進價常被跌破（7 次）：建議買進價下移一檔支撐"
   ],
@@ -7289,7 +7293,8 @@
    "建議買進價常被跌破（4 次）：建議買進價下移一檔支撐"
   ],
   "2344": [
-   "建議買進價常被跌破（5 次）：建議買進價下移一檔支撐"
+   "外資常一日行情（已 2 次）：籌碼王對外資單日買超評分減半",
+   "建議買進價常被跌破（6 次）：建議買進價下移一檔支撐"
   ],
   "8299": [
    "外資常一日行情（已 3 次）：籌碼王對外資單日買超評分減半",
@@ -7349,7 +7354,8 @@
    "建議買進價常被跌破（3 次）：建議買進價下移一檔支撐"
   ],
   "2603": [
-   "收盤後看多常遇隔日跳空低開（2 次）：首筆買進量減半、等開盤 15 分鐘"
+   "收盤後看多常遇隔日跳空低開（2 次）：首筆買進量減半、等開盤 15 分鐘",
+   "盤中支撐常在尾盤失守（2 次）：13:00 前不加碼"
   ],
   "2345": [
    "收盤後看多常遇隔日跳空低開（3 次）：首筆買進量減半、等開盤 15 分鐘",
@@ -7365,13 +7371,13 @@
  "member_stats": {
   "news": {
    "name": "新聞達人",
-   "total": 48,
-   "correct": 14,
+   "total": 49,
+   "correct": 15,
    "deviated": 20,
    "wrong": 14,
-   "accuracy_pct": 29.2,
-   "recent10_pct": 20.0,
-   "last_result": "DEVIATED",
+   "accuracy_pct": 30.6,
+   "recent10_pct": 30.0,
+   "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "TAIEX",
     "date": "2026-11-26",
@@ -7380,56 +7386,56 @@
   },
   "chips": {
    "name": "籌碼王",
-   "total": 620,
-   "correct": 221,
-   "deviated": 312,
-   "wrong": 87,
-   "accuracy_pct": 35.6,
-   "recent10_pct": 40.0,
-   "last_result": "WRONG",
+   "total": 638,
+   "correct": 230,
+   "deviated": 318,
+   "wrong": 90,
+   "accuracy_pct": 36.1,
+   "recent10_pct": 50.0,
+   "last_result": "DEVIATED",
    "last_wrong": {
-    "stock_id": "2408",
-    "date": "2026-12-17",
-    "stance": "看空"
+    "stock_id": "2344",
+    "date": "2026-12-18",
+    "stance": "看多"
    }
   },
   "kline": {
    "name": "K線技術人",
-   "total": 1708,
-   "correct": 653,
-   "deviated": 788,
-   "wrong": 267,
+   "total": 1743,
+   "correct": 666,
+   "deviated": 808,
+   "wrong": 269,
    "accuracy_pct": 38.2,
-   "recent10_pct": 40.0,
+   "recent10_pct": 20.0,
    "last_result": "DEVIATED",
    "last_wrong": {
-    "stock_id": "3529",
-    "date": "2026-12-17",
+    "stock_id": "2344",
+    "date": "2026-12-18",
     "stance": "看多"
    }
   },
   "chairman": {
    "name": "巴董事長",
-   "total": 763,
-   "correct": 409,
-   "deviated": 318,
-   "wrong": 36,
-   "accuracy_pct": 53.6,
-   "recent10_pct": 30.0,
-   "last_result": "CORRECT",
+   "total": 784,
+   "correct": 417,
+   "deviated": 325,
+   "wrong": 42,
+   "accuracy_pct": 53.2,
+   "recent10_pct": 60.0,
+   "last_result": "DEVIATED",
    "last_wrong": {
-    "stock_id": "TAIEX",
-    "date": "2026-12-17",
-    "stance": "看空"
+    "stock_id": "2603",
+    "date": "2026-12-18",
+    "stance": "看多"
    }
   },
   "maga": {
    "name": "川大帝MAGA",
-   "total": 50,
-   "correct": 25,
+   "total": 52,
+   "correct": 27,
    "deviated": 15,
    "wrong": 10,
-   "accuracy_pct": 50.0,
+   "accuracy_pct": 51.9,
    "recent10_pct": 60.0,
    "last_result": "CORRECT",
    "last_wrong": {
@@ -7439,5 +7445,5 @@
    }
   }
  },
- "updated_at": "2026-12-18 12:59:44"
+ "updated_at": "2026-12-21 12:38:05"
 }
