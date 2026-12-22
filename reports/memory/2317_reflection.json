@@ -1,47 +1,86 @@
 {
   "stock_id": "2317",
   "name": "鴻海",
-  "generated_at": "2026-12-21 14:16:16",
-  "latest_bar_date": "2026-12-21",
+  "generated_at": "2026-12-22 12:13:33",
+  "latest_bar_date": "2026-12-22",
   "hits": 2,
   "gaps": 1,
   "total": 3,
-  "headline": "K線技術人：12-18 14:00 預判守 216.5 元支撐中性（當時 220），今日實際最低 220、收 225（+2.27%） -> 觸發【方向落差、支撐守住】",
+  "headline": "籌碼王：12-21 14:21 預判偏多（當時 228），今日盤中實際最低 226、現價 226.5（-0.66%） -> 觸發【方向落差】",
   "lessons": [
-    "預期盤整但實際波動 +2.27%：區間假設失效，改用趨勢方向判斷"
+    "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
   ],
   "reviews": [
     {
       "member": "chips",
       "member_name": "籌碼王",
       "source": "standby",
-      "recorded_at": "2026-12-18 13:58:02",
-      "target_date": "2026-12-21",
+      "recorded_at": "2026-12-21 14:21:44",
+      "target_date": "2026-12-22",
       "prediction": {
-        "price_at": 222.5,
+        "price_at": 228.0,
         "direction": "偏多",
         "support": null,
         "resistance": null,
         "stop_loss": null,
-        "chip_view": "法人多空分歧｜外資 5 日 +22,150 張、投信 5 日 -1,747 張",
-        "note": "法人多空分歧｜外資 5 日 +22,150 張、投信 5 日 -1,747 張"
+        "chip_view": "投信連買鎖碼（3 日）｜外資 5 日 +24,921 張、投信 5 日 +12,146 張",
+        "note": "投信連買鎖碼（3 日）｜外資 5 日 +24,921 張、投信 5 日 +12,146 張"
       },
       "actual": {
         "dates": [
-          "2026-12-21"
+          "2026-12-22"
         ],
-        "close": 225.0,
-        "low": 220.0,
-        "high": 226.5,
-        "is_partial": false,
+        "close": 226.5,
+        "low": 226.0,
+        "high": 228.0,
+        "is_partial": true,
+        "foreign_net": null,
+        "trust_net": null
+      },
+      "verdict": "落差",
+      "score": -1,
+      "return_pct": -0.66,
+      "tags": [
+        "方向落差"
+      ],
+      "gap_text": "12-21 14:21 預判偏多（當時 228），今日盤中實際最低 226、現價 226.5（-0.66%） -> 觸發【方向落差】",
+      "corrections": [
+        "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+      ]
+    },
+    {
+      "member": "kline",
+      "member_name": "K線技術人",
+      "source": "zhu_auto",
+      "recorded_at": "2026-12-21 14:00:00",
+      "target_date": "2026-12-22",
+      "prediction": {
+        "price_at": 225.0,
+        "direction": "中性",
+        "support": 217.5,
+        "resistance": 235.0,
+        "stop_loss": 213.5,
+        "chip_view": null,
+        "note": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧②回測買點｜跳空向上缺口"
+      },
+      "actual": {
+        "dates": [
+          "2026-12-22"
+        ],
+        "close": 226.5,
+        "low": 226.0,
+        "high": 228.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 1.12,
-      "tags": [],
-      "gap_text": "12-18 13:58 預判偏多（當時 222.5），今日實際最低 220、收 225（+1.12%）",
+      "return_pct": 0.67,
+      "tags": [
+        "支撐守住"
+      ],
+      "gap_text": "12-21 14:00 預判守 217.5 元支撐中性（當時 225），今日盤中實際最低 226、現價 226.5（+0.67%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -50,76 +89,37 @@
       "member": "kline",
       "member_name": "K線技術人",
       "source": "standby",
-      "recorded_at": "2026-12-18 13:58:02",
-      "target_date": "2026-12-21",
+      "recorded_at": "2026-12-21 14:21:44",
+      "target_date": "2026-12-22",
       "prediction": {
-        "price_at": 222.5,
+        "price_at": 228.0,
         "direction": "中性",
-        "support": 198.5,
-        "resistance": 217.0,
-        "stop_loss": 190.5,
+        "support": 226.5,
+        "resistance": 266.5,
+        "stop_loss": 219.5,
         "chip_view": null,
-        "note": "觀望等待底部確認"
+        "note": "跌破月線回測季線"
       },
       "actual": {
         "dates": [
-          "2026-12-21"
+          "2026-12-22"
         ],
-        "close": 225.0,
-        "low": 220.0,
-        "high": 226.5,
-        "is_partial": false,
+        "close": 226.5,
+        "low": 226.0,
+        "high": 228.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 1.12,
+      "return_pct": -0.66,
       "tags": [
-        "支撐守住",
-        "突破壓力"
+        "支撐假跌破（盤中跌破收回）"
       ],
-      "gap_text": "12-18 13:58 預判守 198.5 元支撐中性（當時 222.5），今日實際最低 220、收 225（+1.12%） -> 觸發【支撐守住、突破壓力】",
+      "gap_text": "12-21 14:21 預判守 226.5 元支撐中性（當時 228），今日盤中實際最低 226、現價 226.5（-0.66%） -> 觸發【支撐假跌破（盤中跌破收回）】",
       "corrections": [
-        "壓力 217 已突破：上修目標至下一個壓力"
-      ]
-    },
-    {
-      "member": "kline",
-      "member_name": "K線技術人",
-      "source": "zhu_auto",
-      "recorded_at": "2026-12-18 14:00:00",
-      "target_date": "2026-12-21",
-      "prediction": {
-        "price_at": 220.0,
-        "direction": "中性",
-        "support": 216.5,
-        "resistance": 235.0,
-        "stop_loss": 213.5,
-        "chip_view": null,
-        "note": "盤整趨勢｜四線空頭排列（5<10<20<60）｜葛蘭碧⑦假突破賣點｜跳空向上缺口"
-      },
-      "actual": {
-        "dates": [
-          "2026-12-21"
-        ],
-        "close": 225.0,
-        "low": 220.0,
-        "high": 226.5,
-        "is_partial": false,
-        "foreign_net": null,
-        "trust_net": null
-      },
-      "verdict": "落差",
-      "score": -1,
-      "return_pct": 2.27,
-      "tags": [
-        "方向落差",
-        "支撐守住"
-      ],
-      "gap_text": "12-18 14:00 預判守 216.5 元支撐中性（當時 220），今日實際最低 220、收 225（+2.27%） -> 觸發【方向落差、支撐守住】",
-      "corrections": [
-        "預期盤整但實際波動 +2.27%：區間假設失效，改用趨勢方向判斷"
+        "226.5 支撐盤中失守但收回：支撐有效，盤中跌破需等收盤確認"
       ]
     }
   ]

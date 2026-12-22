@@ -1,259 +1,229 @@
 {
-  "updated_at": "2026-12-21 14:16:14",
-  "errors": [
-    "Google News US ：not well-formed (invalid token): line 1, column 252"
-  ],
+  "updated_at": "2026-12-22 12:13:33",
+  "errors": [],
   "count": 25,
   "news": [
     {
-      "title": "‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How Wall Street Could Bet $100M Against Its Debt",
+      "title": "Huawei Doesn’t Have To Beat Nvidia To Take Its Customers",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 13:49",
-      "epoch": 1797832159,
-      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-coreweave-bankrupt-how-wall-street-bet-100m-debt/cNdfUg9Ra3G?.tsrc=rss",
+      "pub_date": "2026-12-22 11:50",
+      "epoch": 1797911400,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVG5FQjdCVVUtV1REMThXVk5MVmRZNHBERHQwTjB0Z0hoX3lyeTZ4cXQweHVmdVY0RWpRMXA3VmtKYk5fQUt1NWQzMUVvWENyNnl3ZEU4ck9mQzRBVWd4VmlvVHNkeExENGp1Wmx5Z241TnNGVTlsd0QtXzVIaDBZa2U3cVFTRDJEb3VzQnNsSFRicXl3?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia’s $13 billion Hugging Face deal faces fresh scrutiny: Why US senators are concerned",
+      "source": "Open Magazine",
+      "pub_date": "2026-12-22 11:49",
+      "epoch": 1797911369,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRVNlVEVUWHdTQnV2Rjh3aTNpS19UWjJIdFpuNVFVSER2MkZ6SHBFNWFVXzAwVkx3X3RwS2c1RXBsUDJ1eFJBLW5CS3hsbERYRmNFWkMxN1NOdFpUQ2hWdkpubG9fa2ZPOVBfdkRzTFBvNzRLaUlhc3oxUm1wRHRPWlkwZ3J2VE5RQk1ualhvRU5VMU9wX1RvX09TMlJ5QkQ4TW13eFUwZ0VJYS1XY3R6MUJaa0RqQWRseFdiTnBn?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "3 Unstoppable Semiconductor Stocks to Buy Hand Over Fist for 2027",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-22 11:20",
+      "epoch": 1797909602,
+      "url": "https://www.fool.com/investing/2026/12/21/3-unstoppable-semiconductor-stocks-to-buy-hand-over-fist-for-2027/?.tsrc=rss",
+      "symbols": [
+        "TSM"
+      ]
+    },
+    {
+      "title": "EXPLAINED | US Congress targets China's AI chips. Why are Nvidia and America's own allies worried?",
+      "source": "Open Magazine",
+      "pub_date": "2026-12-22 11:00",
+      "epoch": 1797908459,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbFo4VWhTd3JoQW9KbXlZNy1wU09WbDN5VXJEYlBTQVQtTENHMnZFd2dMWGF4NHpMZHptbm4wQXl2SzlxNUlFblNYZXZ4VE1zaTlyWHowcG9ocUswUFVva2ZxSWJBUllXZUZnOUpzZ2staWpiZy1Cb2ZKb2VHNE9vLVNObkhncVg3VlNCeElBQlk3VV80ZjI1akR5bko4S21mSFhaaHpCWmNJQUp4OWZzWXFpM0Yyajh4SXRLWXdZNVY2a3Q0?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Why Did 'Big Short' Michael Burry Exit Nvidia Call Options in Less Than a Week?",
+      "source": "NewsBreak: Local News & Alerts",
+      "pub_date": "2026-12-22 10:57",
+      "epoch": 1797908273,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNHhyM3pKTWZGQzFLRlpFSHFPVDdPRnkzU0V0bUdPZ204UUdSamxkR3Z3N2otaVRlSlRwVUp4di1MTmd1MGVBWGdBakZYWVNrZzVNWmZzSm9GSEtXbWF2T1F2YjVXWXNROVQxMGRfV2VWaWxKdDV2WUZHbUt0VnNzSm9kdWpLNWZ0ZF9tUDh0anVmZnYzbk1LS1BYMjRkUEFnMVVmRGlpQ2xaNE8wR3A3WFZ6Z2x2TmIyeWlzVzRPOHQtX2dxTlBiMndtcGZ5WnVuTjlN?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Will Netflix Bounce Back in 2027? Hollywood Execs Think It's a Buy.",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-22 10:50",
+      "epoch": 1797907802,
+      "url": "https://www.fool.com/investing/2026/12/21/will-netflix-bounce-back-in-2027-hollywood-execs-think-it-s-a-buy/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "What ASML (ENXTAM:ASML) Holders Got Right",
+      "title": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 13:08",
-      "epoch": 1797829703,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asml-enxtam-asml-holders-got-050823861.html?.tsrc=rss",
+      "pub_date": "2026-12-22 10:49",
+      "epoch": 1797907777,
+      "url": "https://stocktwits.com/news-articles/markets/equity/chip-stocks-are-falling-on-new-china-export-rules/cNdW6pqRaEq?.tsrc=rss",
       "symbols": [
         "ASML"
       ]
     },
     {
-      "title": "Nvidia stock faces an $80 billion question",
+      "title": "Micron’s HBM Memory Is Sold Out for 2027: $63.61B Quarter",
+      "source": "shattered.io",
+      "pub_date": "2026-12-22 10:33",
+      "epoch": 1797906805,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNejU1STdwTHdRRDMwNnlCLUY1eHpVbC16OHM0Y1RwQm9ta3Q5cDl5SzhmTzdnTzRhelpuRHZrbFlXQVY0QTROY3dkNE0tci1DaXRFQ1FfTVdrLTJLa0hSZTFnMUEyeU5uS3FYb29WOS1ZWmE2bHhvb2VROVQ2dWtEb05ieHlvZkJxWXd3R0tFbDc?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "2 men in thwarted $200 million Nvidia heist tried to foil tailing security detail, authorities say",
+      "source": "San Bernardino Sun",
+      "pub_date": "2026-12-22 10:27",
+      "epoch": 1797906426,
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOa3kwb0hLR1VmYy15Mm5ScnAzMWZWUnlXQWN5UUh4NTF4MnVKQklkRjc2ZWt5bFBlbVFZZWw3NHNzY25udEdHMnFXTUlOR01rUWtFdGZCTzJTSm1ZWEpsVEFYS2Q0aFZDdVVSRW4xVHM2dE91b0F2blVaSkR0bUczMTY0SDRLdXF0TDk1NkxiWlJOY3c0cEJZYU5XZVRlcHo4WDVZUVU5SGZUQ2wxdllNRnh3Q0VmSWpBNG9XdThMZkY5LXdSNnJjYUV3?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Moonshot Unveils New AI Model With Focus on Speed, Affordability",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 13:03",
-      "epoch": 1797829380,
-      "url": "https://www.thestreet.com/investing/stocks/nvidia-stock-faces-an-80-billion-question?.tsrc=rss",
+      "pub_date": "2026-12-22 10:21",
+      "epoch": 1797906090,
+      "url": "https://finance.yahoo.com/technology/ai/articles/moonshot-unveils-ai-model-focus-022130728.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Home Depot Stock in 2030: The Bull, Base, and Bear Cases",
+      "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 12:50",
-      "epoch": 1797828602,
-      "url": "https://www.fool.com/investing/2026/12/20/home-depot-stock-in-2030-the-bull-base-and-bear-cases/?.tsrc=rss",
+      "pub_date": "2026-12-22 10:15",
+      "epoch": 1797905743,
+      "url": "https://stocktwits.com/news-articles/markets/equity/2027-stocks-to-watch-avgo-lhx-clx-lpla-dvn-morningstar/cNdWCu6RaEo?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Advanced Micro Devices (AMD) Forms Enterprise AI And Hybrid Cloud Alliance",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 12:21",
-      "epoch": 1797826911,
-      "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-forms-042151469.html?.tsrc=rss",
-      "symbols": [
-        "AMD"
-      ]
+      "title": "EXPLAINED | Jensen Huang’s third apology in 43 days. Can Nvidia’s boss win back his employees’ trust?",
+      "source": "Open Magazine",
+      "pub_date": "2026-12-22 10:13",
+      "epoch": 1797905596,
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQR1E0SWdxUHZsZFNjajVtdU9lVDlKa3A1S0dYSUVZN3owaTFrMGUycnRzU2M3WE40azNSa0l1c0pxdHJac24yMVB4czRIT1Y0NlZJdjF6VVRFVWQ3Nk9kcE12X0l4ZHFOeWxzdVUxS0EySTM2UlZJbmRSdU9RdUp3VVB1eVNPbFNqbUNFb0tnX0dUS25jbkYtYTlkaEk4ZW9md3J3Tkd0NzF2Tmh4OHlKeTQ1Y3U4Y04yQ19HQVhCQWxxLXZCMDJoX2I0dzNxdw?oc=5",
+      "symbols": []
     },
     {
-      "title": "A Once-in-a-Decade Opportunity: 1 Dividend King Trading at Its Lowest Price Since 2013",
+      "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 12:20",
-      "epoch": 1797826802,
-      "url": "https://www.fool.com/investing/2026/12/20/a-once-in-a-decade-opportunity-1-dividend-king-trading-at-its-lowest-price-since-2013/?.tsrc=rss",
+      "pub_date": "2026-12-22 10:07",
+      "epoch": 1797905262,
+      "url": "https://finance.yahoo.com/technology/articles/congress-unanimously-passes-sweeping-china-020742365.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 11:42",
-      "epoch": 1797824524,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
+      "title": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase",
+      "source": "Reuters",
+      "pub_date": "2026-12-22 10:05",
+      "epoch": 1797905122,
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
+      "symbols": []
     },
     {
-      "title": "Nvidia’s Chips Rental Model Could Offer ‘Substantially More Attractive Economics,’ Bernstein Says – As AI Export Rules Face House Test On Monday",
+      "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 11:31",
-      "epoch": 1797823869,
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-chips-rental-model-could-offer-substantially-more-attractive-economics-bernstein-says-as-ai-export-rules-face-house-test-on-monday/cNdfuYSRadM?.tsrc=rss",
+      "pub_date": "2026-12-22 09:43",
+      "epoch": 1797903782,
+      "url": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Bernie Sanders Says 'Extraordinary Danger' to Humanity Demands AI Nationalization: Calls Out 'Irresponsible and Greedy Big Tech Oligarchs'",
+      "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 11:30",
-      "epoch": 1797823804,
-      "url": "https://finance.yahoo.com/technology/ai/articles/bernie-sanders-says-extraordinary-danger-033004064.html?.tsrc=rss",
+      "pub_date": "2026-12-22 09:43",
+      "epoch": 1797903782,
+      "url": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Jim Cramer names 3 crushed stocks to buy amid market sell-off",
+      "title": "Cathie Wood Adds Archer After Air Taxi Stock’s Brutal Year, Trims Nvidia, Amazon, Palantir and Meta",
+      "source": "Benzinga",
+      "pub_date": "2026-12-22 09:40",
+      "epoch": 1797903605,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWG43Qk16OEw2WjN0QklobmtBYzdmMVRwWFhwUE4xd20zbkpwZkdqX2pubGQxS3VVb1dCNUU1ZGItSDNuUkxrVnBCLURBQ2lUZ3JpQUZOUWw4QUJVWUxScFlUR1NCN2lhSTZVa204LWFFckdHalJmTzIxNU1idldrcXVvUngzaVV3dFVTRmZzRVg4OTFJUk5zRFBqUnJQMWdXNkFDajh6aUZ5OWJYNmZRVkxkRzNZdkd5REs1LTFjNzgzd3RLOFJv?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia faces uncertain future as Senate targets AI exports",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 10:47",
-      "epoch": 1797821220,
-      "url": "https://www.thestreet.com/investing/stocks/jim-cramer-3-crushed-stocks-buy-market-sell-off?.tsrc=rss",
+      "pub_date": "2026-12-22 09:37",
+      "epoch": 1797903420,
+      "url": "https://www.thestreet.com/investing/nvidia-senate-ai-chip-exports?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Asian stocks start week on front foot to extend rebound",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "source": "BBC",
+      "pub_date": "2026-12-22 09:35",
+      "epoch": 1797903315,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Howard Lutnick gives Nvidia stock investors a reason to cheer",
+      "source": "TheStreet",
+      "pub_date": "2026-12-22 09:33",
+      "epoch": 1797903180,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcmxYMDFNSE5UOTZCczNNdnhfc0VwMUNNSjVzY3U3bkRlS3ZpMWR1UzdqNVNxOXlGTjAwaUhlS0xvSjdVbVJFTzNMdXdxUnlaUXhhVTdvMVV6OHh1aWlneVRKY0I3Tjc0bi1ZWnpMcmZQN2dDQnpyeld4ZHZxSmJrTFpjMEF0ZjVRMUtkQWVFR3BWeWFyaWh2X2cwb2hSY0pYaWFWNmJPQXJDaHlocDhlQndqeEJpTTRuLTZLaklWemtmUTh1?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 10:38",
-      "epoch": 1797820727,
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html?.tsrc=rss",
+      "pub_date": "2026-12-22 09:20",
+      "epoch": 1797902402,
+      "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap?",
+      "title": "Why Beyond Meat Stock Skyrocketed by Almost 10% Today",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 10:31",
-      "epoch": 1797820261,
-      "url": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-down-48-is-it-a-no-brainer-buy-at-usd125-or-a-value-trap/?.tsrc=rss",
+      "pub_date": "2026-12-22 09:14",
+      "epoch": 1797902080,
+      "url": "https://www.fool.com/investing/2026/12/21/why-beyond-meat-stock-skyrocketed-by-almost-10-today/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 10:23",
-      "epoch": 1797819781,
-      "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tesla-granny-shot-musk-used-model-s-and-x-outpricing-new-ones/cNdfsD4Rad8?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
+      "title": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+      "source": "The Japan Times",
+      "pub_date": "2026-12-22 09:13",
+      "epoch": 1797901980,
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYndvX0tEaTYtUUV0cHViemQ3QXlrUm9WUnRCbVJNdWMxY3k5dHFJdmMxXy1kSkt2alpLbHJlUDZzQ2YtSFVWdGRBQlE1aFFrZWIta3lfOWVvY3UwdXRwSTJFbTUyZjFfNmFNcTBvY1RqNFpLYWxEOFVRZlVfdFRMTHBnd3BzZkxKblZZNQ?oc=5",
+      "symbols": []
     },
     {
-      "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 10:20",
-      "epoch": 1797819658,
-      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
+      "title": "Davido Claims He Made Over $1 Million on NVIDIA Stocks After Jensen Huang Was Reinstated as CEO",
+      "source": "Complex",
+      "pub_date": "2026-12-22 09:00",
+      "epoch": 1797901221,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaFFQbVFsdWJZZ19zVEdqdFBnbHppVWlib3pWb1FCV0tYc0xWRndmVElNZV85alh1VW44dEMyS0N4NWY3MEJNMkZtem1HVXM3cFRydGJKdmx0OENzVm5TTmVSb21rbkF6b00wMWdMOWdaVHg5bnI0eDdOZFRkWHhmMjZrcw?oc=5",
+      "symbols": []
     },
     {
-      "title": "Citadel Turns ‘Bull-ai-sh’ On AI For First Time Since Summer – Sees AI Agents Driving 2027",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 10:20",
-      "epoch": 1797819648,
-      "url": "https://stocktwits.com/news-articles/markets/equity/citadel-turns-bull-ai-sh-on-ai-for-first-time-since-summer-sees-ai-agents-driving-2027/cNdfsuPRadn?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "5 Blue-Chip Dividend Stocks I Think Are Worth Holding for 2027 and Beyond",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 10:13",
-      "epoch": 1797819181,
-      "url": "https://www.fool.com/investing/2026/12/20/5-blue-chip-dividend-stocks-i-think-are-worth-holding-for-2027-and-beyond/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 10:05",
-      "epoch": 1797818735,
-      "url": "https://247wallst.com/personal-finance/2026/12/20/he-moves-300000-of-his-401k-out-of-ai-stocks-and-into-copper-to-escape-the-hype-copper-sinks-nearly-20-anyway-because-the-metal-was-riding-the-same-bet/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 09:09",
-      "epoch": 1797815362,
-      "url": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Sandisk (SNDK) Stock Falls As Weak NAND Outlook Hits Chip Sector",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 07:10",
-      "epoch": 1797808236,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-stock-falls-weak-231036946.html?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Micron CEO drops a bombshell after Micron’s huge earnings beat",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 05:40",
-      "epoch": 1797802856,
-      "url": "https://www.thestreet.com/investing/stocks/mu-micron-ceo-sanjay-mehrotra-says-data-center-demand-is-stronger-than-the-company-projected?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 05:20",
-      "epoch": 1797801602,
-      "url": "https://www.fool.com/investing/2026/12/20/spacexs-2-biggest-ai-customers-pay-it-billions-of-dollars-a-year-heres-what-happens-to-the-stock-if-ai-spending-stalls/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 05:07",
-      "epoch": 1797800823,
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AI Has “Just Elongated the Cycle” for Memory, per Bloomberg Intelligence. Micron Hasn’t Escaped the Boom and Bust",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 03:21",
-      "epoch": 1797794501,
-      "url": "https://www.tikr.com/blog/ai-has-just-elongated-the-cycle-for-memory-per-bloomberg-intelligence-micron-hasnt-escaped-the-boom-and-bust?ref=yahoofinance&tlnk=yf-261220-m9h524x9&.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Apple Has Given Micron an $8.5 Billion Opportunity. 3 Missing Details Matter for MU Stock.",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 02:30",
-      "epoch": 1797791403,
-      "url": "https://www.barchart.com/story/news/9372424/apple-has-given-micron-an-8-5-billion-opportunity-3-missing-details-matter-for-mu-stock?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-21 02:29",
-      "epoch": 1797791382,
-      "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
+      "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+      "source": "KSLA",
+      "pub_date": "2026-12-22 08:55",
+      "epoch": 1797900900,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOal91RWhNRDBPMEJxTTQ4cUJwTGE4aEVoOUlqWlphTDNjdnc5aEswcFNfSGkyclhMT0dEN2paOU1PZHpIM013UFJtMWJ0bWRjWk5kaVB6RVVQNUxhZFhqMGpwM1NpOFpyWF9BUXBUM3VPUmlMNFZrMFJ0WU50NWRkTXBaSzVhYms1V0VLWm9FTVFHNGZaT1M2QVJ1Yk9zN3kyYlYxQU5n0gG6AUFVX3lxTE5Oc0R0WGlJd1BiTUMxSlQtc19QX0RpYmszT3FnU2JOZVpGWlB2eEVsM1hJaFpoYmQ1M2FjbVFYY2tJVHA0QWN5OFdsazYtNjhPdkVCbnYwOHBSTVFlUW9iWVFWd1YtemVSYXhsTHZyaFRkTnl3bW1MVnY5UUlsX2dXbUhmMUs5aWFsZlRHQzhaRTZqRVVpMGtJX1l5RUc5Z09KRVlSOHZNMFYtNENGSEE1VFItWDVudUc3QQ?oc=5",
+      "symbols": []
     }
   ]
 }
