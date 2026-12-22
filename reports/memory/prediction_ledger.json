@@ -49248,7 +49248,58 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "加權指數技術面仍處空頭架構，雖然昨日強彈收在39520.69點站上月線(39105.44點)，但在費半回檔與設備股重挫拖累下，下一交易日預判將面臨回測震盪，關鍵壓力看39550點，關鍵支撐看月線39105點及現價區域39082點。"
+    },
+    {
+      "key": "maga|TAIEX|premarket|2026-12-22 15:03:11",
+      "member": "maga",
+      "member_name": "川大帝MAGA",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-22 15:03:11",
+      "target_date": "2026-12-23",
+      "price_at": 38667.48828125,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "費半 -0.67%、TSM 溢價 10.52%"
+    },
+    {
+      "key": "chairman|TAIEX|premarket|2026-12-22 15:03:11",
+      "member": "chairman",
+      "member_name": "巴董事長",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-22 15:03:11",
+      "target_date": "2026-12-23",
+      "price_at": 38667.48828125,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "加權指數目前處於跌破月線(39032.69點)之空頭趨勢，下一交易日預判區間震盪偏弱，關鍵下檔支撐為前低38549點，上方壓力為月線39032點，若開盤反彈無法站回38900點則仍有下探測底風險。"
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-22 15:02:18",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-22 15:02:18",
+      "target_date": "2026-12-23",
+      "price_at": 38667.48828125,
+      "direction": "偏空",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "偏空警戒：大盤重挫853點摜破月線且AI成長動能遭市場重新檢視，短線需防範修正賣壓延續。"
     }
   ],
-  "updated_at": "2026-12-22 12:15:28"
+  "updated_at": "2026-12-22 15:03:11"
 }
