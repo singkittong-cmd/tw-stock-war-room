@@ -50829,7 +50829,58 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "預計下一交易日台股將開低走低，下方關鍵支撐觀察 36800 點，上方壓力下移至 37800 點。"
+    },
+    {
+      "key": "maga|TAIEX|premarket|2026-12-23 14:31:30",
+      "member": "maga",
+      "member_name": "川大帝MAGA",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-23 14:31:30",
+      "target_date": "2026-12-24",
+      "price_at": 37271.12890625,
+      "direction": "偏空",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "費半 -4.57%、TSM 溢價 11.3%"
+    },
+    {
+      "key": "chairman|TAIEX|premarket|2026-12-23 14:31:30",
+      "member": "chairman",
+      "member_name": "巴董事長",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-23 14:31:30",
+      "target_date": "2026-12-24",
+      "price_at": 37271.12890625,
+      "direction": "中性",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": null
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-23 14:33:44",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-23 14:33:44",
+      "target_date": "2026-12-24",
+      "price_at": 37271.12890625,
+      "direction": "偏空",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "偏空警戒：美晶片管制升級引發台股權值股血洗，大盤失守三萬八，資金轉向資安、網通避險。"
     }
   ],
-  "updated_at": "2026-12-23 11:41:05"
+  "updated_at": "2026-12-23 14:33:44"
 }
