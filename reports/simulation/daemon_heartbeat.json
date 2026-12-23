@@ -5,35 +5,42 @@
   "autopilot_mode": "cloud_master",
   "started_at": "2026-12-22 09:31:09",
   "date": "2026-12-23",
-  "scans_today": 60,
-  "triggers_today": 1,
-  "meetings_today": 1,
-  "trades_today": 1,
-  "cooldowns": {},
-  "patrol_slot_done": 0,
+  "scans_today": 588,
+  "triggers_today": 13,
+  "meetings_today": 13,
+  "trades_today": 2,
+  "cooldowns": {
+    "2603": "2026-12-23 11:41:47",
+    "1216": "2026-12-23 11:41:47"
+  },
+  "patrol_slot_done": 7,
   "daily_close_settled_date": "2026-12-14",
   "last_trigger": {
-    "at": "2026-12-23 09:15:13",
+    "at": "2026-12-23 11:41:47",
     "items": [
       {
-        "type": "PATROL",
-        "stock_id": null,
-        "text": "09:15 定時巡檢盤面強勢突破機會",
-        "label": "🕒 定時巡檢"
+        "type": "HIT_ENTRY",
+        "stock_id": "2603",
+        "text": "長榮 現價 257.0 達建議買進價、五檔委買比 1.34",
+        "label": "🎯 達建議買進價"
+      },
+      {
+        "type": "HIT_ENTRY",
+        "stock_id": "1216",
+        "text": "統一 現價 76.8 達建議買進價、五檔委買比 1.98",
+        "label": "🎯 達建議買進價"
       }
     ]
   },
   "last_meeting": {
-    "at": "2026-12-23 09:15:13",
-    "trigger": "🕒 定時巡檢",
+    "at": "2026-12-23 11:41:47",
+    "trigger": "🎯 達建議買進價 2603、🎯 達建議買進價 1216",
     "executed": 1,
     "rejected": 0,
     "engine": "gemini",
-    "total_equity": 934971,
-    "errors": [
-      "零股報價：零股 MIS 暫停使用（連線失敗冷卻中）：ReadTimeout: HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=2.5)"
-    ],
-    "elapsed_sec": 18.4
+    "total_equity": 931892,
+    "errors": [],
+    "elapsed_sec": 64.7
   },
   "last_settlement": {
     "date": "2026-12-14",
@@ -57,25 +64,23 @@
     "latency_sec": 1.18
   },
   "last_sync": {
-    "at": "2026-12-22 12:03:25",
+    "at": "2026-12-23 09:15:47",
     "what": "成交後寫回帳本",
     "ok": true,
-    "detail": "660a515"
+    "detail": "75bad83"
   },
   "last_error": null,
-  "last_heartbeat": "2026-12-23 09:15:33",
+  "last_heartbeat": "2026-12-23 11:42:55",
   "phase": "TRADING",
   "status": "⚡ TRADING (盤中背景自動盯盤中，每 15 秒更新報價並檢查進出場，一路跑到 13:30 收盤)",
   "auto_trade_enabled": true,
   "provider": "gemini",
   "next_open": "2026-12-24 09:00:00",
   "prefetch_done": "streamlit_cloud|2026-12-23",
-  "last_tick_at": "2026-12-23 09:15:13",
-  "last_tick_elapsed_sec": 0.73,
-  "last_scan_errors": [
-    "零股報價：零股 MIS 暫停使用（連線失敗冷卻中）：ReadTimeout: HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=2.5)"
-  ],
-  "total_equity": 934292,
-  "holdings_count": 2,
+  "last_tick_at": "2026-12-23 11:41:47",
+  "last_tick_elapsed_sec": 3.1,
+  "last_scan_errors": [],
+  "total_equity": 932571,
+  "holdings_count": 1,
   "quote_delay": null
 }
