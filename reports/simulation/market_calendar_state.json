@@ -1,9 +1,9 @@
 {
-  "verified_open": "2026-12-22",
+  "verified_open": "2026-12-23",
   "last_probe": {
-    "at": "2026-12-22 09:31:09",
+    "at": "2026-12-23 09:12:08",
     "closed": false,
-    "evidence": "MIS 失敗：MISError；Yahoo 2330 最後成交日 2026-12-22",
-    "source": "yahoo"
+    "evidence": "MIS 2330 量 3968、加權指數量 0",
+    "source": "mis"
   }
 }
