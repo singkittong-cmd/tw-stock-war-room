@@ -1,228 +1,258 @@
 {
-  "updated_at": "2026-12-22 15:01:01",
-  "errors": [],
+  "updated_at": "2026-12-23 11:40:47",
+  "errors": [
+    "Google News US ：not well-formed (invalid token): line 1, column 252"
+  ],
   "count": 25,
   "news": [
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "source": "BBC",
-      "pub_date": "2026-12-22 14:54",
-      "epoch": 1797922491,
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
-      "source": "Reuters",
-      "pub_date": "2026-12-22 14:47",
-      "epoch": 1797922033,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+      "title": "Asian markets split as Trump weighs chip bill veto",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 14:45",
-      "epoch": 1797921907,
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d?.tsrc=rss",
+      "pub_date": "2026-12-23 11:01",
+      "epoch": 1797994909,
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Chip Operating Margins Are Forecast to Hit 60% Next Year, “Double the Previous Peak,” Podcast Says. Can Nvidia Hold Them?",
+      "title": "5 Stocks I'm Most Excited to Own in 2027",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 14:43",
-      "epoch": 1797921784,
-      "url": "https://www.tikr.com/blog/chip-operating-margins-are-forecast-to-hit-60-next-year-double-the-previous-peak-podcast-says-can-nvidia-hold-them?ref=yahoofinance&tlnk=yf-261222-4wq3xcqq&.tsrc=rss",
+      "pub_date": "2026-12-23 10:50",
+      "epoch": 1797994202,
+      "url": "https://www.fool.com/investing/2026/12/22/5-stocks-im-most-excited-to-own-in-2027/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Is Broadcom a Millionaire-Maker Stock?",
+      "title": "Strategy's Michael Saylor Opposes a Mandatory Post-Quantum Upgrade For Bitcoin. Here's Why He's [Right/Wrong].",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 14:20",
-      "epoch": 1797920402,
-      "url": "https://www.fool.com/investing/2026/12/22/is-broadcom-a-millionaire-maker-stock/?.tsrc=rss",
+      "pub_date": "2026-12-23 10:50",
+      "epoch": 1797994202,
+      "url": "https://www.fool.com/investing/2026/12/22/strategy-s-michael-saylor-opposes-a-mandatory-post-quantum-upgrade-for-bitcoin-here-s-why-he-s-right-wrong/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Michael Burry Vs. Steve Eisman — The ‘Big Short’ Investors Saw Trouble In AI Stocks But Had Very Different NVDA, MU And AAPL Bets In 2026",
+      "title": "3 Chip Stocks With Lower China Revenue Exposure After New US Export Rules",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 14:15",
-      "epoch": 1797920106,
-      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-steve-eisman-nvidia-micron-apple-2026-stock-bets/cNdh37lRa4R?.tsrc=rss",
+      "pub_date": "2026-12-23 10:09",
+      "epoch": 1797991767,
+      "url": "https://finance.yahoo.com/technology/articles/3-chip-stocks-lower-china-020927735.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Nvidia Through VOO: About $108,000 Per $2 Million",
-      "source": "Trefis",
-      "pub_date": "2026-12-22 14:07",
-      "epoch": 1797919648,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWk5DVS1COGtTdUljemJyM2E2UkxhYW9ENmwzeUM2MEtFMldVTkIxMmRtNkNJUmsxWFVqTUd1dWZUOEplWkIxVERSU3lOYk83R0lzQWxGTlZlZDdhNVFEWkd6TVl0VHhIaUtlaFNaZnBiY3o4ZGdiY2xfb214OHVVWDZWZ2dMcUVDRVdIY2VFZF9QNTl4d2VvMW9feWxJaDVaTS1OVkhLdFJCRHpsVFVndFEyTnlyQV84Z1hIeG53?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "AI: The Unintended Consequences of the Nvidia Hunt. AI-RTZ #1308",
-      "source": "AI: Reset to Zero",
-      "pub_date": "2026-12-22 14:02",
-      "epoch": 1797919351,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GaVJCb3lFUW9mOFk4aExmMHlpY2ZCZE9DelVuSGszMXBLUVZ5T19mTkhnRnJoZVh5emRkTk85dXVaV1g5VEFiT29jUDRfTmx6TC1BdzNENlJwTDRfTkRQWTFwWks4ZVVHTHdkRUVEdnBoM3Z2bGNZci1NUU9wVXc?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia’s Jensen Huang stresses US national security in letter to staff",
-      "source": "South China Morning Post",
-      "pub_date": "2026-12-22 14:00",
-      "epoch": 1797919221,
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMHQzZGJJOE9yLXhoYXFFQXBRakkyMmdQWVNSWkdMY09oeERwYU9RUVhPX043TE15OC1oZ2NGT1JMazgtSzEyNHFBV1hJekVBaE5pN0xHOWltaTF0SkxwUWp5OWwtRWZ6cVllWVVZNDhjQUlPSFZPMS1MQkM1Rmd1djV4SjJBTHFnQ3phSm5PWm5QU0oyLTJlcEo3ejY2SXdpVkJMUVlmekpnM19VdnFMd2hPeElSamvSAbcBQVVfeXFMTnBTUkRQWjlJRjJGOXlubHlxUXNxeTFqQXZCb2haMS1LSHpjLTdwSkppeWRxaVJhSl8xcFVQWExOc2tuSXFrSVgtQ1VmUnNjUGxRZDRZTV9JbUp0NDJGMW9VNjhzN054ZzBqTVJJSUJrS0trbFBSWXRpRnpfVlhESGZmODhtV0VjdGo5MF9vbFN5LXlPZGdoSlNaR3NBMGdoTUhuVkFSQW03WEtRTk1iUzVrVTRYVmdv?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "TSMC's Roger Luo: N4A expected to be ready by end of 2026",
-      "source": "Gasgoo",
-      "pub_date": "2026-12-22 13:46",
-      "epoch": 1797918369,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjRsWjdQR1h1N085Y29LdHBUYWtodXpzSjJrcER4RnZGdXR3U0VwZHBzUHlPRm42V1EzSkF0SGRDYzlrZmhwaXZDLXdZM0tDZUlDWkctUFl6bTJQVWVfWGdHVzdVZzFOVm5HNlg0Vk5XRFJJYkhMQ1Z5azY0QTAzS3B3dllvRnBxRm55MXJaT2hVaDVzOTFYSmFSYnRuYkFIbktjUUFBbkV2Rjhvb21CenpvZ0lhb25r?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
-      "source": "The New York Times",
-      "pub_date": "2026-12-22 13:42",
-      "epoch": 1797918120,
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE42UnZCbTNOeW5WdkpxN1JpM2RiT3B3MnIxazFHZjhnVFNYc2xjYWlkd2I4eTNRSTY2eDNhM0lOdjVUZ0w2ak1zUzhIV094U1hzU2NsX2k2QzlfWXp3eTBjNVBOMVlLMXIxLVdjLU9sOHJxdldfb0Y5Y3VjdllJUQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "New details in IE Nvidia chip theft operation as judge raises suspects' bail to $500K",
-      "source": "ABC7 Los Angeles",
-      "pub_date": "2026-12-22 13:41",
-      "epoch": 1797918070,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYndPYUlQWTBuajJkYkRpbGtFU2dVb2MyM3M1ck0tRVNPNUU4MnhnX19VbURaMEttbTIySUtRVlBLbUFxTHFSM1FBWXFXdVZEemJ2TTJKQnVrOUtRN1E3dUJQQUdYaGE5SkVYbGw4RTY2ZkJSM2N6SWg3c0VSMXhISVB4T1FGUExWeDdqcE1PNmhRY3UxWnhlUjJTWDQ3Vzc3YTdyNFlR0gGrAUFVX3lxTFB2TEM5SDZVeTExUVMzbVJzX0RTSFhPZUxFVFhVN05IYU9ZRWJpelY2a3BoYVFTVkkwalFYYmZaaG1yNWhuMUo5aFRJcUMwOFFuR1BoQWNaQkJXeXdfX1NuV1ZlVnBXRUlxZFRsQWhaWElFSEY5dXduTWYwVkNQb2JCTDhYVG9CRWJCV2tiWjZyOGx2RGpzNnMwNXh5dzU2Y3hPdGlYQjI5cTRlSQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "AI Chip Curbs Passed by Congress in Backlash to Nvidia Scandal",
-      "source": "Bloomberg.com",
-      "pub_date": "2026-12-22 13:27",
-      "epoch": 1797917220,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQWZ1c2g4M1huaEFLQUlTNXFlZHFCQ245RzRQeWpUN19VanV6LUZPOXNrak9OTjVoaGJ3Uy1IWVFvaTNmTlpwOTFQcWVOSjh6UEM2dWhGWGJQRUNqbERaOFNyak1rWUdIN0EyUC1NcDV3aldJYl9Sd1A1bzBDUnRCOXNmTEtxNnQ5MGRYUnBpX0VnMTRfZmNjbmFHb2VlQWpueWZHclFPOWZPYWJvTnBFREx6QQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
+      "title": "Should You Buy Astera Labs Stock Now Or Wait?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 13:18",
-      "epoch": 1797916730,
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-051850990.html?.tsrc=rss",
+      "pub_date": "2026-12-23 09:43",
+      "epoch": 1797990189,
+      "url": "https://www.trefis.com/stock/alab/articles/637567/should-you-buy-astera-labs-stock-now-or-wait/2026-12-22?.tsrc=rss",
+      "symbols": [
+        "AVGO"
+      ]
+    },
+    {
+      "title": "Talk Went From “AI Infrastructure Shortages Through 2031” to Falling Spot Prices, per Dan Niles. Micron’s Floors Matter Now",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 09:30",
+      "epoch": 1797989458,
+      "url": "https://www.tikr.com/blog/talk-went-from-ai-infrastructure-shortages-through-2031-to-falling-spot-prices-per-dan-niles-microns-floors-matter-now?ref=yahoofinance&tlnk=yf-261222-6gfhr8w5&.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Strategist picks Chevron & Pfizer for dividends as S&P risks rise",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 09:21",
+      "epoch": 1797988887,
+      "url": "https://www.thestreet.com/investing/chevron-pfizer-could-offer-income-security-as-sp-500-risks-rise?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Caught Out By NVIDIA's Fall? Here's What Bears Saw",
+      "title": "Prediction: Sandisk Stock Will Skyrocket in 2027 After This Incredible News From Micron Technology",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 13:10",
-      "epoch": 1797916221,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/caught-nvidias-fall-heres-bears-051021009.html?.tsrc=rss",
+      "pub_date": "2026-12-23 09:20",
+      "epoch": 1797988802,
+      "url": "https://www.fool.com/investing/2026/12/22/prediction-sandisk-stock-will-skyrocket-in-2027-after-this-incredible-news-from-micron-technology/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Tansun Hit With $280K Fine Over Nvidia Chip Disclosure",
-      "source": "shattered.io",
-      "pub_date": "2026-12-22 13:05",
-      "epoch": 1797915949,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkkwNkU5bmRoY3NQdnBiNE9jOGk4QTFydnlvYm4zSFYwMm1iWTREdFJ1ODFmVko2ZzJNSzFzb0dmY01hYllOMTJlREp5aTZiTmFhOURmUjlLZm42X054SE00bzhsLUxPclM3Zmg0X0hScUk2S0ZpYW55a0xiUjJuXzFfMGxZOVo5b0lKODVJVXpiWDNZ?oc=5",
-      "symbols": []
+      "title": "Micron Technology (MU) After The House Passed New AI Chip Export Controls",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 09:10",
+      "epoch": 1797988238,
+      "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-house-passed-011038255.html?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
     },
     {
-      "title": "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
+      "title": "Lululemon vs. Nike: Which Beaten-Down Stock Is the Better Buy for 2027?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 13:04",
-      "epoch": 1797915843,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/china-fines-fintech-firm-tansun-050403584.html?.tsrc=rss",
+      "pub_date": "2026-12-23 09:05",
+      "epoch": 1797987902,
+      "url": "https://www.fool.com/investing/2026/12/22/lululemon-vs-nike-which-beaten-down-stock-is-the-better-buy-for-2027/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "A $200M Nvidia chip heist exposes a growing weak link in the AI supply chain",
-      "source": "Clinton Herald",
-      "pub_date": "2026-12-22 13:01",
-      "epoch": 1797915666,
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQempEd192Y2RiYlY5bnM1SU1qamROQVBwMTZ4WHRhVndOd2M0RW13VGY3OGxmWjgtMC0ybHY2R0taNDVPTFdLWDBlb2liWnpKbHppQ1M3ei1UUlY2SW9NQmMyd0NuN1o5TlRQRjUxTjVnSUpDcUNDdl90V2ZoRi0xN0xCcEtRMGFyWFhqT3BCMk1JMzVoZE5memZLaXhRVWpfRDlJRVNyWGpJXzRhVXRpWmZBN3dmajFFRVRQa0JYOWxSUDZ0ZkFNcDJEUG1yZVBCWUQ0T2RldUF5WUJjY0liN05uckJKV3AxT1p6TE0td1NFbTY5emNjbzZMMEJkWnJ0bkVybw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Big Tech’s $1 Trillion Rent Leaves Nvidia Exposed",
-      "source": "Trefis",
-      "pub_date": "2026-12-22 12:58",
-      "epoch": 1797915521,
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZTVOSVVSdWREaWZJSVNDZmlGUXBPQnFpa3UtQW9BOGZGazRaTUVvRnc5Vk9jd0RRMXk5SjZzUnRUeVBFNExjOWxOXzExZ19NZkw1bWwwRkc1LU5LVWI2VU5jVHdweXFSMkxMa2JsaUlCR1VtdTg5QWFCOEYzNlRGb3ItZ3NVeFFlNlVaZUVmVFR5UlEyYlhBVkMtY2xmN0k4NU4yNkJubVZ1Zi1rdlkxcUwxelNmaUZjbTBScVpOcTRqanZzOUlqYQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Inside the alleged plot to smuggle Nvidia AI chips into China",
-      "source": "CNN",
-      "pub_date": "2026-12-22 12:51",
-      "epoch": 1797915060,
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZGJoQjFiQzNxa0RfeUZ3MzZSVm1BQ2xiZTBsN3lBX0FLb3ZpZTdzakNfT1JLTXloSkNMdTlYcktmbGNtWVg3d2t5ZVIyaXowS2wxZXlzbms1OUlieHBTTHRhaDkzQXA5Z3U1eWxkWnZjTWpfdFBTeXJMVmtPa1ZkYklGNVNaMWgyb0NCNzlsbDlHelRQbkNjWmVjMFpTNWdScUxmY2t4WmdOSlNEUlkwWFBtS2VnY1N2RVN1azNuNFpPUXo4STVhc3RVWHg?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "What US chip export controls will mean for Nvidia and the world",
-      "source": "Financial Times",
-      "pub_date": "2026-12-22 12:50",
-      "epoch": 1797915019,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup",
+      "title": "Why FMC Stock Flopped Today",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 12:46",
-      "epoch": 1797914791,
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64364771/nvidia-reportedly-faces-activist-investors-heat-over-governance-crypto-bettors-eye-another-boardroom-shakeup?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "pub_date": "2026-12-23 09:03",
+      "epoch": 1797987801,
+      "url": "https://www.fool.com/investing/2026/12/22/why-fmc-stock-flopped-today/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+      "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 12:44",
-      "epoch": 1797914641,
-      "url": "https://www.fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027/?.tsrc=rss",
+      "pub_date": "2026-12-23 08:58",
+      "epoch": 1797987481,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Asian stocks fall as chipmakers retreat after U.S. export-control vote",
+      "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 12:42",
-      "epoch": 1797914541,
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fall-chipmakers-retreat-044221495.html?.tsrc=rss",
+      "pub_date": "2026-12-23 08:44",
+      "epoch": 1797986689,
+      "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-could-soar-2027-004449239.html?.tsrc=rss",
       "symbols": [
-        "TSM"
+        "NVDA"
       ]
     },
     {
-      "title": "‘Why Do Democrats Hate Him So Much?’ Tech Analyst Defends Jensen Huang Amid Nvidia-Hugging Face Deal Backlash",
+      "title": "Synopsys (SNPS) Could Be a Big AI Winner in 2027 as Michael Burry Bets on Nvidia’s Rebound",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-22 12:34",
-      "epoch": 1797914054,
-      "url": "https://finance.yahoo.com/technology/ai/articles/why-democrats-hate-him-much-043414906.html?.tsrc=rss",
+      "pub_date": "2026-12-23 08:43",
+      "epoch": 1797986618,
+      "url": "https://finance.yahoo.com/technology/ai/articles/synopsys-snps-could-big-ai-004338577.html?.tsrc=rss",
       "symbols": [
         "NVDA"
+      ]
+    },
+    {
+      "title": "KLA Corp. (KLAC): Why This AI Chip Winner Could Keep Soaring in 2027 as Michael Burry Bets on Nvidia",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:41",
+      "epoch": 1797986489,
+      "url": "https://finance.yahoo.com/technology/ai/articles/kla-corp-klac-why-ai-004129733.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Michael Burry Is Betting on Nvidia’s Rebound. Is Astera Labs (ALAB) the Next AI Stock to Watch?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:40",
+      "epoch": 1797986409,
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-betting-nvidia-rebound-004009015.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:39",
+      "epoch": 1797986377,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-ai-stocks-buy-003937841.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "“How Is That Sustainable?” Kelly Evans Asks of Micron’s $19 Billion, Seven-Day Buyback. Its Remaining $52 Billion Says It Isn’t",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:38",
+      "epoch": 1797986311,
+      "url": "https://www.tikr.com/blog/how-is-that-sustainable-kelly-evans-asks-of-microns-19-billion-seven-day-buyback-its-remaining-52-billion-says-it-isnt?ref=yahoofinance&tlnk=yf-261222-xw28j554&.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Apple Is on Track to Be the Best \"Magnificent Seven\" Stock of 2026. History Says What the Year's Leader Usually Does Next.",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:36",
+      "epoch": 1797986161,
+      "url": "https://www.fool.com/investing/2026/12/22/apple-is-on-track-to-be-the-best-magnificent-seven-stock-of-2026-history-says-what-the-year-s-leader-usually-does-next/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Apple vs. Broadcom: Which Stock Is a Better Buy for 2027?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:36",
+      "epoch": 1797986161,
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/22/apple-vs-broadcom-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "symbols": [
+        "AVGO"
+      ]
+    },
+    {
+      "title": "AOR ETF: Smaller Falls, but What Did It Cost?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:33",
+      "epoch": 1797986025,
+      "url": "https://www.trefis.com/stock/aor/articles/637657/ishares-aor-etf-smaller-falls-but-what-did-it-cost/2026-12-22?.tsrc=rss",
+      "symbols": [
+        "AVGO"
+      ]
+    },
+    {
+      "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:30",
+      "epoch": 1797985820,
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why Flowers Foods Stock Trounced the Market on Tuesday",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:29",
+      "epoch": 1797985776,
+      "url": "https://www.fool.com/investing/2026/12/22/why-flowers-foods-stock-trounced-the-market-on-tuesday/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "5 Stocks That Now Pay Over $1,000 a Year in Dividends on $10,000 Invested a Decade Ago",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:26",
+      "epoch": 1797985589,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-now-pay-over-002629006.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "How the First 12 Monthly Purchases of Vertiv (VRT) Beat the Next 48 Combined",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-23 08:23",
+      "epoch": 1797985391,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/first-12-monthly-purchases-vertiv-002311088.html?.tsrc=rss",
+      "symbols": [
+        "VRT"
       ]
     }
   ]
