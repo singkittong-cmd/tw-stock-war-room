@@ -52393,7 +52393,58 @@
       "stop_loss": null,
       "chip_view": null,
       "note": "台股下一交易日預計開高走高，估開在38,200點之上，上攻試探季線與月線（MA20: 38,962點），關鍵支撐看37,800點。"
+    },
+    {
+      "key": "maga|TAIEX|premarket|2026-12-24 14:41:43",
+      "member": "maga",
+      "member_name": "川大帝MAGA",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-24 14:41:43",
+      "target_date": "2026-12-25",
+      "price_at": 38040.01953125,
+      "direction": "偏多",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "費半 +1.75%、TSM 溢價 9.06%"
+    },
+    {
+      "key": "chairman|TAIEX|premarket|2026-12-24 14:41:43",
+      "member": "chairman",
+      "member_name": "巴董事長",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "premarket",
+      "recorded_at": "2026-12-24 14:41:43",
+      "target_date": "2026-12-25",
+      "price_at": 38040.01953125,
+      "direction": "偏多",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "預計台股下一交易日呈現跳空開高震盪，上方壓力看 38,300 點，下方支撐看 37,800 點。"
+    },
+    {
+      "key": "news|TAIEX|news_brief|2026-12-24 14:41:45",
+      "member": "news",
+      "member_name": "新聞達人",
+      "stock_id": "TAIEX",
+      "name": "加權指數",
+      "source": "news_brief",
+      "recorded_at": "2026-12-24 14:41:45",
+      "target_date": "2026-12-25",
+      "price_at": 38040.01953125,
+      "direction": "偏多",
+      "support": null,
+      "resistance": null,
+      "stop_loss": null,
+      "chip_view": null,
+      "note": "中立偏多：聖誕假期前外資量縮但台積電強勢領漲台股站回3萬8，短線關注實體AI、機器人合作與晶片出口管制影響。"
     }
   ],
-  "updated_at": "2026-12-24 11:45:42"
+  "updated_at": "2026-12-24 14:41:45"
 }

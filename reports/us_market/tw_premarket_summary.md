@@ -1,29 +1,29 @@
-# 🌅 今日台股盤前總結與當日走勢預判（2026-12-24）
+# 🌅 今日台股盤前總結與當日走勢預判（2026-12-25）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-修正昨日看空預判落差：過去忽視了TSM高溢價與NVDA強勁反彈的利多傳導，將改採趨勢順勢交易，避免在強勢科技股反彈時過早看空。
+12-23 看空後大盤大漲 2.06%，顯見低檔乖離大時盲目看空易遭打臉，後續空方訊號必須等待收盤確立後方可執行。
 
 ## 🦅 美股收盤後 TOP 10
-1. `[2026-12-24 06:15]` **費城半導體指數(^SOX)**（利多）— SOX上漲1.75%收9831.26點，半導體反彈有利台股電子權值股開高走揚。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
-2. `[2026-12-24 05:00]` **台積電 ADR(TSM)**（利多）— TSM ADR上漲0.80%折溢價高達+8.84%，對台積電(2330)具正面溢價拉抬效果。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
-3. `[2026-12-24 05:00]` **輝達(NVDA)**（利多）— NVDA大漲4.36%收140.81美元，帶動台股AI伺服器與散熱模組（如雙鴻3324、奇鋐3017）強勢。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
-4. `[2026-12-24 05:00]` **美光(MU)**（中性）— 美光微幅下跌0.37%收771.03美元，記憶體模組與台廠（如南亞科2408、華邦電2344）呈高檔震盪整理。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
-5. `[2026-12-24 05:00]` **Vertiv(VRT)**（利多）— VRT上漲2.89%收186.97美元，液冷散熱需求受機構認可，傳導至台股AI散熱次產業。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
-6. `[2026-12-24 10:12]` **Trump’s Deal With Xi Jinping Send Nvidia Stock Surging 4%?**（利多）— 川普關稅與貿易協定預期紓解市場疑慮，推升NVDA大漲，激勵台股整體AI供應鏈情緒。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/trump-deal-xi-jinping-send-021208250.html?.tsrc=rss)
-7. `[2026-12-24 09:36]` **S&P500: Nvidia Rebound Lifts Index Despite Hot PCE Inflation**（利多）— 即便通膨數據偏高，NVDA反彈仍帶動大盤，顯示AI硬體資本支出預期強勁，對台股CPO與AI供應鏈為利多。 [🔗 來源：FXEmpire](https://news.google.com/rss/articles/CBMirgFBVV95cUxOWlVFU2lEbFZNLUpfS3pONVVGZkJLWkVQN2RWblRRVTFEYWJ4cjdTcnplRjFraFBNMzFIVHhRNnpJNklyb2U1b2VDM1ZLWThnb0h5TU90MjhnYWxvQjdxS25CdndzY2VYM2w0WTd6eEtnUVJOSjUtRjBDRHZocTdVek5KcW9xVGFyU0thTTlNcUpXY2FwZWJqUXJ0LWw3eFhaYU5kMVhJM0hHYzF3Z0E?oc=5)
-8. `[2026-12-24 09:43]` **U.S. stock futures steady after Wall St gains on trade truce extension**（利多）— 貿易休戰延長推升美股期貨穩定，有利國際資金回流台股權值股。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-014356256.html?.tsrc=rss)
-9. `[2026-12-24 05:00]` **博通(AVGO)**（利多）— 博通上漲2.75%收399.65美元，網通與客製化晶片強勢，傳導至台股CPO光通訊族群。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AVGO)
-10. `[2026-12-24 05:00]` **超微(AMD)**（利多）— AMD上漲2.52%收487.62美元，AI晶片競爭加劇帶動代工需求，有利台股板卡與晶圓代工供應鏈。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
+1. `[2026-12-24 06:15]` **費城半導體指數(^SOX) 上漲 1.75%**（利多）— SOX 大漲 1.75% 帶動整體科技股情緒，有利台股半導體權重股多頭反彈。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
+2. `[2026-12-24 05:00]` **台積電 ADR(TSM) 上漲 0.80%，溢價+9.06%**（利多）— TSM ADR 溢價收窄但仍高達 9.06%，對台積電(2330)具正面傳導力道。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
+3. `[2026-12-24 05:00]` **輝達(NVDA) 上漲 4.36%**（利多）— NVDA 股價強彈逾 4%，直接提振台股 AI 伺服器與組裝供應鏈情緒。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
+4. `[2026-12-24 05:00]` **美光(MU) 微跌 0.37%**（利空）— 美光小幅拉回，對台股記憶體族群（如威剛 3260、南亞科 2408）短線追高帶來壓抑。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
+5. `[2026-12-24 05:00]` **Vertiv(VRT) 上漲 2.89%**（利多）— VRT 上揚近 3%，支撐台股 AI 散熱族群（如雙鴻 3324、奇鋐 3017）資金延續性。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
+6. `[2026-12-24 13:28]` **Nvidia 2026年投資逾 700 億美元於 AI 領域**（利多）— NVDA 資本支出與投資持續擴張，利多台股 AI 供應鏈中長期訂單可見度。 [🔗 來源：Dealroom](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTm4xdTE2QWZ6NVJ2R3JLUWNDTkxWLWRfNm5DSE1oZWliU1lKS1p3dnFRaGNZOHhuMzhuLU5MeE9SRC12UnhyamoyTVdMTDg3Q1p5NW5oZXRaX3BlX29CX01vNnhtWnExaW9MdFRsM3E0ZFVWTWJ5OWwwMktpRVZBc2pLb2JHNVZZOTd2RG1B?oc=5)
+7. `[2026-12-24 13:03]` **美中貿易休戰延長助推亞洲股市**（利多）— 宏觀地緣政治風險暫時緩和，提升電子權值股與出口導向產業的風險偏好。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/markets/world-indices/articles/asian-shares-advance-us-china-050347111.html?.tsrc=rss)
+8. `[2026-12-24 12:29]` **美光、博通內部人逢高套現數百萬美元**（利空）— 美股 AI 巨頭高層套現，警示追高風險，壓抑相關台股同業短線估值上修空間。 [🔗 來源：Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/micron-broadcom-crowd-strike-insiders-cash-out-millions-as-ai-stocks-regain-momentum/cNdk0o8Ra7W?.tsrc=rss)
+9. `[2026-12-24 05:00]` **博通(AVGO) 上漲 2.75%**（利多）— AVGO 走強激勵網通與 CPO 光通訊族群（如華星光 4979、聯亞 3081）續強。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AVGO)
+10. `[2026-12-24 05:00]` **威騰(WDC) 上漲 3.16%**（利多）— WDC 強勢上揚帶動儲存市場信心，有助緩和記憶體模組廠的獲利了結賣壓。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/WDC)
 
 ## 美股驅動因素
-- 美股科技股在貿易預期改善與NVDA反彈4.36%帶動下全面回溫，機構籌碼展現強烈買盤支撐。
-- TSM ADR溢價擴大至+8.84%，展現國際機構對先進製程Capex與Guidance的強烈信心，對台股權值產生強勁拉抬作用。
-- 儘管PCE通膨數據高於預期，但市場已被預期差消化（Priced-in），資金重新聚焦於AI與散熱硬體的強勁基本面。
+- NVDA 與半導體指數強勢反彈，美中貿易休戰利多掩蓋了內部人套現疑慮，市場仍處於擁擠的 AI 樂觀敘事中。
+- 機構部位在短線拉回後快速重新進場，Priced-in 賣壓消化完畢，帶動科技股上演不對稱反彈。
+- 美光與美股高層套現顯示高檔存在獲利了結預期差，美股籌碼面轉為高檔震盪洗牌。
 
 ## 台股大盤預判
-台股下一交易日預計開高走高，估開在38,200點之上，上攻試探季線與月線（MA20: 38,962點），關鍵支撐看37,800點。
+預計台股下一交易日呈現跳空開高震盪，上方壓力看 38,300 點，下方支撐看 37,800 點。
 
 ## 開盤策略
-開盤若跳空開高不必恐慌追高，建議於開盤後觀察五檔與法人動向，分批進場加碼強勢CPO與AI散熱族群，嚴格設定跌破前日低點停損。
+開盤若跳空大漲不急於追高，建議可用現金維持50%，拉回至 37,800 點附近且守穩時再分批加碼強勢股，嚴格落實停損價比率控制。
 
 > 由川大帝MAGA（gemini・gemini-3.5-flash）依 Python 濃縮美股數據產生，出處連結與時間取自 Yahoo Finance／新聞原始資料，0 Claude Token。
