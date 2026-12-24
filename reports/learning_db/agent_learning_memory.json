@@ -1,30 +1,6 @@
 {
  "lessons": [
   {
-   "prediction_id": "chips|2379|standby|2026-12-08 16:36:16",
-   "member": "chips",
-   "member_name": "籌碼王",
-   "stock_id": "2379",
-   "name": "瑞昱",
-   "target_date": "2026-12-09",
-   "result": "WRONG",
-   "pattern": "外資一日行情",
-   "principle": "【歷史落差檢討與修正原則】12-08 16:36收盤後籌碼王對 2379 看多（當時 724），隔日外資反手賣超 -369 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方。",
-   "short": "籌碼王(12-08看多)隔日外資反手賣超 -369 張（一日行情）→ 此股外資單日買超評分減半，需連買 ≥2 日才計入多方"
-  },
-  {
-   "prediction_id": "chips|2609|standby|2026-12-08 16:36:16",
-   "member": "chips",
-   "member_name": "籌碼王",
-   "stock_id": "2609",
-   "name": "陽明",
-   "target_date": "2026-12-09",
-   "result": "DEVIATED",
-   "pattern": "看多落空",
-   "principle": "【歷史落差檢討與修正原則】12-08 16:36收盤後籌碼王對 2609 看多（當時 58.1），看多後收 58（-0.17%）→ 給多方前先檢查 Priced-in、隔日沖與量能。",
-   "short": "籌碼王(12-08看多)看多後收 58（-0.17%）→ 給多方前先檢查 Priced-in、隔日沖與量能"
-  },
-  {
    "prediction_id": "chips|2002|standby|2026-12-08 16:36:16",
    "member": "chips",
    "member_name": "籌碼王",
@@ -5999,6 +5975,30 @@
    "pattern": "盤整失效",
    "principle": "【歷史落差檢討與修正原則】12-22 12:15盤中巴董事長對 TAIEX 觀望（當時 39520.7），預期盤整但實際波動 -2.16% → 區間假設失效，改依趨勢方向判斷。",
    "short": "巴董事長(12-22觀望)預期盤整但實際波動 -2.16% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "maga|TAIEX|premarket|2026-12-22 15:03:11",
+   "member": "maga",
+   "member_name": "川大帝MAGA",
+   "stock_id": "TAIEX",
+   "name": "加權指數",
+   "target_date": "2026-12-23",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-22 15:03收盤後川大帝MAGA對 TAIEX 觀望（當時 38667.5），預期盤整但實際波動 -3.61% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "川大帝MAGA(12-22觀望)預期盤整但實際波動 -3.61% → 區間假設失效，改依趨勢方向判斷"
+  },
+  {
+   "prediction_id": "chairman|TAIEX|premarket|2026-12-22 15:03:11",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "stock_id": "TAIEX",
+   "name": "加權指數",
+   "target_date": "2026-12-23",
+   "result": "DEVIATED",
+   "pattern": "盤整失效",
+   "principle": "【歷史落差檢討與修正原則】12-22 15:03收盤後巴董事長對 TAIEX 觀望（當時 38667.5），預期盤整但實際波動 -3.61% → 區間假設失效，改依趨勢方向判斷。",
+   "short": "巴董事長(12-22觀望)預期盤整但實際波動 -3.61% → 區間假設失效，改依趨勢方向判斷"
   }
  ],
  "by_stock": {
@@ -6410,14 +6410,14 @@
   },
   "TAIEX": {
    "maga": [
-    "川大帝MAGA(12-21觀望)預期盤整但實際波動 +2.82% → 區間假設失效，改依趨勢方向判斷",
     "川大帝MAGA(12-21觀望)預期盤整但實際波動 -2.16% → 區間假設失效，改依趨勢方向判斷",
-    "川大帝MAGA(12-22觀望)預期盤整但實際波動 -2.16% → 區間假設失效，改依趨勢方向判斷"
+    "川大帝MAGA(12-22觀望)預期盤整但實際波動 -2.16% → 區間假設失效，改依趨勢方向判斷",
+    "川大帝MAGA(12-22觀望)預期盤整但實際波動 -3.61% → 區間假設失效，改依趨勢方向判斷"
    ],
    "chairman": [
-    "巴董事長(12-21觀望)預期盤整但實際波動 +2.82% → 區間假設失效，改依趨勢方向判斷",
     "巴董事長(12-21觀望)預期盤整但實際波動 -2.16% → 區間假設失效，改依趨勢方向判斷",
-    "巴董事長(12-22觀望)預期盤整但實際波動 -2.16% → 區間假設失效，改依趨勢方向判斷"
+    "巴董事長(12-22觀望)預期盤整但實際波動 -2.16% → 區間假設失效，改依趨勢方向判斷",
+    "巴董事長(12-22觀望)預期盤整但實際波動 -3.61% → 區間假設失效，改依趨勢方向判斷"
    ],
    "news": [
     "新聞達人(12-16觀望)預期盤整但實際波動 +3.80% → 區間假設失效，改依趨勢方向判斷",
@@ -7022,7 +7022,7 @@
   },
   "TAIEX": {
    "建議買進價失守": 1,
-   "盤整失效": 19,
+   "盤整失效": 20,
    "看多落空": 8,
    "看空反漲": 12,
    "尾盤收最低": 1,
@@ -7376,13 +7376,13 @@
  "member_stats": {
   "news": {
    "name": "新聞達人",
-   "total": 51,
-   "correct": 15,
+   "total": 52,
+   "correct": 16,
    "deviated": 21,
    "wrong": 15,
-   "accuracy_pct": 29.4,
-   "recent10_pct": 20.0,
-   "last_result": "WRONG",
+   "accuracy_pct": 30.8,
+   "recent10_pct": 30.0,
+   "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "TAIEX",
     "date": "2026-12-22",
@@ -7421,13 +7421,13 @@
   },
   "chairman": {
    "name": "巴董事長",
-   "total": 821,
-   "correct": 451,
-   "deviated": 328,
+   "total": 823,
+   "correct": 452,
+   "deviated": 329,
    "wrong": 42,
    "accuracy_pct": 54.9,
-   "recent10_pct": 90.0,
-   "last_result": "DEVIATED",
+   "recent10_pct": 80.0,
+   "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "2603",
     "date": "2026-12-18",
@@ -7436,13 +7436,13 @@
   },
   "maga": {
    "name": "川大帝MAGA",
-   "total": 55,
-   "correct": 27,
-   "deviated": 18,
+   "total": 57,
+   "correct": 28,
+   "deviated": 19,
    "wrong": 10,
    "accuracy_pct": 49.1,
    "recent10_pct": 50.0,
-   "last_result": "DEVIATED",
+   "last_result": "CORRECT",
    "last_wrong": {
     "stock_id": "TAIEX",
     "date": "2026-12-15",
@@ -7450,5 +7450,5 @@
    }
   }
  },
- "updated_at": "2026-12-23 11:42:55"
+ "updated_at": "2026-12-24 11:55:17"
 }

@@ -4,15 +4,32 @@
   "initial_capital": 1000000,
   "target_return_low_pct": 10.0,
   "target_return_high_pct": 20.0,
-  "cash_balance": 931892,
+  "cash_balance": 785768,
   "realized_pnl": -68108,
-  "unrealized_pnl": 0,
-  "market_value": 0,
-  "total_equity": 931892,
-  "total_return_pct": -6.81,
-  "holdings": [],
+  "unrealized_pnl": -686,
+  "market_value": 146000,
+  "total_equity": 931768,
+  "total_return_pct": -6.82,
+  "holdings": [
+    {
+      "stock_id": "2382",
+      "name": "廣達",
+      "shares": 500,
+      "avg_cost": 292.248,
+      "cost_total": 146124,
+      "entry_date": "2026-12-24",
+      "current_price": 291.5,
+      "odd_price": 292.0,
+      "stop_loss": 290.0,
+      "target_price": 335.0,
+      "buffett_thesis": "投信12連買鎖碼，配合美股AI大漲與技術面缺口。現價291.5達進場區，風報比2.48>1.5，部位14.57萬符合單檔20%與現金60%鐵律。",
+      "market_value": 146000,
+      "unrealized_pnl": -686,
+      "unrealized_pct": -0.47
+    }
+  ],
   "status_note": "🟢 模擬室盤中交易運作中",
-  "updated_at": "2026-12-23 11:42:54",
-  "last_trade_timestamp": "2026-12-23 11:42:54",
-  "last_trade_id": "T0062"
+  "updated_at": "2026-12-24 11:55:16",
+  "last_trade_timestamp": "2026-12-24 11:55:16",
+  "last_trade_id": "T0063"
 }
