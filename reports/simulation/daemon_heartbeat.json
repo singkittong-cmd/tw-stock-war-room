@@ -1,40 +1,41 @@
 {
   "thread_name": "SimRoomDaemon",
-  "pid": 251,
+  "pid": 261,
   "host": "streamlit_cloud",
   "autopilot_mode": "cloud_master",
-  "started_at": "2026-12-22 09:31:09",
-  "date": "2026-12-24",
-  "scans_today": 705,
-  "triggers_today": 17,
-  "meetings_today": 17,
+  "started_at": "2026-12-27 09:22:10",
+  "date": "2026-12-28",
+  "scans_today": 126,
+  "triggers_today": 2,
+  "meetings_today": 2,
   "trades_today": 2,
   "cooldowns": {
-    "2603": "2026-12-24 12:24:50",
-    "1216": "2026-12-24 12:19:43"
+    "2382": "2026-12-28 09:33:06"
   },
-  "patrol_slot_done": 9,
+  "patrol_slot_done": 0,
   "daily_close_settled_date": "2026-12-14",
   "last_trigger": {
-    "at": "2026-12-24 12:24:50",
+    "at": "2026-12-28 09:33:06",
     "items": [
       {
-        "type": "HIT_ENTRY",
-        "stock_id": "2603",
-        "text": "長榮 現價 258.0 達建議買進價、五檔委買比 0.95",
-        "label": "🎯 達建議買進價"
+        "type": "STOP",
+        "stock_id": "2382",
+        "text": "現價 289.5 ≤ 停損 290.1",
+        "label": "🚨 觸及停損價"
       }
     ]
   },
   "last_meeting": {
-    "at": "2026-12-24 12:24:50",
-    "trigger": "🎯 達建議買進價 2603",
-    "executed": 1,
+    "at": "2026-12-28 09:33:06",
+    "trigger": "🚨 觸及停損價 2382",
+    "executed": 2,
     "rejected": 0,
     "engine": "gemini",
-    "total_equity": 931494,
-    "errors": [],
-    "elapsed_sec": 169.2
+    "total_equity": 929179,
+    "errors": [
+      "零股報價：零股 MIS 暫停使用（連線失敗冷卻中）：ReadTimeout: HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=2.5)"
+    ],
+    "elapsed_sec": 17.4
   },
   "last_settlement": {
     "date": "2026-12-14",
@@ -64,17 +65,19 @@
     "detail": "ee9f07a"
   },
   "last_error": null,
-  "last_heartbeat": "2026-12-24 12:27:43",
+  "last_heartbeat": "2026-12-28 09:33:24",
   "phase": "TRADING",
   "status": "⚡ TRADING (盤中背景自動盯盤中，每 15 秒更新報價並檢查進出場，一路跑到 13:30 收盤)",
   "auto_trade_enabled": true,
   "provider": "gemini",
-  "next_open": "2026-12-28 09:00:00",
-  "prefetch_done": "streamlit_cloud|2026-12-24",
-  "last_tick_at": "2026-12-24 12:24:50",
-  "last_tick_elapsed_sec": 3.82,
-  "last_scan_errors": [],
-  "total_equity": 931518,
+  "next_open": "2026-12-29 09:00:00",
+  "prefetch_done": "streamlit_cloud|2026-12-28",
+  "last_tick_at": "2026-12-28 09:33:06",
+  "last_tick_elapsed_sec": 0.74,
+  "last_scan_errors": [
+    "零股報價：零股 MIS 暫停使用（連線失敗冷卻中）：ReadTimeout: HTTPSConnectionPool(host='mis.twse.com.tw', port=443): Read timed out. (read timeout=2.5)"
+  ],
+  "total_equity": 929394,
   "holdings_count": 1,
   "quote_delay": null
 }
