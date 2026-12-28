@@ -1,109 +1,108 @@
 {
-  "updated_at": "2026-12-24 14:41:45",
+  "updated_at": "2026-12-28 15:25:38",
   "generated_by": "fast_team_runner（gemini）",
-  "market_sentiment": "中立偏多",
-  "one_line_takeaway": "聖誕假期前外資量縮但台積電強勢領漲台股站回3萬8，短線關注實體AI、機器人合作與晶片出口管制影響。",
+  "market_sentiment": "偏空警戒",
+  "one_line_takeaway": "台股量能萎縮至月內新低，川普對外軍事行動與對內抨擊聯準會，加深地緣政治與利率政策不確定性。",
   "top_themes": [
-    "半導體 (2330台積電)",
-    "機器人概念 (2354致伸, 2354鴻準)",
-    "AI伺服器 (6669緯穎)"
+    "半導體材料 (1326台化)",
+    "綠能能源 (6873泓德能源)",
+    "光通訊與AI (CPO)"
   ],
   "top_news_10": [
     {
-      "title": "台股連假前反彈站回3萬8 台積電收復2100元",
-      "point": "台積電強勢反彈帶動大盤重返38000點關卡，奠定權值股支撐基調。",
-      "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE96RTZ6djh4REtkT01DMFlpdndTSHdYSk1iM2FYWk44aVlSQ0dRYno0MjluT3Y2ZlU3YkRCUVJEbDNBZFR1WTd5eHRsOE10aXNTWTdIYXRGdDl0LWVxUktqR3AzU2tKQ2p4Zll6ZjZpa3NPMy1Jc09WcjhROA?oc=5",
-      "source": "非凡新聞台",
-      "pub_date": "2026-12-24 14:33"
-    },
-    {
-      "title": "致伸攜手鴻準推動台灣服務型機器人量產",
-      "point": "致伸與鴻準策略合作跨入AI機器人領域，為中小型電子股提供實體AI題材。",
-      "tag": "利多",
-      "url": "https://news.cnyes.com/news/id/6703849",
-      "source": "鉅亨網",
-      "pub_date": "2026-12-24 14:24"
-    },
-    {
-      "title": "美國晶片管制案送簽 緯穎等供應鏈受關注",
-      "point": "美國AI晶片出口管制法案送交簽署，對高階伺服器供應鏈帶來規範性影響與政策變動風險。",
-      "tag": "中性",
-      "url": "https://news.cnyes.com/news/id/6703847",
-      "source": "鉅亨網",
-      "pub_date": "2026-12-24 14:22"
-    },
-    {
-      "title": "俄烏聖誕停火協議啟動",
-      "point": "地緣政治風險暫時緩和，有助於全球避險情緒降溫。",
-      "tag": "利多",
-      "url": "https://news.cnyes.com/news/id/6703786",
-      "source": "鉅亨網",
-      "pub_date": "2026-12-24 14:10"
-    },
-    {
-      "title": "實體AI＋半導體擴廠雙成長股動能強",
-      "point": "半導體持續擴廠與實體AI應用落地，支撐台灣科技股基本面成長。",
-      "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EdjhuR09KbjZCbkJGandYNGtVVTllRzY4TUI4ZWVMbDF0V1RpQU42LVcwSEphVXZHQnByS0tjUjY1U2pqM3FLSDFDaExLWUtB?oc=5",
-      "source": "UDN",
-      "pub_date": "2026-12-24 14:28"
-    },
-    {
-      "title": "台股反彈768點但連假前量能急凍創今年次低",
-      "point": "大漲但成交量縮減創低，顯示外資放假追價意願受限，需防範假突破風險。",
-      "tag": "中性",
-      "url": "https://news.cnyes.com/news/id/6703844",
-      "source": "鉅亨網",
-      "pub_date": "2026-12-24 14:24"
-    },
-    {
-      "title": "外資拋售韓國股票創新高 集中半導體板塊",
-      "point": "外資對亞洲記憶體與半導體進行提款，需留意對台股同組件的資金溢出或連動效應。",
+      "title": "川普對古巴發動精確打擊",
+      "point": "地緣政治風險驟升，引發全球避險情緒，對台股資金流向具負面衝擊。",
       "tag": "利空",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tU1JqWDJPR2JXblZ1OVJBTkk4T2xIaERMOTVMN1BkanV6eERra0VUZmJvemdkekEwVHRydEpuMTAwUmlRM1JXVlBCbGNHSVE?oc=5",
+      "url": "https://news.cnyes.com/news/id/6706509",
       "source": "鉅亨網",
-      "pub_date": "2026-12-24 14:30"
+      "pub_date": "2026-12-28 15:19"
     },
     {
-      "title": "大盤站回3萬8 中小型股未跟上且資安股回檔",
-      "point": "資金高度集中權值股，中小型股漲勢分化，結構尚未全面同步轉強。",
-      "tag": "中性",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaUHhLSnpTSF8wRHRXVnRUMS1FMlhIQlFFU0Nib2dfalFpUktqVUNrYXBnTVA3bDZEbjVxbzNVV09yWG9nQnBRUkJyVV9OTXQwWm91YXdR?oc=5",
-      "source": "優分析 UAnalyze",
-      "pub_date": "2026-12-24 14:17"
-    },
-    {
-      "title": "日銀總裁：AI動向為升息關鍵指標",
-      "point": "日本央行審慎評估AI對經濟影響作為貨幣政策依據，牽動亞洲資金流向。",
-      "tag": "中性",
-      "url": "https://news.cnyes.com/news/id/6703811",
+      "title": "川普抨擊聯準會並要求全球最低利率",
+      "point": "挑戰聯準會獨立性，美債殖利率與匯率波動加劇，影響外資對台股評價。",
+      "tag": "利空",
+      "url": "https://news.cnyes.com/news/id/6706492",
       "source": "鉅亨網",
-      "pub_date": "2026-12-24 14:40"
+      "pub_date": "2026-12-28 15:10"
     },
     {
-      "title": "機器人狂飆與矽光子呈現兩樣情",
-      "point": "資金在各次產業間快速輪動，矽光子轉弱而機器人概念走強。",
+      "title": "台股跌169點收37870點創月內新低量",
+      "point": "量能萎縮顯示追價意願極低，技術面失守3萬8關卡，短線動能偏弱。",
+      "tag": "利空",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUVVlRjhVVjd4YWs1aS1jaHRWV2RzZVRncmZ5X3RYWURlMFdhV3NSV3NoVDRJaElpbUJVOVExYnpvTl9feGx3QkpuVlRhb3ZPbGJLWFk0LTBYTWhv?oc=5",
+      "source": "非凡新聞台",
+      "pub_date": "2026-12-28 14:45"
+    },
+    {
+      "title": "外資買超縮手僅14.66億元",
+      "point": "外資雖連三買但力道顯著減弱，投信反手加碼顯示內資嘗試撐盤但力道有限。",
       "tag": "中性",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XSEtiXzVfbVVKaUpRWnlOaHdjX1Y1N1FEWW5CTlkzX3ZnbGtJYkpMUTcxN1ZSM0xjZjNub3FfSnVvaml6NzlUYUYySXRaejVsTnhZOF9OSVA1QzMzWnZV?oc=5",
-      "source": "工商時報",
-      "pub_date": "2026-12-24 14:07"
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPRU1IYTctelVXTWY2UFFHR3p5SWZKM0prS191OGphSDJHUzhZYVRTcjNnTENocURsR3FCREtrVzVMY3JBNGVCc1lRdy16bng0UlZtNDAxalpWYVU2VVg3QmR0VHRwN2NiRWJfTGlVb0x3RmN6WmhTYmtEMlNfWUFCekhUYlpnN0tzblBSdDdDUkFhUGlYd2tJSEQwOXNZTkQzRUsxeGRVUUNmSlRhUGVtRlI1V0ZRN1hBcjJocGNEX0I0emVva0lwOE1iSG8wLWliMnpINkhTSmNQUmdWZjdsQ1BzRFhlMjNiNFEzVHBXekZLcVlNeVRBUlp4bUZ4V1RkSkcxVV9SbFlUMlRIdVFmaEpLbi1Qc2pIdzZxR3JFOGFhOFZJQ0M5SWxCMlgzZktRVUZ0dklLZkw1dS05RlRiek9la0F3dTRWXzFPQzdPQUZIcUx1YS01VEtsemI3S0QzMmJwbXlFZFlKcERDNkVwb2xKWXBGSk1sVk9XRE1URk1BU2N1R1ZmLTd5ejZnakNzMXBTVW1OZw?oc=5",
+      "source": "Yahoo股市",
+      "pub_date": "2026-12-28 15:08"
+    },
+    {
+      "title": "台化押注12吋碳化矽半導體產線",
+      "point": "傳統產業轉型第三代半導體，長期利於基本面評價提升，但短期仍面臨技術難關。",
+      "tag": "利多",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QVHlWM2UyRExKcFZZZlpZN3lnUnlwa19iTW9ha0JPZ25ibUZqbEE1LUl4YnhObmN0YktfXzYwckNnLWZsWGRoYUdmZWNQUQ?oc=5",
+      "source": "天下雜誌",
+      "pub_date": "2026-12-28 15:10"
+    },
+    {
+      "title": "泓德能源高層換血董事長接任",
+      "point": "經營權穩定有助於綠能業務持續推進，對能源族群具基本面支撐。",
+      "tag": "中性",
+      "url": "https://news.cnyes.com/news/id/6706512",
+      "source": "鉅亨網",
+      "pub_date": "2026-12-28 15:18"
+    },
+    {
+      "title": "Megaspeed涉洗錢遭新加坡起訴",
+      "point": "涉及大額犯罪所得處理，可能影響相關供應鏈資金透明度與信用風險。",
+      "tag": "利空",
+      "url": "https://news.cnyes.com/news/id/6706371",
+      "source": "鉅亨網",
+      "pub_date": "2026-12-28 15:00"
+    },
+    {
+      "title": "散戶高槓桿遭反殺與名家減持",
+      "point": "融資承接壓力大，市場信心脆弱，籌碼面仍待沉澱。",
+      "tag": "利空",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxORC1LMUQ2bTZISG9SOGdqdXZOYUJySzJlYmZDaE1oeDhBeHREeEdxY1Z2bWpPb09PeGY3dkoxZzR1ZHI1TXdzWlBibzE2RjUtaENUVVREaVA0WVlXODJaakNJZ3RDUkEwR0lQV05Qak54Y1pGY2hQa3hkMUdRSENkM2J5Q0w0OXg4ZTBiN2tMSmZldG5WdXZyUzFUaXE2THlYMVQ1MWRxNFg2bExFclFRcFlONXRNTnR0YlRLYTRfc3FCX1hNYnRaUE1jT2RVbE9kS3U2SXpVOWJ2NTZINnhrQ0hYSTF6ZDR2ZFZWMUxhSUZadFhLWUMyS1pYSE1UUzR1bm5aNEJ6bk50N3RsZ2Zwc2c3VW9rYXp2bVNyQnh4OG9ONDlxS3VKMmZIQU9FRzBDVjk3VUtYMldKWDR3S0E0eS1LWWhOdWxNU24zbzdLQUZNM2wtYXl2c2xR?oc=5",
+      "source": "Yahoo股市",
+      "pub_date": "2026-12-28 14:54"
+    },
+    {
+      "title": "Syz銀行列2027十大意外情景",
+      "point": "AI網攻威脅央行系統，提醒市場對AI題材需關注資安與系統性風險。",
+      "tag": "中性",
+      "url": "https://news.cnyes.com/news/id/6706390",
+      "source": "鉅亨網",
+      "pub_date": "2026-12-28 15:20"
+    },
+    {
+      "title": "北市辦公室交易集中中山內湖",
+      "point": "企業購置需求仍旺，反映部分產業基本面擴張動能尚存。",
+      "tag": "利多",
+      "url": "https://news.cnyes.com/news/id/6706499",
+      "source": "鉅亨網",
+      "pub_date": "2026-12-28 14:52"
     }
   ],
   "non_holding_opportunities": [
     {
-      "stock_id": "2354",
-      "name": "鴻準",
-      "catalyst": "與致伸合作推動服務型機器人量產，具備實體AI跨國佈局題材。"
+      "stock_id": "1326",
+      "name": "台化",
+      "catalyst": "轉型12吋碳化矽半導體產線，具備產業升級題材。"
     },
     {
-      "stock_id": "6669",
-      "name": "緯穎",
-      "catalyst": "AI伺服器需求仍強，持續關注美國晶片法案過關後的轉單效應。"
+      "stock_id": "6873",
+      "name": "泓德能源",
+      "catalyst": "董事長正式接任，經營層定案有利於長期專案執行。"
     }
   ],
   "risk_warnings": [
-    "聖誕連假前夕大盤量能急凍，量價背離下多方續航力有待觀察。",
-    "空方訊號需經收盤與量能確認，低檔乖離過大時不盲目追空。"
+    "台股成交量能探低，缺乏主流族群帶動，易受國際政治消息干擾出現劇烈波動。"
   ]
 }

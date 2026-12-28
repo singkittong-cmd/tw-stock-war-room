@@ -1,26 +1,29 @@
-# 🌅 今日台股盤前總結與當日走勢預判（2026-12-28）
+# 🌅 今日台股盤前總結與當日走勢預判（2026-12-29）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-記憶庫尚無可驗證的昨日結論
+昨日觀望預判符合盤勢大波動表現，今日續秉持收盤訊號確認原則，不追空低檔乖離過大個股。
 
 ## 🦅 美股收盤後 TOP 10
-1. `[2026-12-25 03:15]` **費城半導體指數修正**（利空）— 費半收跌0.9%持續震盪整理，壓抑台股半導體與權利金供應鏈表現。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
-2. `[2026-12-25 02:00]` **台積電ADR維持溢價**（中性）— TSM ADR微跌0.5%，對台股2330仍維持+8.53%溢價，支撐2330下檔支撐。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
-3. `[2026-12-25 02:00]` **輝達抗跌微升**（利多）— NVDA收漲0.72%，為美股AI權重股提供底部買盤，利好台股廣達(2382)、緯創(3231)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
-4. `[2026-12-25 02:00]` **美光拉回修正**（利空）— MU下跌1.41%，記憶體短線獲利了結賣壓湧現，影響台股南亞科(2408)、華邦電(2344)。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
-5. `[2026-12-25 02:00]` **Vertiv小幅拉回**（中性）— VRT收跌0.76%，散熱與機櫃需求基調仍穩，對台股雙鴻(3324)、奇鋐(3017)影響中性。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
-6. `[2026-12-28 10:45]` **晶片法案與政策變數致亞洲晶片股承壓**（利空）— 法案變數衝擊市場信心，壓抑亞洲半導體整體估值與晶圓代工族群。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html?.tsrc=rss)
-7. `[2026-12-28 10:05]` **SK海力士量產新世代記憶體晶片**（利空）— 韓國巨頭加快HBM/DRAM產能，競爭加劇將影響台股記憶體封測與模組廠。 [🔗 來源：Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/skhy-stock-in-focus-south-korean-giant-starts-mass-production-of-new-memory-chip-ahead-of-schedule/cNdM3iSRaBu?.tsrc=rss)
-8. `[2026-12-28 10:00]` **AI熱潮面臨記憶體、電力與資金檢視**（利多）— 市場聚焦CapEx瓶頸與電力缺口，加速台股重電與綠能次產業獲得避險資金駐足。 [🔗 來源：South China Morning Post](https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlFkbGg2bU4wZk5CLUJiejVwcG11amlPODI2bkdBd1BtbzRDZ3ZGRHZoWUo3VHFDemh5SkdMZ1VYajZCcDJ4UDRYRzBoX3NVZHk1V0tBM0V5TWtSRVdic0Y1dkZKcnhGak1SaERyeEUyT2owZWdrNDYyUHR2em02WGNsWEN5bmFUandJQW9JdW0wdVBuc3BqZ1FLbU1PSC1yZ2JwZk9kTkF3U1dWeE5DV3RJYWE5YmE4NEZGa0RRTE9hZlJnUFNZMERBc09BQdIBzgFBVV95cUxPYmR3QWZiSUVXS3FySENNb1JnWVJ1SmZUc2c1YmFOWnJLVWRZX25RRWE0T1FhVER1Q3JGZ0pwWWxuRkxuU2w0eTNXQmRLbWJUckNSQVFtc0xzN3lmcVI2UkdvNjhYNHVYQXJpaU5IZG5MZkV6dTlkVGN0OWRrODRISEp6VXFLd0NDV050VlNuckJ3RVItNkVybWxMRnJSczJFNi1IVTN4aGwycHpISnZuSDh6QlllY1RDU3o0blpKWTY0RVZDc0t3RVVYRGpNZw?oc=5)
-9. `[2026-12-25 02:00]` **AMD走跌修正**（利空）— AMD下跌1.34%，反映板塊輪動與預期差調整，影響台股板卡與代工供應鏈。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
-10. `[2026-12-25 02:00]` **艾司摩爾震盪走低**（利空）— ASML跌1.5%，設備端CapEx腳步趨緩，對台股家登(3680)、帆宣(6196)形成短線壓力。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/ASML)
+1. `[2026-12-25 03:15]` **費城半導體指數修正**（利空）— 費半收下跌0.90%，打壓台股半導體供應鏈短期評價面。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/%5ESOX)
+2. `[2026-12-25 02:00]` **台積電 ADR 溢價收窄**（利多）— TSM跌0.50%但對台股2330仍有+8.51%溢價，台積電具備下方護盤支撐力道。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/TSM)
+3. `[2026-12-25 02:00]` **輝達反彈收高**（利多）— NVDA小漲0.72%，帶動台股2317鴻海、2382廣達等AI伺服器代工廠持穩。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/NVDA)
+4. `[2026-12-25 02:00]` **美光拉回跌1.41%**（利空）— MU收跌1.41%，拖累台股2408南亞科、3260威剛等記憶體模組與族群動能。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/MU)
+5. `[2026-12-25 02:00]` **Vertiv走弱跌0.76%**（利空）— VRT回檔0.76%，壓制台股3017奇鋐、3324雙鴻等AI散熱族群追高力道。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/VRT)
+6. `[2026-12-28 15:07]` **川普反對限制AI晶片出口法案**（利多）— 放寬AI晶片出口政策預期增強，大幅利多台股2330台積電與AI供應鏈。 [🔗 來源：BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5)
+7. `[2026-12-28 14:56]` **新加坡Megaspeed違規轉運AI晶片遭起訴**（利空）— 轉運調查加劇黑市監管疑慮，短線利空台股伺服器與AI通路族群。 [🔗 來源：Al Jazeera](https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkVPdEdoQzhHOW1BaFFSNXZvMnh0UFNZcVZ4SGF4cXJQNWFCN0ZwazVVX05ra3ozSGcweWJCS0YxSnoycjI5NEVPcDFSMVNjWGJSQ1FuT1FDSDNSNHJJam1CSnJkeElTRFctdVdleW5jTG91US1tdGJiNjEyZUVPS0d6eC1JMk4tRXh4WmZwZVFHUlUxejFyX3A1UHpabmtSUU90TGhaekRLMnVUWk4yX1FHZ9IBuAFBVV95cUxNa2RDOUFBVWRfVllpMi1ITXBFeVFOQkVBeHdIcUJrSjNsYXVLS0hBUVAyLTVsaHZESUlpS1hJNDhXU0h2ZVhPNkk1ZmNVN2hsbURFZlZITVhab1YycXdvWk9ja3J1VVpWWU9NR3JwSVdUVmFWMnVGRkRwdnNncFhJMzZSMW5YQVAyYlc4QklSZWtKN0RFeHc1bHVqRkk1LU4tS0FJcHExSlNkQTMxRlNvZ3p4SWRyWUtG?oc=5)
+8. `[2026-12-28 14:35]` **空頭投資人看空美光**（利空）— 市場對記憶體循環高點產生預期差分歧，利空台股2408南亞科與2344華邦電。 [🔗 來源：Benzinga](https://news.google.com/rss/articles/CBMiggJBVV95cUxPdjJPYXM5alBfTzVsd3NjM0FKTFdCREttdUxUZVR6a3QwOTg5bHQ0Z2xwUXNZWTRsOUs4VTVoZ1Y2aW45RFJqeE9RdFVOOTRsQUM0WjMwNXpIbnZnMkdnS3Y3NVgzRDJLdDJzajJvQ3BnUElLQktURm5CTU5fSE5uRnRsTGFpcmVJMTJ5eGxVbVlmRllpVU9tZ1p3bU9ERjI5c3ZtNmRXd0xNRWFFV185Q3JvLVM2REhUbWRpcTFSYjA1MjNDZ1JEY3pkc2VwM1JEUmhyTWdiS0lrYWdtX2xYQkRtT2ZNS09aWl9pTUtzbmg5RXBnNzhraEQzWUYzb2J1eUE?oc=5)
+9. `[2026-12-25 02:00]` **AMD挫跌1.34%**（利空）— AMD下跌壓制板卡與晶圓代工備貨預期，影響台股3529力旺與6643M31。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/AMD)
+10. `[2026-12-25 02:00]` **艾司摩爾收跌1.50%**（利空）— ASML走跌反映半導體設備CapEx觀望，影響台股3680家登、3131弘塑。 [🔗 來源：Yahoo Finance](https://finance.yahoo.com/quote/ASML)
 
 ## 美股驅動因素
+- 川普對AI晶片出口限制的抗拒態度（N1）為美股AI機構部位提供政策底背書，產生利多預期差。
+- 費半指數與設備股（ASML、AMAT）收跌，顯示市場對短期CapEx擴充節奏仍有戒心，風報比拉低。
+- Megaspeed事件（N3）強化了合規審查風險，機構法人可能對中介伺服器代工廠採取短線減碼。
 
 ## 台股大盤預判
-
+台股下一交易日預計呈低開後區間震盪整理，關鍵支撐位37,500，壓力位38,200。
 
 ## 開盤策略
-
+若大開低至37,500附近可對強勢AI代工股分批小額建立試探部位；若反彈至38,200未放量則對高乖離弱勢股減碼保本，保持可用現金於50%以上。
 
 > 由川大帝MAGA（gemini・gemini-3.5-flash）依 Python 濃縮美股數據產生，出處連結與時間取自 Yahoo Finance／新聞原始資料，0 Claude Token。
