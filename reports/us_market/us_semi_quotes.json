@@ -1,14 +1,14 @@
 {
   "mode": "morning_close",
-  "fetched_at": "2026-12-29 15:39:36",
+  "fetched_at": "2026-12-29 15:46:07",
   "tw_trading_date": "2026-12-30",
   "tsm_adr": {
     "tsm_price_usd": 348.03,
-    "usd_twd": 33.071,
-    "tsm_converted_twd": 2301.94,
+    "usd_twd": 33.029,
+    "tsm_converted_twd": 2299.02,
     "tw_2330_close": 2140.0,
     "tw_2330_close_date": "2026-12-29",
-    "premium_pct": 7.57
+    "premium_pct": 7.43
   },
   "errors": [],
   "quotes": {
@@ -163,9 +163,9 @@
       "symbol": "TWD=X",
       "name": "美元兌台幣",
       "group": "台股ADR與匯率",
-      "price": 33.071,
+      "price": 33.029,
       "prev_close": 32.98500061035156,
-      "change_pct": 0.26,
+      "change_pct": 0.13,
       "day_high": 33.111,
       "day_low": 33.01,
       "volume": 0,
@@ -173,11 +173,11 @@
       "post_market_price": null,
       "post_market_time_tpe": null,
       "post_market_chg_pct": null,
-      "market_time_tpe": "2026-12-29 15:39",
+      "market_time_tpe": "2026-12-29 15:46",
       "market_day": "2026-12-29",
       "currency": "TWD",
       "url": "https://finance.yahoo.com/quote/TWD%3DX",
-      "pub_date": "2026-12-29 15:39",
+      "pub_date": "2026-12-29 15:46",
       "source": "Yahoo Finance"
     },
     "NVDA": {

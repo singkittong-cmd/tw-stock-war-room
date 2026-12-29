@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-29 15:39:37",
+  "updated_at": "2026-12-29 15:46:07",
   "errors": [],
   "count": 25,
   "news": [
+    {
+      "title": "NVIDIA scandal",
+      "source": "Britannica",
+      "pub_date": "2026-12-29 14:57",
+      "epoch": 1798527468,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTE90Z0pMMmJWWGJzcTFwc3JjYlNpQTFfYkN3TTItSmJpMG9PNXhyU19oNUpRckVOS3Z0WUZuYzNTVlhpdERyOTg0R3k1WDNnMnNCN09ON1N4Zk0?oc=5",
+      "symbols": []
+    },
     {
       "title": "Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU)",
       "source": "Benzinga",
@@ -102,14 +110,6 @@
       "symbols": [
         "MU"
       ]
-    },
-    {
-      "title": "NVIDIA scandal",
-      "source": "Britannica",
-      "pub_date": "2026-12-29 12:59",
-      "epoch": 1798520361,
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTE90Z0pMMmJWWGJzcTFwc3JjYlNpQTFfYkN3TTItSmJpMG9PNXhyU19oNUpRckVOS3Z0WUZuYzNTVlhpdERyOTg0R3k1WDNnMnNCN09ON1N4Zk0?oc=5",
-      "symbols": []
     },
     {
       "title": "[News] TSMC Reportedly Eyes 5–10% Advanced-Node Price Hikes in 1Q27; What to Watch at January Earnings Call",

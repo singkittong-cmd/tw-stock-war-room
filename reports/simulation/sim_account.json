@@ -26,11 +26,11 @@
       "unrealized_pnl": 5163,
       "unrealized_pct": 2.98,
       "change_pct": 4.99,
-      "vwap": 177.86
+      "vwap": 177.8
     }
   ],
   "status_note": "🟢 模擬室盤中交易運作中",
-  "updated_at": "2026-12-29 15:40:59",
+  "updated_at": "2026-12-29 15:49:06",
   "last_trade_timestamp": "2026-12-28 09:33:23",
   "last_trade_id": "T0066"
 }
