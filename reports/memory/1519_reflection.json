@@ -1,127 +1,127 @@
 {
   "stock_id": "1519",
   "name": "華城",
-  "generated_at": "2026-12-28 15:21:25",
-  "latest_bar_date": "2026-12-28",
-  "hits": 0,
-  "gaps": 3,
+  "generated_at": "2026-12-29 12:59:34",
+  "latest_bar_date": "2026-12-29",
+  "hits": 2,
+  "gaps": 1,
   "total": 3,
-  "headline": "籌碼王：12-24 14:41 預判偏多（當時 611），今日實際最低 594、收 600（-1.80%） -> 觸發【方向落差】",
+  "headline": "籌碼王：12-28 15:25 預判中性（當時 610），今日盤中實際最低 610、現價 671（+10.00%） -> 觸發【方向落差】",
   "lessons": [
-    "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+    "預期盤整但實際波動 +10.00%：區間假設失效，改用趨勢方向判斷"
   ],
   "reviews": [
     {
       "member": "chips",
       "member_name": "籌碼王",
       "source": "standby",
-      "recorded_at": "2026-12-24 14:41:50",
-      "target_date": "2026-12-25",
+      "recorded_at": "2026-12-28 15:25:48",
+      "target_date": "2026-12-29",
       "prediction": {
-        "price_at": 611.0,
-        "direction": "偏多",
+        "price_at": 610.0,
+        "direction": "中性",
         "support": null,
         "resistance": null,
         "stop_loss": null,
-        "chip_view": "土洋合買｜外資 5 日 +231 張、投信 5 日 +1,272 張",
-        "note": "土洋合買｜外資 5 日 +231 張、投信 5 日 +1,272 張"
+        "chip_view": "法人多空分歧｜外資 5 日 -358 張、投信 5 日 +1,391 張",
+        "note": "法人多空分歧｜外資 5 日 -358 張、投信 5 日 +1,391 張"
       },
       "actual": {
         "dates": [
-          "2026-12-28"
+          "2026-12-29"
         ],
-        "close": 600.0,
-        "low": 594.0,
-        "high": 616.0,
-        "is_partial": false,
+        "close": 671.0,
+        "low": 610.0,
+        "high": 671.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "落差",
       "score": -1,
-      "return_pct": -1.8,
+      "return_pct": 10.0,
       "tags": [
         "方向落差"
       ],
-      "gap_text": "12-24 14:41 預判偏多（當時 611），今日實際最低 594、收 600（-1.80%） -> 觸發【方向落差】",
+      "gap_text": "12-28 15:25 預判中性（當時 610），今日盤中實際最低 610、現價 671（+10.00%） -> 觸發【方向落差】",
       "corrections": [
-        "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+        "預期盤整但實際波動 +10.00%：區間假設失效，改用趨勢方向判斷"
       ]
     },
     {
       "member": "kline",
       "member_name": "K線技術人",
       "source": "zhu_auto",
-      "recorded_at": "2026-12-24 14:00:00",
-      "target_date": "2026-12-25",
+      "recorded_at": "2026-12-28 14:00:00",
+      "target_date": "2026-12-29",
       "prediction": {
-        "price_at": 607.0,
+        "price_at": 600.0,
         "direction": "偏多",
-        "support": 540.0,
+        "support": 546.0,
         "resistance": 633.0,
-        "stop_loss": 540.92,
+        "stop_loss": 546.92,
         "chip_view": null,
-        "note": "多頭趨勢｜四線糾結（排列未定）｜葛蘭碧⑧正乖離過大（12.2%）｜長黑吞噬"
+        "note": "多頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +9.7%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K"
       },
       "actual": {
         "dates": [
-          "2026-12-28"
+          "2026-12-29"
         ],
-        "close": 600.0,
-        "low": 594.0,
-        "high": 616.0,
-        "is_partial": false,
+        "close": 671.0,
+        "low": 610.0,
+        "high": 671.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
-      "verdict": "落差",
-      "score": -1,
-      "return_pct": -1.15,
+      "verdict": "準確",
+      "score": 1,
+      "return_pct": 11.83,
       "tags": [
-        "方向落差",
-        "支撐守住"
+        "支撐守住",
+        "突破壓力"
       ],
-      "gap_text": "12-24 14:00 預判守 540 元支撐偏多（當時 607），今日實際最低 594、收 600（-1.15%） -> 觸發【方向落差、支撐守住】",
+      "gap_text": "12-28 14:00 預判守 546 元支撐偏多（當時 600），今日盤中實際最低 610、現價 671（+11.83%） -> 觸發【支撐守住、突破壓力】",
       "corrections": [
-        "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+        "壓力 633 已突破：上修目標至下一個壓力"
       ]
     },
     {
       "member": "kline",
       "member_name": "K線技術人",
       "source": "standby",
-      "recorded_at": "2026-12-24 14:41:50",
-      "target_date": "2026-12-25",
+      "recorded_at": "2026-12-28 15:25:48",
+      "target_date": "2026-12-29",
       "prediction": {
-        "price_at": 611.0,
+        "price_at": 610.0,
         "direction": "偏多",
-        "support": 552.0,
+        "support": 564.0,
         "resistance": 633.0,
-        "stop_loss": 530.0,
+        "stop_loss": 536.0,
         "chip_view": null,
         "note": "強勢整理回測10日線"
       },
       "actual": {
         "dates": [
-          "2026-12-28"
+          "2026-12-29"
         ],
-        "close": 600.0,
-        "low": 594.0,
-        "high": 616.0,
-        "is_partial": false,
+        "close": 671.0,
+        "low": 610.0,
+        "high": 671.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
-      "verdict": "落差",
-      "score": -1,
-      "return_pct": -1.8,
+      "verdict": "準確",
+      "score": 1,
+      "return_pct": 10.0,
       "tags": [
-        "方向落差",
-        "支撐守住"
+        "支撐守住",
+        "突破壓力"
       ],
-      "gap_text": "12-24 14:41 預判守 552 元支撐偏多（當時 611），今日實際最低 594、收 600（-1.80%） -> 觸發【方向落差、支撐守住】",
+      "gap_text": "12-28 15:25 預判守 564 元支撐偏多（當時 610），今日盤中實際最低 610、現價 671（+10.00%） -> 觸發【支撐守住、突破壓力】",
       "corrections": [
-        "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+        "壓力 633 已突破：上修目標至下一個壓力"
       ]
     }
   ]

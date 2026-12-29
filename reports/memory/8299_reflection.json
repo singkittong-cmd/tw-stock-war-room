@@ -1,45 +1,49 @@
 {
   "stock_id": "8299",
   "name": "群聯",
-  "generated_at": "2026-12-28 15:21:25",
-  "latest_bar_date": "2026-12-28",
-  "hits": 3,
-  "gaps": 0,
+  "generated_at": "2026-12-29 12:59:34",
+  "latest_bar_date": "2026-12-29",
+  "hits": 1,
+  "gaps": 2,
   "total": 3,
-  "headline": "3 項結論全數無重大落差",
-  "lessons": [],
+  "headline": "K線技術人：12-28 14:00 預判守 1325 元支撐偏空（當時 1625），今日盤中實際最低 1630、現價 1790（+10.15%） -> 觸發【方向落差、支撐守住】",
+  "lessons": [
+    "偏空過度：空方訊號需等收盤確認，避免錯殺",
+    "預期盤整但實際波動 +8.48%：區間假設失效，改用趨勢方向判斷",
+    "壓力 1635 已突破：上修目標至下一個壓力"
+  ],
   "reviews": [
     {
       "member": "chips",
       "member_name": "籌碼王",
       "source": "standby",
-      "recorded_at": "2026-12-24 14:41:50",
-      "target_date": "2026-12-25",
+      "recorded_at": "2026-12-28 15:25:48",
+      "target_date": "2026-12-29",
       "prediction": {
-        "price_at": 1610.0,
+        "price_at": 1650.0,
         "direction": "偏多",
         "support": null,
         "resistance": null,
         "stop_loss": null,
-        "chip_view": "投信連買鎖碼（10 日）｜外資 5 日 +231 張、投信 5 日 +1,179 張",
-        "note": "投信連買鎖碼（10 日）｜外資 5 日 +231 張、投信 5 日 +1,179 張"
+        "chip_view": "土洋合買｜外資 5 日 +1,124 張、投信 5 日 +1,639 張",
+        "note": "土洋合買｜外資 5 日 +1,124 張、投信 5 日 +1,639 張"
       },
       "actual": {
         "dates": [
-          "2026-12-28"
+          "2026-12-29"
         ],
-        "close": 1625.0,
-        "low": 1560.0,
-        "high": 1655.0,
-        "is_partial": false,
+        "close": 1790.0,
+        "low": 1630.0,
+        "high": 1815.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 0.93,
+      "return_pct": 8.48,
       "tags": [],
-      "gap_text": "12-24 14:41 預判偏多（當時 1610），今日實際最低 1560、收 1625（+0.93%）",
+      "gap_text": "12-28 15:25 預判偏多（當時 1650），今日盤中實際最低 1630、現價 1790（+8.48%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -48,47 +52,48 @@
       "member": "kline",
       "member_name": "K線技術人",
       "source": "zhu_auto",
-      "recorded_at": "2026-12-24 14:00:00",
-      "target_date": "2026-12-25",
+      "recorded_at": "2026-12-28 14:00:00",
+      "target_date": "2026-12-29",
       "prediction": {
-        "price_at": 1595.0,
-        "direction": "中性",
+        "price_at": 1625.0,
+        "direction": "偏空",
         "support": 1325.0,
         "resistance": 1915.0,
-        "stop_loss": 1325.0,
+        "stop_loss": 1560.0,
         "chip_view": null,
-        "note": "盤整趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -2.1%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K"
+        "note": "空頭趨勢｜四線糾結（排列未定）｜葛蘭碧③假跌破買點｜晨星"
       },
       "actual": {
         "dates": [
-          "2026-12-28"
+          "2026-12-29"
         ],
-        "close": 1625.0,
-        "low": 1560.0,
-        "high": 1655.0,
-        "is_partial": false,
+        "close": 1790.0,
+        "low": 1630.0,
+        "high": 1815.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
-      "verdict": "準確",
-      "score": 1,
-      "return_pct": 1.88,
+      "verdict": "落差",
+      "score": -1,
+      "return_pct": 10.15,
       "tags": [
+        "方向落差",
         "支撐守住"
       ],
-      "gap_text": "12-24 14:00 預判守 1325 元支撐中性（當時 1595），今日實際最低 1560、收 1625（+1.88%） -> 觸發【支撐守住】",
+      "gap_text": "12-28 14:00 預判守 1325 元支撐偏空（當時 1625），今日盤中實際最低 1630、現價 1790（+10.15%） -> 觸發【方向落差、支撐守住】",
       "corrections": [
-        "判斷準確，維持原邏輯"
+        "偏空過度：空方訊號需等收盤確認，避免錯殺"
       ]
     },
     {
       "member": "kline",
       "member_name": "K線技術人",
       "source": "standby",
-      "recorded_at": "2026-12-24 14:41:50",
-      "target_date": "2026-12-25",
+      "recorded_at": "2026-12-28 15:25:48",
+      "target_date": "2026-12-29",
       "prediction": {
-        "price_at": 1610.0,
+        "price_at": 1650.0,
         "direction": "中性",
         "support": 1310.0,
         "resistance": 1635.0,
@@ -98,25 +103,27 @@
       },
       "actual": {
         "dates": [
-          "2026-12-28"
+          "2026-12-29"
         ],
-        "close": 1625.0,
-        "low": 1560.0,
-        "high": 1655.0,
-        "is_partial": false,
+        "close": 1790.0,
+        "low": 1630.0,
+        "high": 1815.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
-      "verdict": "準確",
-      "score": 1,
-      "return_pct": 0.93,
+      "verdict": "落差",
+      "score": -1,
+      "return_pct": 8.48,
       "tags": [
+        "方向落差",
         "支撐守住",
-        "觸及壓力回落"
+        "突破壓力"
       ],
-      "gap_text": "12-24 14:41 預判守 1310 元支撐中性（當時 1610），今日實際最低 1560、收 1625（+0.93%） -> 觸發【支撐守住、觸及壓力回落】",
+      "gap_text": "12-28 15:25 預判守 1310 元支撐中性（當時 1650），今日盤中實際最低 1630、現價 1790（+8.48%） -> 觸發【方向落差、支撐守住、突破壓力】",
       "corrections": [
-        "判斷準確，維持原邏輯"
+        "預期盤整但實際波動 +8.48%：區間假設失效，改用趨勢方向判斷",
+        "壓力 1635 已突破：上修目標至下一個壓力"
       ]
     }
   ]

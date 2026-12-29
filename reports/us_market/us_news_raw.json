@@ -1,209 +1,239 @@
 {
-  "updated_at": "2026-12-28 15:21:23",
+  "updated_at": "2026-12-29 12:59:34",
   "errors": [],
   "count": 25,
   "news": [
     {
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "source": "BBC",
-      "pub_date": "2026-12-28 15:07",
-      "epoch": 1798441623,
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+      "title": "Semiconductor stocks endure a historic year: Volatility hits highest level since the dot-com bubble burst!",
+      "source": "Moomoo",
+      "pub_date": "2026-12-29 12:36",
+      "epoch": 1798518967,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTR2WWhxLWg1WVJOcURfVXFEQnZLNnZIeEZtMFZHMmVwMC14OXlnaHZZZ1k0aWE1S1BZLWttaDliZnBZRFJyQ3A1dk9yZUJFOTZzakxNRWZmcHRSYm5zRGo2b0NPYVJyeXFqXzY2S0dZNDZ2T2l3MWxFODRibUJ5d0dQbU5FcTRUeFVwQUZXOXJtbktnQ080bEFwZ1BTTlhtRjBEdERzWkdKc3R2Rmd5U2o0SVdtMVNa?oc=5",
       "symbols": []
     },
     {
-      "title": "Nvidia Stock and the Chip Export Bill Trump Won’t Sign",
-      "source": "FinanceFeeds",
-      "pub_date": "2026-12-28 14:57",
-      "epoch": 1798441079,
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kR3dHRDl5ZGRrd0poeUtDMllOeVI1VnZNOXhycnNJZTU4OS16RTNMYTlYSGExU3dtLXRhQ05BTDdFRUFwYm93ODdPSGJJdHVicS1RSXh4SXcxOEh2X3JJZTlWMXFJZFdYNUxsbFRDNWV1dw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
-      "source": "Al Jazeera",
-      "pub_date": "2026-12-28 14:56",
-      "epoch": 1798440975,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYkVPdEdoQzhHOW1BaFFSNXZvMnh0UFNZcVZ4SGF4cXJQNWFCN0ZwazVVX05ra3ozSGcweWJCS0YxSnoycjI5NEVPcDFSMVNjWGJSQ1FuT1FDSDNSNHJJam1CSnJkeElTRFctdVdleW5jTG91US1tdGJiNjEyZUVPS0d6eC1JMk4tRXh4WmZwZVFHUlUxejFyX3A1UHpabmtSUU90TGhaekRLMnVUWk4yX1FHZ9IBuAFBVV95cUxNa2RDOUFBVWRfVllpMi1ITXBFeVFOQkVBeHdIcUJrSjNsYXVLS0hBUVAyLTVsaHZESUlpS1hJNDhXU0h2ZVhPNkk1ZmNVN2hsbURFZlZITVhab1YycXdvWk9ja3J1VVpWWU9NR3JwSVdUVmFWMnVGRkRwdnNncFhJMzZSMW5YQVAyYlc4QklSZWtKN0RFeHc1bHVqRkk1LU4tS0FJcHExSlNkQTMxRlNvZ3p4SWRyWUtG?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed over $162 million of Nvidia chip servers",
-      "source": "Startup Fortune",
-      "pub_date": "2026-12-28 14:55",
-      "epoch": 1798440950,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3dMMktzdFRNV1VNSTc5NGlVQWdrWmxwMzNrTjFMelpxbXJ0bjVzNUhTbWZ1em5neC1nUDdSdEEzbDFCUmNUQmMzdmFZaXhkSW53aWNqc2NvemhOYnJlNUdIOFA2YWhzc2Z4dVRMR2VOOXZ4OTd2TnZES3JXRVFCMlZGSEkzcjRBWmVYd2loWFRaaFlIUWM4RUIzVQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Megaspeed charged in Singapore: Nvidia chips, export controls and US probe",
-      "source": "Israel Hayom",
-      "pub_date": "2026-12-28 14:49",
-      "epoch": 1798440594,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed with conspiring to illegally transfer $161M in servers with Nvidia chips",
-      "source": "Fox Business",
-      "pub_date": "2026-12-28 14:38",
-      "epoch": 1798439880,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWGwzUGRHZGczdWZDd0hiVHZxRzZ2VmVydWlXcGxXdnZVbTlCd3B6Y3pfbnY2ZmRNRUlqeG5ZVXBIRFBNQmtoaDRIbTdnUXUwcjJGTkFuYi1XWThBNlpyRVF6anUtZnFUblNvTTN4NU9Ucm5mSXY5R2xqU1BHM1Y4V1BaQkZqeHhsMHktaGpWRzA2eTBYbmZzV193U0dEWWw2SXA3Mkd0WHAwZXQ3TkFEUE9weG1qOHRIOVE0VVdNSGQ4QmvSAcgBQVVfeXFMUEhVdGYwREVlQUJPZVJ5YXplTzBOWHc0cEtmd3J1ZXBGSkhsd0N0ZHVrWTV5YWJoUHpiNjVGTlVJSFNKRTIyMXRrb2NaSW1aRDNVeWU1d2xVZ3hGQVlXelk2TFNvU3NwZXczeFBzMUJrSmExS1BWU0pSb0FQSFRva0pOS2g0MlJ5bjZEMGZQU0ZqU2I0WU9JcDJwckNpSkJmbnBpa1JreUVBQXNQTmJyNEktTmo3akJXMWlqOE85Sl81R3RWTGd5b3g?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "MU Stock Has Plunged Nearly 40% From Its 2026 High — ‘Big Short’ Investor Vincent Daniel Sees Wild Ride A",
-      "source": "Benzinga",
-      "pub_date": "2026-12-28 14:35",
-      "epoch": 1798439748,
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdjJPYXM5alBfTzVsd3NjM0FKTFdCREttdUxUZVR6a3QwOTg5bHQ0Z2xwUXNZWTRsOUs4VTVoZ1Y2aW45RFJqeE9RdFVOOTRsQUM0WjMwNXpIbnZnMkdnS3Y3NVgzRDJLdDJzajJvQ3BnUElLQktURm5CTU5fSE5uRnRsTGFpcmVJMTJ5eGxVbVlmRllpVU9tZ1p3bU9ERjI5c3ZtNmRXd0xNRWFFV185Q3JvLVM2REhUbWRpcTFSYjA1MjNDZ1JEY3pkc2VwM1JEUmhyTWdiS0lrYWdtX2xYQkRtT2ZNS09aWl9pTUtzbmg5RXBnNzhraEQzWUYzb2J1eUE?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Megaspeed Granted Until February to Process Criminal Charges",
-      "source": "Bloomberg.com",
-      "pub_date": "2026-12-28 14:34",
-      "epoch": 1798439640,
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY08xUllwYkdpZDI2dkJNOVhwT29SeFJBOEFvMkNXWTJKQndxQktBSnJQWE5xeVM3bTAtdGlObWVucHU1dVp3b2ppbXA5UnBSeVhfWGN3S2RyVjhhWDZxTGJ6UzRHUWYtSkJraVlLTGdRMXB5aVliSHZ5NkdCakRvYk5SYkdvRnNGcWI0dExuNzRNUXltUXMtU1ZMblA2a3hURTRyMF84Ty1XTDJlanJuWA?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-      "source": "NPR",
-      "pub_date": "2026-12-28 14:31",
-      "epoch": 1798439516,
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX005V1RxeVlYNlQyT25JNkNzWlkxYm1MS0VydG52M01xekl4dnRXaDc2Q1VxcUFsSWdzMFRXNVRIYnN3UmlnbXhyc084ZTBRMFBPczcxSzdUcWNXT0xCT3dPSFVLSVJ2OVpQWXBKTFdSUjB4NDY3QjBfd2M2QUQtNWgwbw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia EUV Capacity: 6-9% of World Supply, Epoch AI",
-      "source": "shattered.io",
-      "pub_date": "2026-12-28 14:23",
-      "epoch": 1798439033,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZi1nUDlLNjRBUV9DTmVaTUhRdjhiMkoxb3NEMld5alFXaFN5MXZSY0pfenUwRmJ4VlE4aWxTLVR3aml4ajRaTjh6SF9td3I2OXFXck8xblh0MkNpTVFBX3ptU19YOEFJNjF2NWZsSWhab2IzMzZvdWNDa0VYdm5zc0lKSjdDWXA2Tnloa2ZGTGdQOVRUcDE5Sg?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "SK Hynix eyes AI partners in Taiwan beyond TSMC",
-      "source": "digitimes",
-      "pub_date": "2026-12-28 14:20",
-      "epoch": 1798438808,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2tydGpIRGF5SnRmT2ZtQ1pPdkQ3REI0Y2VrMXJwa0RrbEVJTFgzN081dk1QcU5FMnJMMUItUnJqSEppTFZ6eXItZ1ZRcEZrazhmUWNDNVhvVnFTOGg1NF82SUthOFlTa2RkZ0s5cEJCV2REc2xRcTNJRzhwb0xIWjJ4MmZfdzE4N2NoVFQ4bF8?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
-      "source": "The New York Times",
-      "pub_date": "2026-12-28 14:10",
-      "epoch": 1798438217,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLV9RRmU5cTFFVHhzVDU5RkxFdmFWbEtCdHJZUkgzZUhXVldudHJaOVZHb3BWRjVHb2FWaHBEUVZHQnoxcGtOdmZ4Z21yY2FuT2xLQUpUekNlcEd0NkxITWEteVNJNWI4U250azlEX0tnM1NiX2g0cVZ2N05LRkM0M2VR?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-      "source": "WSJ",
-      "pub_date": "2026-12-28 14:07",
-      "epoch": 1798438020,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRkJWU1h2S21zSXVwMjdHakptSTU5Rnk2VEN6Vzhab0o2Z05pb21Ya0lpZkEzdy03dzk1NjFHQVlULUxzXzQ2WGVSYmxuTFA1S3VwNnN1bnFlYmc5aHRwSXlNUllxV21YaUlmRTh3eHprOXRuaEJaUVk3SG5DZkhSbW8yNXo4Mmo3TDlFckM1YWE4SHhXT0ktSjVXMGU2Z3NmM19WS1FnRzc0dUhIU01xYXlQTmk?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Megaspeed Charged in Singapore: What Is Alleged in the Nvidia Chip Case",
-      "source": "Around Prague",
-      "pub_date": "2026-12-28 14:05",
-      "epoch": 1798437943,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRVU2VjFSdE94UXdIZllaQTZISnpTcVc5RnowcjVOb29LY2g4VUZqOXBEQzZJREtjQ2FuWmRLYU42QjhWZ3JzNTRIcEt2T01UMHh6aHZ0VjZ1TVY4TVRGaUNKOGt6eVIzS0p0LTJkdjd6T0lXQUtMWTRndXhEQWxkQzhqUEpiUWVYZWVNYVBWRk1Wd1B3WlpKOGNRbTVUVFU0QjhXd2dQNzlZVkVRemU0czZQVQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
-      "source": "The Guardian",
-      "pub_date": "2026-12-28 14:00",
-      "epoch": 1798437600,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0lJMUZ2OFZWcEhxV09tNXpUamhmUl9MU21pT2dFa2R3cURqY0Q1U256bFRPV0V4cEdsOTBXTVpRd25HSXVuQ19telY1NnNaaUwxZjV5dkRjTlpGZXpYUWZ0a0tjYWg3VjQySC1sNHpvV1VOV1pnemJneXBFenFvSFdZQlU3TUxGZ0EyMnBxWm5DWGxKX3A4MzRCRDN4OTQ3WTZsSjF1ZFBzMEllQ2c?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore lays criminal charges against Megaspeed for conspiring to illegally transfer Nvidia chips",
-      "source": "CNN",
-      "pub_date": "2026-12-28 13:59",
-      "epoch": 1798437568,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBUbUdRNV9SNzVmYTdTWVVudGgzQzdsS3lNTk9DbFQ0ZmxzSjZSV1hGcVEtR0cwMFJNeWVjNkFXRDJEbnA1bjZXM1ZkXzczaWwtVkJkNWh0S3VPNDVYZEdvTzRwU3NVM2tubmdoc2xicjc1aEJsRUJLRzlEc3o1ZnllT3E3TFVLajJnS1NqRDY4QkFfVFRiNy15SjNvX1U?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed over Nvidia chip transfers",
-      "source": "Financial Times",
-      "pub_date": "2026-12-28 13:55",
-      "epoch": 1798437350,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRDQwRWx1YjQyNjA0MmN4Y2JBbmtiWl9aam9PZzlCOUg1Rjc1NzNpS3M0U1VYTEVWV2s4cDdjUXRHclUtOG96N1NGVjAwNFJTRmcwYkVXNmREb0t2Y1A2cFF5SFB4eHI1d0VDa2hxR3Q0RFFLdERNNUJVVzN1WVVmWXVQcHc?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Prosecutors Charge Megaspeed In Singapore Over Nvidia Chips",
-      "source": "Talk Radio 98.3 WLAC",
-      "pub_date": "2026-12-28 13:52",
-      "epoch": 1798437120,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3N6YjlCZ0YtbWRCbG1HanJmdV91MGlRNmVaWTNnaFJpWGxUZE1TcmtQeGJXQ2Q2bTVJQ191OFZmX1p6RDZoVHY5TzVabVFTWG5iS3lBZ2U2azU1TEZyeUVCRkYySUhSU2ZsMWR5SEtKOS1SQlRnNHUzU0tBVnJxWGJuZTh3TXFRTm1QZFNGRlRYLTBQTzVFdjFiM3VMb0R1Rzhwdm1R?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed over illegal Nvidia chip server transfer",
-      "source": "Yahoo",
-      "pub_date": "2026-12-28 13:48",
-      "epoch": 1798436880,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHZqbDZhdUdGNFpqeFlfQVpXTGM0bFkxZlV6VWU3MTlWMkpMVU5lVHlEMXkwMG1nN1BNU05rUk5ibkNlN2FTZlZzdHNSbWVaTmZ2RXpVT3YwVXJhWGtLNktHQWRyV2NYYWp6ZHlZamJ5Vzh2NWpBOWdKSllWNk9FdmZFQVBjRmoyQnViNl9IVlgzbTFXSVh5RjBVYjl4dw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed in Nvidia chip investigation",
-      "source": "UPI.com",
-      "pub_date": "2026-12-28 13:35",
-      "epoch": 1798436127,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVWwtRXZYbXJIR3A0QmVLaTVhZUtHdjIxTEpxVWVCT1hZSGtJTU9jQUxSbzh2WEcycTB3SFVBcnBsTzhhMEVoMHhnaHhXWkVIZlcyVWtuRENKcnNmbXl3bmJ4NmpZTUdYalE2d0RKNDZDb3FSUVdUMWFEMDZEMWhtOUduckV0bGR2RU05b3gyOXAxMWJtSEF6Tg?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed over illegal transfer of $162m in Nvidia servers",
-      "source": "MLex",
-      "pub_date": "2026-12-28 13:31",
-      "epoch": 1798435895,
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU3YwbGJ5aDlvbFJleGxzVFQ0SzcwWGhQZ1pTN3ZVU2kzN2k3VkY2UWk2V0pXVFRrU0RvQndWbVFFVFBmZHJQemJfSkx6b0NJWGVLVjZNcllLUWRpdnd3S3VGZzkxYm9YWWpaOVFva3ZXSDkzWnNuOWg1dnpLRHhaaFcwemdZVFZGODdyanFDR3hyR183OENMa2RvQlJiSEFLMVVnSU5KOWxWbUNKWU1mZjZnNkM2OFJ6X1poM1NWanh6d3FXLVJDbDZRM1o4NFJOeDZNOE1DdExyUdIBWkFVX3lxTE9zckhBak5Fa3lxMlV3RUZVbHBkeE5saTVULUszOWVpMnBDenBTeGV0ckR6VlB4eUE0emVSVUp1Y3haaTdUNlJzdlMyd2JnTUw2MW5HNEdTS2EwUQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore Charges Megaspeed in Nvidia AI Chip Diversion Case",
-      "source": "kaohoon international",
-      "pub_date": "2026-12-28 13:29",
-      "epoch": 1798435761,
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YSEtpem02cU13SGE1aEY5T19JVXl2RXBadDNiY1Yzb1VLanJ1SW52ZF94ZFZiN3hlRmtjT3BwZ1c5V3VueGFLVXp1ZktBeWFIUm9PcU5qeGc1ZWNYaHN1TQ?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Singapore charges Megaspeed over transfer of 576 Nvidia AI chip servers worth US$162 million",
-      "source": "CASRAI",
-      "pub_date": "2026-12-28 13:24",
-      "epoch": 1798435483,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaWVldlpENXlGQWdzZjh5MWR3S0dPZXV3b2NQU0o4ODdWcTZQSVFqMjlFTFZzTjJ4eGxHZmYySi1QaS1GQloyNmZtT3JPRVo2TzdGS0FzRWJrUm1sQ3R4MkU2bmY5WVFvOUQyNXBBdHpINFhXOGxkN3Z3Z25hRFplYw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+      "title": "The Trump Effect: 5 Things The President Said In 2026 That Moved Markets",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-28 13:10",
-      "epoch": 1798434636,
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-intc-mu-re-rating-coming-world-trade-securities-sees-chip-recovery-in-2027-as-earnings-backlog-signal-expansion-despite-stock-correction/cNdM9gwRa9G?.tsrc=rss",
+      "pub_date": "2026-12-29 12:34",
+      "epoch": 1798518860,
+      "url": "https://stocktwits.com/news-articles/markets/equity/the-trump-effect-5-things-the-president-said-in-2026-that-moved-markets/cNdwilcRaaw?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Megaspeed Faces Charges Over Illegal Transfer of $162 Million Nvidia Servers",
-      "source": "marketscreener.com",
-      "pub_date": "2026-12-28 13:10",
-      "epoch": 1798434624,
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSVlBbFpWZEdEVWlqZ2pGZTVHQUE2RlBERHlXTDk4elBCaWxmM01ZTlRXdVhsZnl2Rk1WWmdzLThQeDIxSzloeGs3U01BY0g2aEJrUnhIN3N3LTA3dXpQLXpGMDJQdzJ1YzlKNTZ3ZnpFUzhXRHBOX25UaWdnTGxJU2NCT0owS3FxTVlDQmVZLVN1clA1LVcwYmo4WG5QbGl4QlZKNm4zWHdIREdoSnI0S3pDdXZtZjROUl96QTlNT2txVDJDVUpB?oc=5",
+      "title": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 12:21",
+      "epoch": 1798518082,
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-advanced-micro-devices-amd-042122299.html?.tsrc=rss",
+      "symbols": [
+        "AMD"
+      ]
+    },
+    {
+      "title": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls - NVIDIA (NASDAQ:NVDA)",
+      "source": "Benzinga",
+      "pub_date": "2026-12-29 12:21",
+      "epoch": 1798518072,
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTlaeHdxYi1ZUmlyMUpQS3NBbWRJclg5bU5WUGhDMDV0S3lFcFVqOHVOREY5QzcxQlVEZWU1WEs0clotWlFHTUJVaWV4OHlNSlNseEg4R3lMZVh1bUU1bmljeUdjZGdhYkVSTWdoSFBjVF9pcnVRTmIxaUUtX3RIcG1mUUozS2ZmdmRZWk51cmFSWDNxajI3VC14a2JkSHZHemMweFhTVkdoejNYbFQ3dkM3NlNqT2RYTnFYUjhSZEZobFJSajJkeVY3ZGNCQQ?oc=5",
       "symbols": []
+    },
+    {
+      "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 12:03",
+      "epoch": 1798517019,
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rebound-investors-shrug-040339896.html?.tsrc=rss",
+      "symbols": [
+        "TSM"
+      ]
+    },
+    {
+      "title": "Former Goldman Sachs VP Names 3 Stock Trades for 2027",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 12:00",
+      "epoch": 1798516800,
+      "url": "https://beincrypto.com/goldman-sachs-nvidia-stock-2027-trades/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "NVIDIA scandal",
+      "source": "Britannica",
+      "pub_date": "2026-12-29 11:59",
+      "epoch": 1798516744,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTE90Z0pMMmJWWGJzcTFwc3JjYlNpQTFfYkN3TTItSmJpMG9PNXhyU19oNUpRckVOS3Z0WUZuYzNTVlhpdERyOTg0R3k1WDNnMnNCN09ON1N4Zk0?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 11:52",
+      "epoch": 1798516340,
+      "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 11:50",
+      "epoch": 1798516202,
+      "url": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Elon Musk’s $51 Billion Nvidia Bet Meets Jensen Huang’s AI Ambitions",
+      "source": "Newsweek",
+      "pub_date": "2026-12-29 11:41",
+      "epoch": 1798515660,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWExacEJ3TXBiblNjOGotNEpKZ1RPa2t6N19lM1pILWVyRTV0bjhrT3hGNjJqSlhkM0FrZEYtTlZrVjh6VG8yelJWOUdtVGp5YkROdjNmM1JFV0h3NjhKaXZBUXBfSUFWZEJjajR5MGlFc0hDSm8tNS1EWG9EV2E1TjRyMjdwMXBtWklsMUprS2J0dGVORXNMWk9XQU5TYllF?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "DeepSeek, Moonshot Tap Huawei Ascend Chips to Cut Nvidia Reliance",
+      "source": "AI Weekly",
+      "pub_date": "2026-12-29 11:30",
+      "epoch": 1798515056,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2JDMkd0ZExFc3ZfeUEtVWk1aEJ4cXpUUi03M3BzVFhQd1A4ck5wVkFtZ2RTVnR3MV9zT0FqX0tDNnlLblJQbXNuMTZjWWpwVGRVUjVuQ2RteXdYVnhoc2hoYUtLaS1YWG5wTjA3Z1dyNWNrZUpfMVJZOE50QkdoeTBTT1BiSEdqczRKaEZ3NjFCSzBPMWc?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Analyst estimates up to 30% of Nvidia's revenue was China-related, sees 'some softness' in 2027",
+      "source": "CNBC",
+      "pub_date": "2026-12-29 11:11",
+      "epoch": 1798513881,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRC1JNHpiVm1mUnZMMVZyMkZNZ3BmZGZxSDNNdFpoUXQ2OVFscmJpeEVzRzN1NmpYVDBwYlRSWTFwSjVHRU40TmZ6THNKQ1EyWlE4eTQzUHVCVXlNR2dNMzNtVXpXWFhzS1pnRlUzUXc3LVpqS0Qtc2x4dHEzQU0xWE91QkdYTGxfemg3cjd5Q1p1a3cyZTY5YjQ2Y3NjalhabzJzREpDQ3ppZlJhVDNFeXBCbw?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Micron Technology (MU) Gets Big Customer Funding Locked In For Memory Supply",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 11:08",
+      "epoch": 1798513734,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-gets-big-030854454.html?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 11:08",
+      "epoch": 1798513686,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html?.tsrc=rss",
+      "symbols": [
+        "AVGO"
+      ]
+    },
+    {
+      "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 11:03",
+      "epoch": 1798513380,
+      "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 10:45",
+      "epoch": 1798512339,
+      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "TSMC Wafer Revenue Share From 3-Nanometer Chips Reaches 33 Percent",
+      "source": "CEOWORLD magazine",
+      "pub_date": "2026-12-29 10:42",
+      "epoch": 1798512139,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1NaNDdaTDdfZVVHYU9LU25PaWF6RTR0bUhNMEN2U0UwT1p4TldYcUw1azN0dmhWSlFrY1dxXzRhUjJ5WnBJN0hxamlRWWExQm1WZzh5MHJpemYycS0wcWh3VzNuV0RvYTBVY1RqNVM3NHVMb3otSDhIU2lMakdaemN4ZC1OLXZuUDUwaHREMURzV1FBZGg2SmxzUlBJUDhh?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 10:21",
+      "epoch": 1798510903,
+      "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Little known AI memory stock with Micron in its corner surges 17%",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 10:03",
+      "epoch": 1798509780,
+      "url": "https://www.thestreet.com/investing/stocks/little-known-ai-memory-stock-netlist-with-micron-in-its-corner-surges-17?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Singapore charges tech company over alleged illegal Nvidia chip transfers",
+      "source": "KGW",
+      "pub_date": "2026-12-29 09:34",
+      "epoch": 1798508040,
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSThpQVg2WENnQUprdF9tTFhzMVI0WnkxY1RXcTVyV0VpSnh3U1ozTEJHYTNYZFRhMURmRU5JcXJzR1p0SWhjd2NyNXBuZkpGdEFjTF9mVHlnYWstQldZR3J0VDVwVEZhSG9wVXZORXVmLWdGMnlpbXExWWt5c0tPREtRdS1BSWdnUmJGQXFOY2I5S3ZlUFY3YmdyaEN5NkhtZ1lRM09wdnlabHI1Z1ZqT29adzFPMkdKS0htVXpmRUFjQXNTaUVuNGRaV2ZSVTBudXB3ZnhCclhQZTdyZ3ZzWExnNFVOdw?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Investigations deepen around Nvidia and Jensen Huang",
+      "source": "The Verge",
+      "pub_date": "2026-12-29 09:32",
+      "epoch": 1798507970,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 09:20",
+      "epoch": 1798507203,
+      "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why ASML Holding Stock Triumphed Today",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 08:55",
+      "epoch": 1798505758,
+      "url": "https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/?.tsrc=rss",
+      "symbols": [
+        "ASML"
+      ]
+    },
+    {
+      "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 08:50",
+      "epoch": 1798505417,
+      "url": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr&.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 08:50",
+      "epoch": 1798505415,
+      "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
     }
   ]
 }
