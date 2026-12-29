@@ -1,8 +1,124 @@
 {
-  "updated_at": "2026-12-29 12:59:34",
+  "updated_at": "2026-12-29 15:39:37",
   "errors": [],
   "count": 25,
   "news": [
+    {
+      "title": "Micron Stock Is Down 40% From Highs Over AI Demand Fears - Micron Technology (NASDAQ:MU)",
+      "source": "Benzinga",
+      "pub_date": "2026-12-29 14:53",
+      "epoch": 1798527222,
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbXVqRVlTRnhoYzR6SnRKM3U3UVhqZWJubHpxVTZuWjZ1RmhuaFd2U2QwQVRSTV9maS00REFiR05aRm9ldXB3UndUdFhwU3k4U0d4LUVhaDQ2Vks1QldSQk1yY2xNVkV1MU4yU3ViYXhfOVZsejBNMDUyTW5CVHRqZ0dKMzNoUmdXb202YUYyaHd6eEZtTFQwUVh1SVVmS2NTSDFhZmJTcmg0ZXRvVUlEQ3ZlbHZOTEFiMnI4Sm0wSjZoMEdxZWhqVjVB?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Singapore charges Megaspeed in case linked to Nvidia chip smuggling",
+      "source": "The Washington Post",
+      "pub_date": "2026-12-29 14:32",
+      "epoch": 1798525946,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYUtWMHl5alZPa3k0ZEVjMTIzRlVBQ3hILTg3OEN5cHBPRUZZd3lteXdGOEZBQ0pVak4xc0ZIbXJYS3JBZEVPZTgwcF9nTm9ORjJOMlYzUnQ5Q3BUMnFpaTM1Y0F0YkhSZzM4Y3FyRWFGaElhNG42S3NlR0o0ekVkaHpzN0w1NnpvTGx6N1pHWWVfM1c3MWRqOW5GNFJ5VFB1b3lvbVJIZElJcG1HSy1v?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Trump’s Power To Move Wall Street Is Fading, Says Analyst — Flags Bigger Threats To Markets In 2027",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 14:30",
+      "epoch": 1798525813,
+      "url": "https://stocktwits.com/news-articles/markets/equity/trump-power-move-wall-street-fading-analyst-bigger-threats-markets-2027/cNdwjF2RaOP?.tsrc=rss",
+      "symbols": [
+        "AVGO"
+      ]
+    },
+    {
+      "title": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 — Wall Street Sees Another 140% Upside",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 14:17",
+      "epoch": 1798525026,
+      "url": "https://stocktwits.com/news-articles/markets/equity/nlst-2026-rally-outperforms-mu-wdc-dram-nasdaq-relisting-memory-prices/cNdwjOGRaOb?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Michael Burry Says Nvidia Trouble Threatens AI Buildout - NVIDIA (NASDAQ:NVDA)",
+      "source": "Benzinga",
+      "pub_date": "2026-12-29 13:45",
+      "epoch": 1798523110,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0Jnc1AxZEo1Y214T0xUZHh1dlpUbXlMY3pISEZaUFlCZjZ4THFFbFhHNTZxZGtXMk5OYUgwVEh2RGVrM0ZBZ294UG90ZzV1ZUQ2SjZuVktneUZXak9nLTdTOG82c1I0cDZkOGlOM2NYTzZQMG8zTHpFb24tNnRrNWwtTWFCTlVCSHNIaUdRaFVMeGdPZ09BWDNLZm1FeFBkNU9YT3h4N1JTNnVWaFdjeDBhb3FwSFFlQW94VWdRRjZHaUxwa1E?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race — But Sees A Bigger Threat Putting Micron In Focus",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 13:29",
+      "epoch": 1798522156,
+      "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-google-rivaling-nvidia-2027-ai-chip-race-bigger-threat-micron-focus/cNdw1b7Raay?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Micron, SK Hynix Shares Slide as Pentagon Removes Chinese Biggest DRAM Chipmaker CXMT From Military Blacklist",
+      "source": "Benzinga",
+      "pub_date": "2026-12-29 13:20",
+      "epoch": 1798521631,
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSmhNejVROHVkNTZoVUdpcnR2aXFfODZNWk9pOHB2eFZmdF94Wi13Q0w3Q3NqZGZGNVdMQXFpQk1lQi11VzBsX1M1eUdBdmpGYmEzLWRaSFdBLUotWDRqTWdyUlQxUjE4RG1oeGpqWklHZnRYcGVYVlQ1VGRWUE1PUEhrVWdoOHpmWVFER1JGdnhTalFHS0Ffby1iUFVldFZiQVpmbVJmYk05bFRyZUVneFdKYzlQSldnSUlKZDdGdzBHeG1oM1E0NllpbjNXOU5TdWtoNGxnbkFsMDhXcWZ0UkhTR2pxNEFJOUNDMzVNaXRlVTA?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 13:20",
+      "epoch": 1798521602,
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "AI Stocks Recover From Early Selling Pressure: How Nvidia, Broadcom, AMD and Intel Stocks Progressed on Wall Street",
+      "source": "Kotak Neo",
+      "pub_date": "2026-12-29 13:18",
+      "epoch": 1798521528,
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZhWHdXLXl3aTY0bXhfdTg4TmhvV0VRYUFjSFgyb3h3T3V2dHVySWFjNEYtNGRrM3I1S0tmb08zWGF2S0lWRlgxSktCSmNvTmI1MHc2ME5vTXZxbFpHTzBtVkhFdDQ2ZzJycnBQNGl0ck11SVZyMHpudlkzQktfYTdhZjNjc3ZQemdjSVdHRnFvaXhLdzhIWTJmRC1uNU8tenIzaFp3dEpsUDNfRVRZSlVsYnQ3SWRXdEFvQUFXdUdDZHdoQ080ZV8yZU5iSXNuMERtTW40UHdsUTF2enMxNXdVcC1EN3RlMnVoRlpRQQ?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Nvidia’s Jensen Huang And Wife Give Away $132M In Shares For Charity",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 13:16",
+      "epoch": 1798521407,
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-jensen-huang-and-wife-give-away-132-m-in-shares-for-charity/cNdwKorRaaU?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-29 13:04",
+      "epoch": 1798520665,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "NVIDIA scandal",
+      "source": "Britannica",
+      "pub_date": "2026-12-29 12:59",
+      "epoch": 1798520361,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTE90Z0pMMmJWWGJzcTFwc3JjYlNpQTFfYkN3TTItSmJpMG9PNXhyU19oNUpRckVOS3Z0WUZuYzNTVlhpdERyOTg0R3k1WDNnMnNCN09ON1N4Zk0?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "[News] TSMC Reportedly Eyes 5–10% Advanced-Node Price Hikes in 1Q27; What to Watch at January Earnings Call",
+      "source": "TrendForce",
+      "pub_date": "2026-12-29 12:48",
+      "epoch": 1798519706,
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTUp4SUltOGI2NmpJOWpXRmVfZS1TU2tHUEtKM0JYcE9Sc0d5QlNUTDVzWDFKdC1hWHJjckpqeTFTRDNXNGp6MVdCa1VQcmFybUpDNkFwVUJOOWpUcmZ5enMzcXJKYjE0UkIyR0gzcjVJTFBnYkNHNE9HamhCRzRKblBNeElvdl9vQS1RVmIyTmhxTTJoTFRnNHN6bE5IbF9FR2phXzJWOVV2R1FTS0YxNzAwV0tENENNS1dNSWhmME9SMjNwdEt6UEc3NjBBaVA4Zk45S0V2SnMwUVk0ZVJlQQ?oc=5",
+      "symbols": []
+    },
     {
       "title": "Semiconductor stocks endure a historic year: Volatility hits highest level since the dot-com bubble burst!",
       "source": "Moomoo",
@@ -22,6 +138,14 @@
       ]
     },
     {
+      "title": "Investigations deepen around Nvidia and Jensen Huang",
+      "source": "The Verge",
+      "pub_date": "2026-12-29 12:32",
+      "epoch": 1798518770,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "symbols": []
+    },
+    {
       "title": "What Does Advanced Micro Devices (AMD) Need To Prove In Enterprise AI?",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-29 12:21",
@@ -37,6 +161,14 @@
       "pub_date": "2026-12-29 12:21",
       "epoch": 1798518072,
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTlaeHdxYi1ZUmlyMUpQS3NBbWRJclg5bU5WUGhDMDV0S3lFcFVqOHVOREY5QzcxQlVEZWU1WEs0clotWlFHTUJVaWV4OHlNSlNseEg4R3lMZVh1bUU1bmljeUdjZGdhYkVSTWdoSFBjVF9pcnVRTmIxaUUtX3RIcG1mUUozS2ZmdmRZWk51cmFSWDNxajI3VC14a2JkSHZHemMweFhTVkdoejNYbFQ3dkM3NlNqT2RYTnFYUjhSZEZobFJSajJkeVY3ZGNCQQ?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "$NVIDIA (NVDA.US)$",
+      "source": "Moomoo",
+      "pub_date": "2026-12-29 12:07",
+      "epoch": 1798517236,
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNUkNUSi1KUnlDNjl3ZTdJZ1pWWnJpejk4RlR5Vjd6djd0MFFhb0RQWXlib0ZHN3Vyd0ROWkdSbHhtQWJuUDVxNnJhWFdudkduYkhiS1JCV1JDQmlJa1JxMjVwZUtlLWx2XzJIanZieVZhdl9FWXZST2JCM0RZMkpCaDljQUMtN0FldDQ0Y2RQVkFVTlpFSURCLXQ5SHZhMjVlcjJ2V3ZNb29uX1A1MUJ1OUlLU3UzTjgydjc4SEpnOHFqUUotX085Mm1TYmNtaFVvWGlYOTRqb3NrZkRjYTBNbHFaYmliOWRXcGQybDNaT016aGt1WTJvbmhCZXRObFdTWjFzMzJIZUJhejR0RlU1dERXLXN0VXlDeTk2ajdHdUs2N1VUSnc3UDI4T2o0eG5KSUpheXpvd252Y0VXY1VTRUF5bV9ZMVY0?oc=5",
       "symbols": []
     },
     {
@@ -58,14 +190,6 @@
       "symbols": [
         "NVDA"
       ]
-    },
-    {
-      "title": "NVIDIA scandal",
-      "source": "Britannica",
-      "pub_date": "2026-12-29 11:59",
-      "epoch": 1798516744,
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tTE90Z0pMMmJWWGJzcTFwc3JjYlNpQTFfYkN3TTItSmJpMG9PNXhyU19oNUpRckVOS3Z0WUZuYzNTVlhpdERyOTg0R3k1WDNnMnNCN09ON1N4Zk0?oc=5",
-      "symbols": []
     },
     {
       "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices, Surcharge For Extra HPC Orders",
@@ -102,138 +226,6 @@
       "epoch": 1798515056,
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc2JDMkd0ZExFc3ZfeUEtVWk1aEJ4cXpUUi03M3BzVFhQd1A4ck5wVkFtZ2RTVnR3MV9zT0FqX0tDNnlLblJQbXNuMTZjWWpwVGRVUjVuQ2RteXdYVnhoc2hoYUtLaS1YWG5wTjA3Z1dyNWNrZUpfMVJZOE50QkdoeTBTT1BiSEdqczRKaEZ3NjFCSzBPMWc?oc=5",
       "symbols": []
-    },
-    {
-      "title": "Analyst estimates up to 30% of Nvidia's revenue was China-related, sees 'some softness' in 2027",
-      "source": "CNBC",
-      "pub_date": "2026-12-29 11:11",
-      "epoch": 1798513881,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRC1JNHpiVm1mUnZMMVZyMkZNZ3BmZGZxSDNNdFpoUXQ2OVFscmJpeEVzRzN1NmpYVDBwYlRSWTFwSjVHRU40TmZ6THNKQ1EyWlE4eTQzUHVCVXlNR2dNMzNtVXpXWFhzS1pnRlUzUXc3LVpqS0Qtc2x4dHEzQU0xWE91QkdYTGxfemg3cjd5Q1p1a3cyZTY5YjQ2Y3NjalhabzJzREpDQ3ppZlJhVDNFeXBCbw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Micron Technology (MU) Gets Big Customer Funding Locked In For Memory Supply",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 11:08",
-      "epoch": 1798513734,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-gets-big-030854454.html?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Is Synopsys (SNPS) A Bargain On Ansys Integration Hopes?",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 11:08",
-      "epoch": 1798513686,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/synopsys-snps-bargain-ansys-integration-030806885.html?.tsrc=rss",
-      "symbols": [
-        "AVGO"
-      ]
-    },
-    {
-      "title": "Why Nvidia and Micron stocks hold the S&P 500’s 2027 fate",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 11:03",
-      "epoch": 1798513380,
-      "url": "https://www.thestreet.com/investing/stocks/nvidia-micron-stocks-sp-500-2027-earnings-fate?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Singapore charges Megaspeed over alleged Nvidia chip smuggling",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 10:45",
-      "epoch": 1798512339,
-      "url": "https://finance.yahoo.com/technology/ai/articles/singapore-charges-megaspeed-over-alleged-024539638.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "TSMC Wafer Revenue Share From 3-Nanometer Chips Reaches 33 Percent",
-      "source": "CEOWORLD magazine",
-      "pub_date": "2026-12-29 10:42",
-      "epoch": 1798512139,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1NaNDdaTDdfZVVHYU9LU25PaWF6RTR0bUhNMEN2U0UwT1p4TldYcUw1azN0dmhWSlFrY1dxXzRhUjJ5WnBJN0hxamlRWWExQm1WZzh5MHJpemYycS0wcWh3VzNuV0RvYTBVY1RqNVM3NHVMb3otSDhIU2lMakdaemN4ZC1OLXZuUDUwaHREMURzV1FBZGg2SmxzUlBJUDhh?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 10:21",
-      "epoch": 1798510903,
-      "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Little known AI memory stock with Micron in its corner surges 17%",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 10:03",
-      "epoch": 1798509780,
-      "url": "https://www.thestreet.com/investing/stocks/little-known-ai-memory-stock-netlist-with-micron-in-its-corner-surges-17?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Singapore charges tech company over alleged illegal Nvidia chip transfers",
-      "source": "KGW",
-      "pub_date": "2026-12-29 09:34",
-      "epoch": 1798508040,
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSThpQVg2WENnQUprdF9tTFhzMVI0WnkxY1RXcTVyV0VpSnh3U1ozTEJHYTNYZFRhMURmRU5JcXJzR1p0SWhjd2NyNXBuZkpGdEFjTF9mVHlnYWstQldZR3J0VDVwVEZhSG9wVXZORXVmLWdGMnlpbXExWWt5c0tPREtRdS1BSWdnUmJGQXFOY2I5S3ZlUFY3YmdyaEN5NkhtZ1lRM09wdnlabHI1Z1ZqT29adzFPMkdKS0htVXpmRUFjQXNTaUVuNGRaV2ZSVTBudXB3ZnhCclhQZTdyZ3ZzWExnNFVOdw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Investigations deepen around Nvidia and Jensen Huang",
-      "source": "The Verge",
-      "pub_date": "2026-12-29 09:32",
-      "epoch": 1798507970,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 09:20",
-      "epoch": 1798507203,
-      "url": "https://www.fool.com/investing/2026/12/28/did-anthropic-just-say-checkmate-to-nvidia/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Why ASML Holding Stock Triumphed Today",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 08:55",
-      "epoch": 1798505758,
-      "url": "https://www.fool.com/investing/2026/12/28/why-asml-holding-stock-triumphed-today/?.tsrc=rss",
-      "symbols": [
-        "ASML"
-      ]
-    },
-    {
-      "title": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 08:50",
-      "epoch": 1798505417,
-      "url": "https://www.tikr.com/blog/renting-out-chips-to-take-advantage-of-the-shortage-ends-when-the-shortage-does-coreweave-and-nebius-should-worry?ref=yahoofinance&tlnk=yf-261228-3xh95gmr&.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 08:50",
-      "epoch": 1798505415,
-      "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it?ref=yahoofinance&tlnk=yf-261228-hjpx87wq&.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
     }
   ]
 }

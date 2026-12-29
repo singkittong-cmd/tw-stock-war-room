@@ -1,31 +1,32 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29 13:00:16",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29 15:40:10",
   "sox_chg_pct": 0.84,
   "tsm_adr_chg_pct": -0.02,
-  "tsm_premium_pct": 7.79,
+  "tsm_premium_pct": 7.57,
   "us_key_drivers": [
-    "預期差：TSMC先進製程傳調漲價10%(N8)，機構重新評估半導體供應鏈議價力，消化部分禁令利空。",
-    "機構部位：費半(Q1)與ASML(Q9)出現技術性空頭回補，資金轉向具備CapEx保護的設備與晶圓代工標的。",
-    "總體風報比：科技股利空鈍化，亞股反彈(N5)引發過度悲觀情緒的修復，整體風報比逐步改善。"
+    "美光(MU)受 CXMT 移出黑名單衝擊，反映市場對記憶體產業競爭加劇的預期差，機構部位出現短期撤出。",
+    "ASML 與 AMAT 強勢反彈，顯示半導體設備端需求仍受機構看好，抵銷了部分 AI 終端應用的疑慮。",
+    "川普效應對市場影響力邊際遞減(N3)，市場回歸基本面與 CapEx 展望，目前處於擁擠交易後的震盪消化期。"
   ],
-  "tw_index_forecast": "台股下一交易日預計開高後區間震盪，預判區間為 38,300 至 38,800 點，上方月線MA20(38,859)為強壓力位。",
-  "opening_strategy": "開盤若跳空開高不追高，待拉回至 38,400 附近尋求支撐；若跌破 38,116 停損點則減碼觀望。",
+  "tw_index_forecast": "預計在 38,500 至 39,000 區間震盪，關鍵點位看月線 38,741 是否站穩。",
+  "opening_strategy": "建議買進價 38,550 附近，停損價設於 38,100，若開盤跳空站穩月線則小量加碼，可用現金維持 50%。",
   "holdings_alert": [],
   "top_sector_picks": {
     "favor": [
-      "晶圓代工與設備：台積電擬調漲先進製程價格(N8)，ASML強勢大漲(Q9)帶動資本支出鏈",
-      "AI散熱與CPO：Vertiv持續上揚(Q11)加上博通帶勁(Q5)，產業趨勢明確"
+      "半導體設備：ASML 大漲帶動設備族群預期差修復",
+      "重電/散熱：VRT 持續走強，電力基礎設施需求具不對稱風報比"
     ],
     "avoid": [
-      "記憶體：美光拉回跌1.83%(Q7)且台股現貨表現分歧，短期籌碼較鬆散"
+      "記憶體：MU 走跌與 CXMT 競爭加劇，短期籌碼擁擠且基本面受壓",
+      "ASIC/AI伺服器：SMCI 弱勢與機構對 AI 建設疑慮未除"
     ]
   },
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費城半導體指數(^SOX) 收9,825.07 +0.84%",
-      "point": "費半小漲0.84%穩住陣腳，利於台股半導體供應鏈短期止跌回穩。",
+      "title": "費城半導體指數收漲 0.84%",
+      "point": "SOX 表現強於標普與那指，半導體族群具備抗跌韌性，有利台股電子權值股支撐。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
@@ -33,17 +34,17 @@
     },
     {
       "ref": "Q2",
-      "title": "台積電 ADR(TSM) 收348.03 -0.02%",
-      "point": "TSM ADR微幅震盪，台股溢價維持在+7.79%，提供台積電(2330)現貨撐盤支撐。",
-      "tag": "中性",
+      "title": "台積電 ADR 微跌 0.02%",
+      "point": "溢價率仍維持在 +7.57%，換算台股價格遠高於現價，對 2330 具備向上牽引力。",
+      "tag": "利多",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-29 05:00"
     },
     {
       "ref": "Q3",
-      "title": "輝達(NVDA) 收141.85 +0.01%",
-      "point": "輝達股價收平，市場等待營運進展，對台股AI伺服器組裝與散熱族群傳導中性。",
+      "title": "輝達收盤微漲 0.01%",
+      "point": "NVDA 股價在平盤附近震盪，顯示 AI 龍頭進入高檔整理，台股 AI 伺服器供應鏈短期動能受限。",
       "tag": "中性",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
@@ -51,8 +52,8 @@
     },
     {
       "ref": "Q7",
-      "title": "美光(MU) 收746.26 -1.83%",
-      "point": "美光下修跌1.83%，顯示記憶體短期有賣壓，對台股南亞科(2408)、華邦電(2344)帶來震盪壓力。",
+      "title": "美光收跌 1.83%",
+      "point": "受五角大廈將長鑫存儲(CXMT)移出黑名單影響，競爭壓力預期增加，傳導至台股記憶體族群 2408、3260 壓力。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
@@ -60,59 +61,59 @@
     },
     {
       "ref": "Q11",
-      "title": "Vertiv(VRT) 收187.58 +1.09%",
-      "point": "VRT上漲1.09%展現液冷需求強勁，利多傳導至台股AI散熱龍頭奇鋐(3017)、雙鴻(3324)。",
+      "title": "Vertiv 收漲 1.09%",
+      "point": "散熱與電力基礎設施需求持續，對台股散熱族群 3017、3324 具備基本面支撐。",
       "tag": "利多",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-29 05:00"
     },
     {
-      "ref": "N8",
-      "title": "TSMC Reportedly Eyes Up To 10% Hike In Advanced Chip Prices",
-      "point": "台積電傳出先進製程擬調漲最高10%，強化毛利率預期，直接利多台積電(2330)。",
-      "tag": "利多",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tsmc-reportedly-eyes-up-to-10-hike-in-advanced-chip-prices-surcharge-for-extra-hpc-orders/cNdwhhMRaau?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 11:52"
-    },
-    {
-      "ref": "N4",
-      "title": "Nvidia Rental Plan Could Lift Valuation Past Chip Controls",
-      "point": "輝達推租賃方案突破晶片管制限制，激勵雲端服務需求，利多伺服器廠廣達(2382)。",
-      "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMTlaeHdxYi1ZUmlyMUpQS3NBbWRJclg5bU5WUGhDMDV0S3lFcFVqOHVOREY5QzcxQlVEZWU1WEs0clotWlFHTUJVaWV4OHlNSlNseEg4R3lMZVh1bUU1bmljeUdjZGdhYkVSTWdoSFBjVF9pcnVRTmIxaUUtX3RIcG1mUUozS2ZmdmRZWk51cmFSWDNxajI3VC14a2JkSHZHemMweFhTVkdoejNYbFQ3dkM3NlNqT2RYTnFYUjhSZEZobFJSajJkeVY3ZGNCQQ?oc=5",
+      "ref": "N7",
+      "title": "長鑫存儲移出黑名單導致美光與 SK 海力士下跌",
+      "point": "CXMT 競爭威脅 Priced-in，記憶體產業供給過剩隱憂浮現，台股記憶體模組廠需謹慎。",
+      "tag": "利空",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSmhNejVROHVkNTZoVUdpcnR2aXFfODZNWk9pOHB2eFZmdF94Wi13Q0w3Q3NqZGZGNVdMQXFpQk1lQi11VzBsX1M1eUdBdmpGYmEzLWRaSFdBLUotWDRqTWdyUlQxUjE4RG1oeGpqWklHZnRYcGVYVlQ1VGRWUE1PUEhrVWdoOHpmWVFER1JGdnhTalFHS0Ffby1iUFVldFZiQVpmbVJmYk05bFRyZUVneFdKYzlQSldnSUlKZDdGdzBHeG1oM1E0NllpbjNXOU5TdWtoNGxnbkFsMDhXcWZ0UkhTR2pxNEFJOUNDMzVNaXRlVTA?oc=5",
       "source": "Benzinga",
-      "pub_date": "2026-12-29 12:21"
+      "pub_date": "2026-12-29 13:20"
     },
     {
       "ref": "N5",
-      "title": "Asia stocks rebound as investors shrug off U.S. strikes on Cuba, chip curbs",
-      "point": "亞洲股市擺脫地緣政治與晶片限制陰霾迎來反彈，提升台股大盤市場風險偏好。",
-      "tag": "利多",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-rebound-investors-shrug-040339896.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-29 12:03"
+      "title": "Michael Burry 警告 AI 建設威脅",
+      "point": "機構大老對 AI 資本支出持續性存疑，壓抑台股 AI 概念股的高估值擴張空間。",
+      "tag": "利空",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON0Jnc1AxZEo1Y214T0xUZHh1dlpUbXlMY3pISEZaUFlCZjZ4THFFbFhHNTZxZGtXMk5OYUgwVEh2RGVrM0ZBZ294UG90ZzV1ZUQ2SjZuVktneUZXak9nLTdTOG82c1I0cDZkOGlOM2NYTzZQMG8zTHpFb24tNnRrNWwtTWFCTlVCSHNIaUdRaFVMeGdPZ09BWDNLZm1FeFBkNU9YT3h4N1JTNnVWaFdjeDBhb3FwSFFlQW94VWdRRjZHaUxwa1E?oc=5",
+      "source": "Benzinga",
+      "pub_date": "2026-12-29 13:45"
     },
     {
-      "ref": "Q5",
-      "title": "博通(AVGO) 收404.12 +1.44%",
-      "point": "博通上漲1.44%帶動網通與自研晶片氣勢，利多台股CPO與網通晶片廠聯發科(2454)。",
+      "ref": "N9",
+      "title": "AI 股從早盤賣壓中回升",
+      "point": "NVDA、AVGO、AMD 展現低接買盤，顯示機構部位並未撤出，台股相關供應鏈具備下檔支撐。",
       "tag": "利多",
-      "url": "https://finance.yahoo.com/quote/AVGO",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZhWHdXLXl3aTY0bXhfdTg4TmhvV0VRYUFjSFgyb3h3T3V2dHVySWFjNEYtNGRrM3I1S0tmb08zWGF2S0lWRlgxSktCSmNvTmI1MHc2ME5vTXZxbFpHTzBtVkhFdDQ2ZzJycnBQNGl0ck11SVZyMHpudlkzQktfYTdhZjNjc3ZQemdjSVdHRnFvaXhLdzhIWTJmRC1uNU8tenIzaFp3dEpsUDNfRVRZSlVsYnQ3SWRXdEFvQUFXdUdDZHdoQ080ZV8yZU5iSXNuMERtTW40UHdsUTF2enMxNXdVcC1EN3RlMnVoRlpRQQ?oc=5",
+      "source": "Kotak Neo",
+      "pub_date": "2026-12-29 13:18"
+    },
+    {
+      "ref": "Q9",
+      "title": "艾司摩爾大漲 4.28%",
+      "point": "半導體設備龍頭強彈，預示 CapEx 需求未死，有利台股半導體設備與台積電供應鏈。",
+      "tag": "利多",
+      "url": "https://finance.yahoo.com/quote/ASML",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-29 05:00"
     },
     {
-      "ref": "Q9",
-      "title": "艾司摩爾(ASML) 收1,402.11 +4.28%",
-      "point": "ASML大漲4.28%反映半導體設備CapEx樂觀，利多台股設備股家登(3680)、帆宣(6196)。",
-      "tag": "利多",
-      "url": "https://finance.yahoo.com/quote/ASML",
+      "ref": "Q12",
+      "title": "美超微收跌 3.43%",
+      "point": "SMCI 持續疲軟，對台股伺服器機殼與代工廠 2382、6669 產生情緒面負面拖累。",
+      "tag": "利空",
+      "url": "https://finance.yahoo.com/quote/SMCI",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-29 05:00"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-29 13:00:16"
+  "us_top10_updated_at": "2026-12-29 15:40:10"
 }

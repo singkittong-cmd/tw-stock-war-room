@@ -1,7 +1,7 @@
 {
   "stock_id": "3661",
   "name": "世芯-KY",
-  "generated_at": "2026-12-29 12:59:34",
+  "generated_at": "2026-12-29 15:39:39",
   "latest_bar_date": "2026-12-29",
   "hits": 3,
   "gaps": 0,
@@ -28,18 +28,18 @@
         "dates": [
           "2026-12-29"
         ],
-        "close": 3830.0,
+        "close": 3855.0,
         "low": 3820.0,
         "high": 3950.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 0.52,
+      "return_pct": 1.18,
       "tags": [],
-      "gap_text": "12-28 15:25 預判偏多（當時 3810），今日盤中實際最低 3820、現價 3830（+0.52%）",
+      "gap_text": "12-28 15:25 預判偏多（當時 3810），今日實際最低 3820、收 3855（+1.18%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -63,20 +63,20 @@
         "dates": [
           "2026-12-29"
         ],
-        "close": 3830.0,
+        "close": 3855.0,
         "low": 3820.0,
         "high": 3950.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.29,
+      "return_pct": -0.64,
       "tags": [
         "支撐守住"
       ],
-      "gap_text": "12-28 14:00 預判守 3740 元支撐中性（當時 3880），今日盤中實際最低 3820、現價 3830（-1.29%） -> 觸發【支撐守住】",
+      "gap_text": "12-28 14:00 預判守 3740 元支撐中性（當時 3880），今日實際最低 3820、收 3855（-0.64%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -100,20 +100,20 @@
         "dates": [
           "2026-12-29"
         ],
-        "close": 3830.0,
+        "close": 3855.0,
         "low": 3820.0,
         "high": 3950.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 0.52,
+      "return_pct": 1.18,
       "tags": [
         "支撐守住"
       ],
-      "gap_text": "12-28 15:25 預判守 3775 元支撐中性（當時 3810），今日盤中實際最低 3820、現價 3830（+0.52%） -> 觸發【支撐守住】",
+      "gap_text": "12-28 15:25 預判守 3775 元支撐中性（當時 3810），今日實際最低 3820、收 3855（+1.18%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]

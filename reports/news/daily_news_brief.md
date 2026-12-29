@@ -1,33 +1,35 @@
-# 📰 今日全市場重大財經新聞快報（2026-12-28 15:25）
+# 📰 今日全市場重大財經新聞快報（2026-12-29 15:40）
 
 ## 【🔄 昨日結論覆盤與思考修正】
-昨日預判偏多但忽略量能萎縮與地緣政治突發性，修正為：低量盤整時不預設底部，需待量能回升再行判斷。
+昨日看空忽略了外資現貨連買的慣性與地緣政治利空鈍化的速度，未來空方訊號需待收盤跌破關鍵支撐且低檔不追空。
 
-## 一句話結論（新聞情緒：偏空警戒）
-台股量能萎縮至月內新低，川普對外軍事行動與對內抨擊聯準會，加深地緣政治與利率政策不確定性。
+## 一句話結論（新聞情緒：中立偏多）
+外資連四買且權值股與中小型股同步強彈，封關行情啟動但需留意期貨空單避險壓力。
 
 ## 今日財經新聞 TOP 10
-1. `[2026-12-28 15:19]` **川普對古巴發動精確打擊**（利空）— 地緣政治風險驟升，引發全球避險情緒，對台股資金流向具負面衝擊。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6706509)
-2. `[2026-12-28 15:10]` **川普抨擊聯準會並要求全球最低利率**（利空）— 挑戰聯準會獨立性，美債殖利率與匯率波動加劇，影響外資對台股評價。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6706492)
-3. `[2026-12-28 14:45]` **台股跌169點收37870點創月內新低量**（利空）— 量能萎縮顯示追價意願極低，技術面失守3萬8關卡，短線動能偏弱。 [🔗 來源：非凡新聞台](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XUVVlRjhVVjd4YWs1aS1jaHRWV2RzZVRncmZ5X3RYWURlMFdhV3NSV3NoVDRJaElpbUJVOVExYnpvTl9feGx3QkpuVlRhb3ZPbGJLWFk0LTBYTWhv?oc=5)
-4. `[2026-12-28 15:08]` **外資買超縮手僅14.66億元**（中性）— 外資雖連三買但力道顯著減弱，投信反手加碼顯示內資嘗試撐盤但力道有限。 [🔗 來源：Yahoo股市](https://news.google.com/rss/articles/CBMilwNBVV95cUxPRU1IYTctelVXTWY2UFFHR3p5SWZKM0prS191OGphSDJHUzhZYVRTcjNnTENocURsR3FCREtrVzVMY3JBNGVCc1lRdy16bng0UlZtNDAxalpWYVU2VVg3QmR0VHRwN2NiRWJfTGlVb0x3RmN6WmhTYmtEMlNfWUFCekhUYlpnN0tzblBSdDdDUkFhUGlYd2tJSEQwOXNZTkQzRUsxeGRVUUNmSlRhUGVtRlI1V0ZRN1hBcjJocGNEX0I0emVva0lwOE1iSG8wLWliMnpINkhTSmNQUmdWZjdsQ1BzRFhlMjNiNFEzVHBXekZLcVlNeVRBUlp4bUZ4V1RkSkcxVV9SbFlUMlRIdVFmaEpLbi1Qc2pIdzZxR3JFOGFhOFZJQ0M5SWxCMlgzZktRVUZ0dklLZkw1dS05RlRiek9la0F3dTRWXzFPQzdPQUZIcUx1YS01VEtsemI3S0QzMmJwbXlFZFlKcERDNkVwb2xKWXBGSk1sVk9XRE1URk1BU2N1R1ZmLTd5ejZnakNzMXBTVW1OZw?oc=5)
-5. `[2026-12-28 15:10]` **台化押注12吋碳化矽半導體產線**（利多）— 傳統產業轉型第三代半導體，長期利於基本面評價提升，但短期仍面臨技術難關。 [🔗 來源：天下雜誌](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QVHlWM2UyRExKcFZZZlpZN3lnUnlwa19iTW9ha0JPZ25ibUZqbEE1LUl4YnhObmN0YktfXzYwckNnLWZsWGRoYUdmZWNQUQ?oc=5)
-6. `[2026-12-28 15:18]` **泓德能源高層換血董事長接任**（中性）— 經營權穩定有助於綠能業務持續推進，對能源族群具基本面支撐。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6706512)
-7. `[2026-12-28 15:00]` **Megaspeed涉洗錢遭新加坡起訴**（利空）— 涉及大額犯罪所得處理，可能影響相關供應鏈資金透明度與信用風險。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6706371)
-8. `[2026-12-28 14:54]` **散戶高槓桿遭反殺與名家減持**（利空）— 融資承接壓力大，市場信心脆弱，籌碼面仍待沉澱。 [🔗 來源：Yahoo股市](https://news.google.com/rss/articles/CBMi2gJBVV95cUxORC1LMUQ2bTZISG9SOGdqdXZOYUJySzJlYmZDaE1oeDhBeHREeEdxY1Z2bWpPb09PeGY3dkoxZzR1ZHI1TXdzWlBibzE2RjUtaENUVVREaVA0WVlXODJaakNJZ3RDUkEwR0lQV05Qak54Y1pGY2hQa3hkMUdRSENkM2J5Q0w0OXg4ZTBiN2tMSmZldG5WdXZyUzFUaXE2THlYMVQ1MWRxNFg2bExFclFRcFlONXRNTnR0YlRLYTRfc3FCX1hNYnRaUE1jT2RVbE9kS3U2SXpVOWJ2NTZINnhrQ0hYSTF6ZDR2ZFZWMUxhSUZadFhLWUMyS1pYSE1UUzR1bm5aNEJ6bk50N3RsZ2Zwc2c3VW9rYXp2bVNyQnh4OG9ONDlxS3VKMmZIQU9FRzBDVjk3VUtYMldKWDR3S0E0eS1LWWhOdWxNU24zbzdLQUZNM2wtYXl2c2xR?oc=5)
-9. `[2026-12-28 15:20]` **Syz銀行列2027十大意外情景**（中性）— AI網攻威脅央行系統，提醒市場對AI題材需關注資安與系統性風險。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6706390)
-10. `[2026-12-28 14:52]` **北市辦公室交易集中中山內湖**（利多）— 企業購置需求仍旺，反映部分產業基本面擴張動能尚存。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6706499)
+1. `[2026-12-29 15:35]` **外資連4買近600億但期貨空單破10萬**（中性）— 現貨買盤強勁但期貨空單創高，顯示法人對後市仍有避險防禦心理。 [🔗 來源：Newtalk新聞](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ydml0d1RuaVBCZVN3Vm9oRGlQOVFhZ0I1b3B1VnZ1N0ZqTFQtUExVY2ZzdUxlZUhGUF90T0NoV1pwY0JaeU5GM2IxVXphdTZEMHhXN3Z1dmJ2U1U?oc=5)
+2. `[2026-12-29 15:30]` **黑石2027展望看好AI、國防、ABF**（利多）— 國際機構長期看好AI與ABF載板，有助於相關族群評價修復。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6707754)
+3. `[2026-12-29 15:23]` **三大法人聯手大買378億元**（利多）— 外資與投信同步加碼，資金回流權值股帶動大盤收復月線。 [🔗 來源：風傳媒](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWMThSYWRpWjFUZkZWVTBZalVGMmQ4Y2daM1RWZVZRN2F3aXVjcXAyMUxNQ1E4cXlSVXM2aGlweGFKUzFlM1RKeHhNR0p5Zw?oc=5)
+4. `[2026-12-29 15:17]` **櫃買大漲4.11%站上300點**（利多）— 中小型股活躍，半導體、網通成交佔比高，內資信心回溫。 [🔗 來源：UDN](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4QUpuLVhyWlNtdkl5b3FudFYyQ2w1QlptdHZ2TXdkTWZYN3NScVQ2M2FQVm1jNTNEWHJ0eEFTZXp1Q2NTSEJnWDdkZ2ZxU3c50gFWQVVfeXFMUHpNM0EtSXY4UExfSnlZUUlyMk1Qa1BTNGRPNnlTa2plNnVweEpBdDVjU0xMSktnVW5qOFc0aVlyT0l3NDF5SktBMzg2cFZ5bjFtd1Z4N3c?oc=5)
+5. `[2026-12-29 15:15]` **地緣政治利空鈍化，日韓台股強彈**（利多）— 市場解讀川普關稅威脅為假利空，資金重新配置回亞洲科技股。 [🔗 來源：旺得富理財網](https://news.google.com/rss/articles/CBMiakFVX3lxTE1tcjdNRWhUdU9YOFdubG8taGc1SnREdlZMY0NPVXNfdWEwejdQdW1tTkVIVlU1UzZCWTRGTHRJdGlfQ0tCRVh1TER3eVF2ZHlyUUJ0MEc3QXQ4NmdXbEpEWDFJczRtR1RfSnc?oc=5)
+6. `[2026-12-29 15:15]` **台股飆904點收復月線但量能需補**（中性）— 技術面重回月線，但分析師提醒後續反攻需成交量配合。 [🔗 來源：工商時報](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBscVZLU3dIX0dWYWV6UV9SUlUwaDhMTUx4UXlhblJpcXRyY1Qtc3RabFU0b1NUcnZhQ3VzXzVTcGtGVlJkWHJhZHFNdEJKZWJYY0JLcC1jakx0eEtyMVdF?oc=5)
+7. `[2026-12-29 15:14]` **韓股三星、SK海力士反彈**（利多）— 區域半導體龍頭止跌回升，緩解台股記憶體與代工族群壓力。 [🔗 來源：優分析 UAnalyze](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTd19tSjNKTXYtblQ2Z1VnSS1sSDhQRjdHWktzdF9Lak41aUlOTWZoQllaOHVWWDBxOFlUTThsTy1fVWJRZUl3ZFdHSk9IbGptRUVTWHhB?oc=5)
+8. `[2026-12-29 15:13]` **萬嘉環保11月損平，明年獲利看增**（利多）— 惠民子公司量能提升，基本面改善有利於環保綠能族群表現。 [🔗 來源：鉅亨網](https://news.cnyes.com/news/id/6707791)
+9. `[2026-12-29 15:12]` **ABF、被動元件及千金股全面反攻**（利多）— 跌深電子股出現報復性反彈，資金流向高價與關鍵零組件。 [🔗 來源：知新聞](https://news.google.com/rss/articles/CBMib0FVX3lxTE44SjhBTzJSQnI2VUQzVUdfcGN6aXZlSW43eXBlTkl6Wm5nRjl0Wk0zMzY5SW95MHRVOHFZelNZRUZEenkzOC1hcUVXLXlZc3dVNEozWjJhTkxoc0FqYzE1aHlyU3AtV25XUU9EbW9LQQ?oc=5)
+10. `[2026-12-29 15:06]` **台積電、聯發科同步收紅**（利多）— 兩大權值股穩住陣腳，確立短線底部支撐。 [🔗 來源：CMoney投資網誌](https://news.google.com/rss/articles/CBMiggFBVV95cUxNakdIZ0w2STRmc3NTVllGclhhZ0MzRWJCdVVqVDBXUHpkWDFUY25ZTG93SVZLTDQtcTdXMnlDNklkWDJxSzEyUkRUUFBJMnpiZVo2X1RDZ1NWMHBDTVBvcWFZT05ieUFvdWhpZlZyTU1DMGpYTGtNTmhjZy1YR1dMbGp3?oc=5)
 
 ## 熱門題材
-- 半導體材料 (1326台化)
-- 綠能能源 (6873泓德能源)
-- 光通訊與AI (CPO)
+- 半導體與權值 (2330台積電, 2454聯發科)
+- ABF載板 (3037欣興, 8046南電)
+- AI與電力基礎建設 (黑石展望)
+- 中小型電子 (櫃買半導體/網通)
 
 ## 非持股潛力觀察名單
-- 1326 台化：轉型12吋碳化矽半導體產線，具備產業升級題材。
-- 6873 泓德能源：董事長正式接任，經營層定案有利於長期專案執行。
+- 3037 欣興：黑石展望看好ABF載板且外資買盤回流。
+- 2330 台積電：收復月線且外資連買，基本面受AI需求支撐。
 
 ## 風險警示
-- 台股成交量能探低，缺乏主流族群帶動，易受國際政治消息干擾出現劇烈波動。
+- 外資期貨淨空單超過10萬口，需防範封關前夕的結算波動。
+- 大盤反攻量能若未持續放大，易出現假突破。
 
 > 由新聞達人（gemini・gemini-3-flash-preview）依 Python 濃縮新聞產生，出處連結與時間取自爬蟲原始資料，0 Claude Token。
