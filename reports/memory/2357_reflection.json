@@ -1,7 +1,7 @@
 {
   "stock_id": "2357",
   "name": "華碩",
-  "generated_at": "2026-12-30 11:45:40",
+  "generated_at": "2026-12-30 15:12:22",
   "latest_bar_date": "2026-12-30",
   "hits": 3,
   "gaps": 0,
@@ -28,18 +28,18 @@
         "dates": [
           "2026-12-30"
         ],
-        "close": 793.0,
+        "close": 800.0,
         "low": 788.0,
         "high": 803.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.86,
+      "return_pct": -0.99,
       "tags": [],
-      "gap_text": "12-29 15:49 預判中性（當時 808），今日盤中實際最低 788、現價 793（-1.86%）",
+      "gap_text": "12-29 15:49 預判中性（當時 808），今日實際最低 788、收 800（-0.99%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -63,20 +63,20 @@
         "dates": [
           "2026-12-30"
         ],
-        "close": 793.0,
+        "close": 800.0,
         "low": 788.0,
         "high": 803.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.61,
+      "return_pct": -0.74,
       "tags": [
         "支撐守住"
       ],
-      "gap_text": "12-29 14:00 預判守 774 元支撐中性（當時 806），今日盤中實際最低 788、現價 793（-1.61%） -> 觸發【支撐守住】",
+      "gap_text": "12-29 14:00 預判守 774 元支撐中性（當時 806），今日實際最低 788、收 800（-0.74%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -100,21 +100,21 @@
         "dates": [
           "2026-12-30"
         ],
-        "close": 793.0,
+        "close": 800.0,
         "low": 788.0,
         "high": 803.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.86,
+      "return_pct": -0.99,
       "tags": [
         "支撐守住",
         "突破壓力"
       ],
-      "gap_text": "12-29 15:49 預判守 693 元支撐中性（當時 808），今日盤中實際最低 788、現價 793（-1.86%） -> 觸發【支撐守住、突破壓力】",
+      "gap_text": "12-29 15:49 預判守 693 元支撐中性（當時 808），今日實際最低 788、收 800（-0.99%） -> 觸發【支撐守住、突破壓力】",
       "corrections": [
         "壓力 775 已突破：上修目標至下一個壓力"
       ]

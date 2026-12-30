@@ -1,15 +1,13 @@
 {
   "stock_id": "3529",
   "name": "力旺",
-  "generated_at": "2026-12-30 11:45:40",
+  "generated_at": "2026-12-30 15:12:22",
   "latest_bar_date": "2026-12-30",
-  "hits": 2,
-  "gaps": 1,
+  "hits": 3,
+  "gaps": 0,
   "total": 3,
-  "headline": "K線技術人：12-29 15:49 預判守 3595 元支撐偏多（當時 3985），今日盤中實際最低 3850、現價 3960（-0.63%） -> 觸發【方向落差、支撐守住】",
-  "lessons": [
-    "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
-  ],
+  "headline": "3 項結論全數無重大落差",
+  "lessons": [],
   "reviews": [
     {
       "member": "chips",
@@ -30,18 +28,18 @@
         "dates": [
           "2026-12-30"
         ],
-        "close": 3960.0,
+        "close": 3980.0,
         "low": 3850.0,
         "high": 4150.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -0.63,
+      "return_pct": -0.13,
       "tags": [],
-      "gap_text": "12-29 15:49 預判中性（當時 3985），今日盤中實際最低 3850、現價 3960（-0.63%）",
+      "gap_text": "12-29 15:49 預判中性（當時 3985），今日實際最低 3850、收 3980（-0.13%）",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -65,20 +63,20 @@
         "dates": [
           "2026-12-30"
         ],
-        "close": 3960.0,
+        "close": 3980.0,
         "low": 3850.0,
         "high": 4150.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": 0.76,
+      "return_pct": 1.27,
       "tags": [
         "支撐守住"
       ],
-      "gap_text": "12-29 14:00 預判守 3220 元支撐中性（當時 3930），今日盤中實際最低 3850、現價 3960（+0.76%） -> 觸發【支撐守住】",
+      "gap_text": "12-29 14:00 預判守 3220 元支撐中性（當時 3930），今日實際最低 3850、收 3980（+1.27%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -102,23 +100,22 @@
         "dates": [
           "2026-12-30"
         ],
-        "close": 3960.0,
+        "close": 3980.0,
         "low": 3850.0,
         "high": 4150.0,
-        "is_partial": true,
+        "is_partial": false,
         "foreign_net": null,
         "trust_net": null
       },
-      "verdict": "落差",
-      "score": -1,
-      "return_pct": -0.63,
+      "verdict": "準確",
+      "score": 0,
+      "return_pct": -0.13,
       "tags": [
-        "方向落差",
         "支撐守住"
       ],
-      "gap_text": "12-29 15:49 預判守 3595 元支撐偏多（當時 3985），今日盤中實際最低 3850、現價 3960（-0.63%） -> 觸發【方向落差、支撐守住】",
+      "gap_text": "12-29 15:49 預判守 3595 元支撐偏多（當時 3985），今日實際最低 3850、收 3980（-0.13%） -> 觸發【支撐守住】",
       "corrections": [
-        "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+        "判斷準確，維持原邏輯"
       ]
     }
   ]

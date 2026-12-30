@@ -1,32 +1,32 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30 11:46:03",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30 15:13:37",
   "sox_chg_pct": -1.94,
   "tsm_adr_chg_pct": -1.56,
-  "tsm_premium_pct": 5.09,
+  "tsm_premium_pct": 4.18,
   "us_key_drivers": [
-    "美光(MU)重挫4.54%顯示機構對記憶體利潤率及AI利基型產品毛利產生預期差，致晶片股整體承壓。",
-    "AWS調高B200租賃價10%反映AI算力實質需求強勁，CapEx成長敘事未改變。",
-    "費半與主流科技股短線獲利結案修正，美股資金集中度暫時下降並提高市場波動。"
+    "美光(MU)重挫4.54%引發記憶體板塊獲利結案賣壓，機構在財報發布前夕出現資本支出與庫存預期的認知落差",
+    "甲骨文向博通融資157億美元挹注OpenAI晶片採購(N1/N2)，證實科技巨頭CapEx並未減緩，ASIC專用晶片需求強勁",
+    "費半(Q1)與科技權值股短線技術性回檔，但台積電ADR仍保持4.18%溢價，限制台股權重股下檔空間"
   ],
-  "tw_index_forecast": "下一交易日預期開低整理，測試 38,300 元支撐，上檔壓力看月線 38,741 元。",
-  "opening_strategy": "",
+  "tw_index_forecast": "預計下一交易日台股開低走高震盪整理，關鍵支撐位38,600元（月線支撐），壓力位39,300元",
+  "opening_strategy": "開盤若跳空開低不追空，觀察月線38,618元附近守備力道；若收盤確立止跌轉折再行建倉，可用現金保持60%以上",
   "holdings_alert": [],
   "top_sector_picks": {
     "favor": [
-      "AI水冷散熱：AWS調高B200租用費反映算力實質需求強勁",
-      "重電次產業：美股CSP CapEx持續擴大，電力基礎建設長線受惠"
+      "ASIC設計服務：得益於巨頭客製化AI晶片CapEx融資消息（N1）帶動長線需求",
+      "航運：避險資金與基本面運價支撐，資金轉進非電避風港"
     ],
     "avoid": [
-      "記憶體模組：美光重挫4.54%及評級遭調降衝擊短期表現",
-      "ASIC設計服務：博通與美股晶片大廠集體回檔壓抑估值"
+      "AI散熱：受Vertiv(Q11)回檔及台股散熱族群弱勢影響，短線回檔賣壓未止",
+      "記憶體：美光(Q7)大跌衝擊晶片與模組板塊市場信心"
     ]
   },
   "us_top10": [
     {
       "ref": "Q1",
       "title": "費城半導體指數下跌1.94%",
-      "point": "費半指數回檔整理，預計壓抑台股半導體供應鏈短期走勢。",
+      "point": "費半指數回檔修正，壓抑台股半導體供應鏈短期評價面表現",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
@@ -34,35 +34,26 @@
     },
     {
       "ref": "Q2",
-      "title": "台積電 ADR跌1.56%且溢價率收窄至+5.09%",
-      "point": "溢價率收窄顯示美股資金態度轉趨審慎，對台積電(2330)開盤形成短期壓抑。",
-      "tag": "利空",
+      "title": "台積電ADR收342.59美元，溢價4.18%",
+      "point": "溢價率略微收斂但仍維持高位，支撐2330台積電現貨逢低買盤",
+      "tag": "中性",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-30 05:00"
     },
     {
       "ref": "Q3",
-      "title": "輝達下跌1.23%",
-      "point": "AI龍頭股價短線拉回，影響台股AI伺服器與組裝代工廠氣氛。",
-      "tag": "利空",
+      "title": "輝達跌1.23%收140.11美元",
+      "point": "AI龍頭高檔震盪整理，影響台股AI伺服器供應鏈（如2317鴻海、3231緯創）追價意願",
+      "tag": "中性",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-30 05:00"
     },
     {
-      "ref": "N5",
-      "title": "美光持續走低市場評估AI需求與利潤率風險",
-      "point": "美光持續下跌衝擊記憶體模組與台廠記憶體族群信心。",
-      "tag": "利空",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-keeps-declining-023837921.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 10:38"
-    },
-    {
       "ref": "Q7",
-      "title": "美光收跌4.54%",
-      "point": "美光重挫傳導至台股記憶體與矽晶圓族群，短期面臨賣壓。",
+      "title": "美光大跌4.54%收712.35美元",
+      "point": "記憶體晶片報價預期落差致股價下修，拖累台股記憶體族群（如2408南亞科、2344華邦電）表現",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
@@ -70,50 +61,59 @@
     },
     {
       "ref": "Q11",
-      "title": "Vertiv收跌2.20%",
-      "point": "散熱指標股拉回，對台股散熱次產業形成短期利空傳導。",
+      "title": "Vertiv下跌2.20%收183.45美元",
+      "point": "散熱大廠走弱，壓抑台股AI液冷與散熱模組族群（如3017奇鋐、3324雙鴻）短線動能",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
       "pub_date": "2026-12-30 05:00"
     },
     {
-      "ref": "N8",
-      "title": "AWS調升Nvidia B200租賃價格10%",
-      "point": "算力需求強勁支撐伺服器硬體升級，有利台股水冷散熱與伺服器組裝。",
-      "tag": "利多",
-      "url": "https://stocktwits.com/news-articles/markets/equity/aws-raises-nvidia-b200-rental-rates-by-10-what-s-driving-the-hikes/cNdykqCRafK?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 10:05"
-    },
-    {
       "ref": "N1",
-      "title": "甲骨文尋求融資高達160億美元採購OpenAI晶片",
-      "point": "CSP資本支出持續擴大，長線利多台股AI晶片與晶圓代工供應鏈。",
+      "title": "甲骨文據報自博通取得高達157億美元貸款用於OpenAI晶片",
+      "point": "AI算力基礎設施CapEx持續擴張，有利台股ASIC與客製化晶片設計（如3661世芯-KY、3443創意）",
       "tag": "利多",
-      "url": "https://finance.yahoo.com/technology/ai/articles/oracle-seeks-borrow-16-bln-033612825.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 11:36"
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWtfb1VmUmY1THhmdWFPMTIzeWx0VUpPYm1LclJpVDZob1lHb0llS0dxRFdaT0RIdXRMN2IzSTYzNThwQkVUTlc4VUNLbFhQYVRCbnlLZzVTeDJGTHBVWVBQVHJOMGU2dVNNOW5DOXQ2aEZRWVA3TnVRQlp4QndoSXlJbDRYdFQtSFRKN1E2dHg0R2NP?oc=5",
+      "source": "Unite.AI",
+      "pub_date": "2026-12-30 14:54"
     },
     {
-      "ref": "Q5",
-      "title": "博通收跌1.52%",
-      "point": "網通與ASIC大廠走弱，壓抑台股ASIC與IP服務族群短線表現。",
-      "tag": "利空",
-      "url": "https://finance.yahoo.com/quote/AVGO",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 05:00"
+      "ref": "N4",
+      "title": "機構投資人稱美光相較於沃爾瑪評價過於便宜",
+      "point": "機構法人對記憶體長期價值仍有分歧，有利台股封測與模組廠低檔評價支撐",
+      "tag": "中性",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdU1heFNQZlF5WDRuRFdYOWZkbG5vZTdLQWU2N0RzVXkyT1g1Qnh5WmNCdy1hR1ZTMERZN2tKUTBfcnQ4OFpFelJPRE1jZjJ4R3VEanptVE1jMncySUtRWDlpQmNHcVEySlZ4eFAwQ0Q3cVUtM195azZTMUdMS3RLUDk1TnUxQmVLTlZqTmFhekpBeC1VU3hsX1FUd2V1b1VJZnlUS2JyeUFHZnB6MGhkWmxpWnh3QTJ1RkxocnJlVWMzdw?oc=5",
+      "source": "Benzinga",
+      "pub_date": "2026-12-30 14:25"
     },
     {
-      "ref": "Q9",
-      "title": "艾司摩爾收跌1.91%",
-      "point": "設備巨頭回檔，影響台股半導體設備與檢測次產業走勢。",
-      "tag": "利空",
-      "url": "https://finance.yahoo.com/quote/ASML",
+      "ref": "N6",
+      "title": "預測輝達2027年市值與投資回報展望",
+      "point": "市場對AI長期成長敘事堅定，提供台股先進封裝CoWoS設備鏈長線基本面支撐",
+      "tag": "利多",
+      "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 05:00"
+      "pub_date": "2026-12-30 14:20"
+    },
+    {
+      "ref": "N8",
+      "title": "輝達採用新銷售策略",
+      "point": "銷售策略調整強化系統整合與晶片捆綁，有利台股台積電供應鏈及代工組裝廠市占率",
+      "tag": "利多",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR1MtRnVoVGJRSHB2STdpZHdiM0tOLV9XdEJ0dTZBWlVUUTlpV0NnWEZLV3h1TWlwMll0TmM5bk5UTUdzZk45S3p2aVFjQWh3NU1LQWlBb2pIZUl5LU42WURjTHZ5VkZPem9BWXpUMkF6bDZNY3VKRnlkc1pwZXlXNFkyRUk3VXdUblBB?oc=5",
+      "source": "Electronics Weekly",
+      "pub_date": "2026-12-30 14:18"
+    },
+    {
+      "ref": "N12",
+      "title": "分析師指出NVDA對其他AI新興業者帶來新競爭威脅",
+      "point": "輝達生態系垂直整合加速，有利台股AI伺服器一線代工廠獲利結構優化",
+      "tag": "利多",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-30 14:00"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-30 11:46:03"
+  "us_top10_updated_at": "2026-12-30 15:13:37"
 }
