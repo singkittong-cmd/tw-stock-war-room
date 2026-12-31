@@ -1,47 +1,86 @@
 {
   "stock_id": "6488",
   "name": "環球晶",
-  "generated_at": "2026-12-30 15:12:22",
-  "latest_bar_date": "2026-12-30",
+  "generated_at": "2026-12-31 11:54:26",
+  "latest_bar_date": "2026-12-31",
   "hits": 2,
   "gaps": 1,
   "total": 3,
-  "headline": "K線技術人：12-29 14:00 預判守 541 元支撐偏多（當時 578），今日實際最低 571、收 571（-1.21%） -> 觸發【方向落差、支撐守住】",
+  "headline": "籌碼王：12-30 15:17 預判中性（當時 571），今日盤中實際最低 567、現價 606（+6.13%） -> 觸發【方向落差】",
   "lessons": [
-    "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
+    "預期盤整但實際波動 +6.13%：區間假設失效，改用趨勢方向判斷"
   ],
   "reviews": [
     {
       "member": "chips",
       "member_name": "籌碼王",
       "source": "standby",
-      "recorded_at": "2026-12-29 15:49:05",
-      "target_date": "2026-12-30",
+      "recorded_at": "2026-12-30 15:17:03",
+      "target_date": "2026-12-31",
       "prediction": {
-        "price_at": 578.0,
+        "price_at": 571.0,
         "direction": "中性",
         "support": null,
         "resistance": null,
         "stop_loss": null,
-        "chip_view": "法人多空分歧｜外資 5 日 -2,506 張、投信 5 日 +2,674 張",
-        "note": "法人多空分歧｜外資 5 日 -2,506 張、投信 5 日 +2,674 張"
+        "chip_view": "法人多空分歧｜外資 5 日 -2,911 張、投信 5 日 +2,712 張",
+        "note": "法人多空分歧｜外資 5 日 -2,911 張、投信 5 日 +2,712 張"
       },
       "actual": {
         "dates": [
-          "2026-12-30"
+          "2026-12-31"
         ],
-        "close": 571.0,
-        "low": 571.0,
-        "high": 618.0,
-        "is_partial": false,
+        "close": 606.0,
+        "low": 567.0,
+        "high": 627.0,
+        "is_partial": true,
+        "foreign_net": null,
+        "trust_net": null
+      },
+      "verdict": "落差",
+      "score": -1,
+      "return_pct": 6.13,
+      "tags": [
+        "方向落差"
+      ],
+      "gap_text": "12-30 15:17 預判中性（當時 571），今日盤中實際最低 567、現價 606（+6.13%） -> 觸發【方向落差】",
+      "corrections": [
+        "預期盤整但實際波動 +6.13%：區間假設失效，改用趨勢方向判斷"
+      ]
+    },
+    {
+      "member": "kline",
+      "member_name": "K線技術人",
+      "source": "zhu_auto",
+      "recorded_at": "2026-12-30 14:00:00",
+      "target_date": "2026-12-31",
+      "prediction": {
+        "price_at": 586.0,
+        "direction": "偏多",
+        "support": 539.0,
+        "resistance": 642.0,
+        "stop_loss": 548.0,
+        "chip_view": null,
+        "note": "多頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +8.6%），未觸發八大法則訊號｜晨星"
+      },
+      "actual": {
+        "dates": [
+          "2026-12-31"
+        ],
+        "close": 606.0,
+        "low": 567.0,
+        "high": 627.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.21,
-      "tags": [],
-      "gap_text": "12-29 15:49 預判中性（當時 578），今日實際最低 571、收 571（-1.21%）",
+      "return_pct": 3.41,
+      "tags": [
+        "支撐守住"
+      ],
+      "gap_text": "12-30 14:00 預判守 539 元支撐偏多（當時 586），今日盤中實際最低 567、現價 606（+3.41%） -> 觸發【支撐守住】",
       "corrections": [
         "判斷準確，維持原邏輯"
       ]
@@ -49,77 +88,38 @@
     {
       "member": "kline",
       "member_name": "K線技術人",
-      "source": "zhu_auto",
-      "recorded_at": "2026-12-29 14:00:00",
-      "target_date": "2026-12-30",
-      "prediction": {
-        "price_at": 578.0,
-        "direction": "偏多",
-        "support": 541.0,
-        "resistance": 642.0,
-        "stop_loss": 548.0,
-        "chip_view": null,
-        "note": "多頭趨勢｜四線糾結（排列未定）｜葛蘭碧①突破買點｜晨星"
-      },
-      "actual": {
-        "dates": [
-          "2026-12-30"
-        ],
-        "close": 571.0,
-        "low": 571.0,
-        "high": 618.0,
-        "is_partial": false,
-        "foreign_net": null,
-        "trust_net": null
-      },
-      "verdict": "落差",
-      "score": -1,
-      "return_pct": -1.21,
-      "tags": [
-        "方向落差",
-        "支撐守住"
-      ],
-      "gap_text": "12-29 14:00 預判守 541 元支撐偏多（當時 578），今日實際最低 571、收 571（-1.21%） -> 觸發【方向落差、支撐守住】",
-      "corrections": [
-        "偏多判斷落空：下次先檢查隔日沖、Priced-in 與美股連動再給多方"
-      ]
-    },
-    {
-      "member": "kline",
-      "member_name": "K線技術人",
       "source": "standby",
-      "recorded_at": "2026-12-29 15:49:05",
-      "target_date": "2026-12-30",
+      "recorded_at": "2026-12-30 15:17:03",
+      "target_date": "2026-12-31",
       "prediction": {
-        "price_at": 578.0,
-        "direction": "中性",
-        "support": 428.5,
-        "resistance": 542.0,
-        "stop_loss": 411.0,
+        "price_at": 571.0,
+        "direction": "偏多",
+        "support": 533.0,
+        "resistance": 642.0,
+        "stop_loss": 517.0,
         "chip_view": null,
-        "note": "觀望等待底部確認"
+        "note": "強勢整理回測10日線"
       },
       "actual": {
         "dates": [
-          "2026-12-30"
+          "2026-12-31"
         ],
-        "close": 571.0,
-        "low": 571.0,
-        "high": 618.0,
-        "is_partial": false,
+        "close": 606.0,
+        "low": 567.0,
+        "high": 627.0,
+        "is_partial": true,
         "foreign_net": null,
         "trust_net": null
       },
       "verdict": "準確",
       "score": 1,
-      "return_pct": -1.21,
+      "return_pct": 6.13,
       "tags": [
-        "支撐守住",
-        "突破壓力"
+        "支撐守住"
       ],
-      "gap_text": "12-29 15:49 預判守 428.5 元支撐中性（當時 578），今日實際最低 571、收 571（-1.21%） -> 觸發【支撐守住、突破壓力】",
+      "gap_text": "12-30 15:17 預判守 533 元支撐偏多（當時 571），今日盤中實際最低 567、現價 606（+6.13%） -> 觸發【支撐守住】",
       "corrections": [
-        "壓力 542 已突破：上修目標至下一個壓力"
+        "判斷準確，維持原邏輯"
       ]
     }
   ]

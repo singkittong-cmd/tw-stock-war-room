@@ -1,229 +1,237 @@
 {
-  "updated_at": "2026-12-30 15:12:20",
+  "updated_at": "2026-12-31 11:54:25",
   "errors": [],
   "count": 25,
   "news": [
     {
-      "title": "Oracle Reportedly Secures Up to $15.7B Broadcom Loan for OpenAI Chips",
-      "source": "Unite.AI",
-      "pub_date": "2026-12-30 14:54",
-      "epoch": 1798613643,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWtfb1VmUmY1THhmdWFPMTIzeWx0VUpPYm1LclJpVDZob1lHb0llS0dxRFdaT0RIdXRMN2IzSTYzNThwQkVUTlc4VUNLbFhQYVRCbnlLZzVTeDJGTHBVWVBQVHJOMGU2dVNNOW5DOXQ2aEZRWVA3TnVRQlp4QndoSXlJbDRYdFQtSFRKN1E2dHg0R2NP?oc=5",
+      "title": "Nvidia Employee Allegedly Paid to Overlook Chip Smuggling to China: Report",
+      "source": "Open Magazine",
+      "pub_date": "2026-12-31 11:46",
+      "epoch": 1798688811,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1hPZlBQQ2xQV1NXR0pEMHJucFZSNEc5ek5Xay1LZWVWc0Q0eDVhTFc3Y0dDVXJBdzFuMldWU0ZnWUVtZzJYOGU2Sm96WnlnTHRUTUwzejR4YVYtYlh2UXdoc3JOa2tZUGdYdEhEazRHWVhZSmN5V21VMU5ZZjFzLTY2cEpEQ2VsaHNNMmF1cHNxTGs4QUJWbm1OUHJUdlZsaDhUNzNQZzBFMVk?oc=5",
       "symbols": []
     },
     {
-      "title": "Oracle to secure up to $15.7B from Broadcom for OpenAI's Jalapeño chips - report (ORCL)",
-      "source": "Seeking Alpha",
-      "pub_date": "2026-12-30 14:27",
-      "epoch": 1798612038,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMk9VSmZBRld1SEdoam9ya1ZvWG82Z3paQlpvc0RVY1p1azRzdlU4UUFCZkxmNTlDOGxyMUIwSURvTlZibE5IUXRJTXlpaFpxX1VpSnJxaVh1NkpWMnhHNzN0bDljbnc2OS1UV2tkMFNZUWRiR2tGcXVGUEJQaXBDenpWcDlCeER3amJZLUtzZ1liX29EbzBCQlBGcjFGQ295Vkk1SUlzc0hRbmJlRENUcGlHR0Nydw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
-      "source": "Nikkei Asia",
-      "pub_date": "2026-12-30 14:25",
-      "epoch": 1798611949,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSDAxanljQ0NIVFIzdVMtWU5fOEZkSFhOUERXbmQwWmlvX0JWSnh3RUFGZ3pnUzJMQVRobHd1enVqV0s2WWdQRGVQd3AyZ3J5dWRNVUd5bmlNMlh0MUJjTnZLWVFhYkRLSVc3M2ZSZ0I3X1RDVVNLVEFpNS1qSERiYi10VjJoaUM0N0xiRlJHQWMya1lqRmg5UWJLdk9KTmtFYi1DYmRCX0pOclJvc2c?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Micron Stock Looks Too Cheap Versus Walmart, Says Investor Ross Gerber - Micron Technology (NASDAQ:MU)",
-      "source": "Benzinga",
-      "pub_date": "2026-12-30 14:25",
-      "epoch": 1798611913,
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdU1heFNQZlF5WDRuRFdYOWZkbG5vZTdLQWU2N0RzVXkyT1g1Qnh5WmNCdy1hR1ZTMERZN2tKUTBfcnQ4OFpFelJPRE1jZjJ4R3VEanptVE1jMncySUtRWDlpQmNHcVEySlZ4eFAwQ0Q3cVUtM195azZTMUdMS3RLUDk1TnUxQmVLTlZqTmFhekpBeC1VU3hsX1FUd2V1b1VJZnlUS2JyeUFHZnB6MGhkWmxpWnh3QTJ1RkxocnJlVWMzdw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "source": "CNBC",
-      "pub_date": "2026-12-30 14:23",
-      "epoch": 1798611791,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VEaTR6SlN3cmV5bEhfRE5vMUFRbll1dklVS1FmZjBQR1NSajY4c3BXekpVZWJncGpZSG9xa3ZEdWgzN0FyYkF1X2s2NGxETjlkOU5OOFhNbWwzNjh5VjhfQV9DYVQyY3ZCWFkybDZqRGoxbElzcnEtSGg3Umw1R9IBhgFBVV95cUxPWHZuLXpLU01HTzlDYUtadGZiUjhmZk5RemFsc0JiX09ZbUhheTlFd0ZDVVZRYU9uRm5wOHltUmRJV3FaSUxCeDJIUlFnazRka0xaSG9Yb2xiTkZmdVlfZTFreDFBckR4ckt6bGFkS3g5U0d5OWoyYi03aEhoV0h2WENtQ2xDZw?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
+      "title": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales — Flags January 2027 Demand Risks",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 14:20",
-      "epoch": 1798611602,
-      "url": "https://www.fool.com/investing/2026/12/30/prediction-usd10-000-invested-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "pub_date": "2026-12-31 11:39",
+      "epoch": 1798688372,
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-trendforce-soaring-memory-costs-dent-gadget-sales-january-2027-demand-risks/cN3GtgPRaXX?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "US markets today: Nvidia, AMD, Broadcom shares under pressure! What's dragging AI stocks lower as Nasdaq slides?",
+      "source": "Livemint",
+      "pub_date": "2026-12-31 11:24",
+      "epoch": 1798687473,
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZFh2bFFnenN3ZVJOUXdfUEV3T2dLb1FlYjluTXVTdWVycDZYVHRvUEU3OWRVUHpZNnE3WTloTW1POTMwUXJCV3UtTkhURC0ya2MzVXJ0eVoyNXZvU1Qxb3U2SjhNM3pBc1ZQUEtfeUpURHpNTnhaczJud3MzTFJrRGlieGhtSU1LbDY4QmpPUmhJRnBhemZjYUE2cVFMVUJ6VklzV29SS3UtWlpHMVVIWHk0YTdlM3Awam1vbGxteEpsZ2dBNGQ1aFFjdjVGanJLVWw0dEtFZFNwRGJwQTRxWlVXbksyUVFzMU40eDlrQkkwSHFKQ1VtQWNWblY3UzhJS3VJMnVJY9IBjAJBVV95cUxPSWVLZ1dyc2JuZ1kyUUlZQk9hY3I1VFFXb1cxT3VhUVAxbHRKY3llTFRCdnZWdld4Q0x1a2ZmYi15dkI5a3JUUnhNTXdDZVVIOTJJUlhtTWZQajJVZVA0OUtWYng1QmxoS0dWdXBaSVhJYk51UWZYQ0RoMVdQZ092WUhHX2hfd1NXaVFfWjJfamlJZktkUktpVnFXVDRBSXk1N1h0QXY1VWs4U2VFbW9jbDBYSHpHR1ZkQ1ZPY2JyWU5VWnZYM0ZackczVF95ajVyeXdIOUR2SmRvSHE1TTdLc1dLcWNDdExPWVB1NzlrZ0VFYVFTZ1lBWGF0UldBRzd6U3lxX3Q2RmpHTDJF?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "NVIDIA’s Financing Loop Is under Pressure from Both Ends",
+      "source": "TrendForce",
+      "pub_date": "2026-12-31 11:21",
+      "epoch": 1798687318,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GdUROekNydGFmUjV3SmJReUppU0R4dE96eDRiR3pTcEF0SWdJczI0UVZIbWZ5VHhCTm5sUDdQZ05EQUhGUTdmVDE1X2xRWW52Nk8xbHB2WVd1SE4tdWpFM1hjbW1xWWpzaUFiQ3ROVUZ1S2EtLUtDMDJhbjkzREU?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-31 11:20",
+      "epoch": 1798687202,
+      "url": "https://www.fool.com/investing/2026/12/30/is-nvidia-the-best-magnificent-seven-stock-to-buy-heading-into-2027/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Horizon Robotics overtakes Nvidia in China’s advanced driver-assistance chip market",
-      "source": "TechNode",
-      "pub_date": "2026-12-30 14:18",
-      "epoch": 1798611524,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTG1ZUENYeEc3aktQbTJENEs1NGpOQTR6U0J1OG9nZ19wcWt2bWVHOE5FOHR0T2U3WUJJNHcxYUdsV0dwaXplRFhmTFYxcGN5blQxUjE4TXBSTGR5OXBMTEpLY2pPZVNXRUNxRDd5al9jUVlrOVdiS3gyZUpHQVFSTUlZckRXbnprWVRyVldsVENHNlFqdHVBNk5UZE1fN09qUUJJNjFFeGdOOEp4aGFCb1pnSXJKQQ?oc=5",
+      "title": "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-31 11:20",
+      "epoch": 1798687202,
+      "url": "https://www.fool.com/investing/2026/12/30/is-visa-stock-a-buy-sell-or-hold-within-5-of-its-52-week-high/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-31 11:13",
+      "epoch": 1798686808,
+      "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Michael Burry sends a strong signal to Nvidia stock investors",
+      "source": "TheStreet",
+      "pub_date": "2026-12-31 11:07",
+      "epoch": 1798686420,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1VHUHJZRVlvUnFDVVB4WDVGVmVyQkxoU1BZZEhDQ1BLOENfYjRGRFY3SVREeDlQRU5lVjNYMVNFMlpUUDNKX0pQZV9PS0gwaWYyS1RKX3RUNEtFRFJsdHRXaGMyUWlQZS1Rc1Y5TFY1YUl5b0dNcFAwQzJqR3FfVnE2MDNLUE5fUERFS3FabnI?oc=5",
       "symbols": []
     },
     {
-      "title": "Nvidia’s New Sales Strategy",
-      "source": "Electronics Weekly",
-      "pub_date": "2026-12-30 14:18",
-      "epoch": 1798611519,
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR1MtRnVoVGJRSHB2STdpZHdiM0tOLV9XdEJ0dTZBWlVUUTlpV0NnWEZLV3h1TWlwMll0TmM5bk5UTUdzZk45S3p2aVFjQWh3NU1LQWlBb2pIZUl5LU42WURjTHZ5VkZPem9BWXpUMkF6bDZNY3VKRnlkc1pwZXlXNFkyRUk3VXdUblBB?oc=5",
+      "title": "Trump downplayed Nvidia CEO’s affair with alleged spy to protect chip sales: Report",
+      "source": "Anadolu Ajansı",
+      "pub_date": "2026-12-31 10:56",
+      "epoch": 1798685790,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWlsUmxCTkc3VFVnWElDTmJUcHZLQ2pteUJyWS03VURGZ18wT2xpTTd3UWxZTF8wNTZLZmc4UGQxaHl2M1k0bUNreVlrTFJmSVVjQ0l5VGZBT0t2cVltQmQ1MFRNNHlMcVdZSS0tbHNpR1FRM01FN3ZXbUlHRVdUT0lPLVlyV1NLT3ZaZVdIMWI4aFR3anhyTjI0UUZKdjdTQUd4NnpLa3BQSVJWTzdXRzRxWk9ZdUdV?oc=5",
       "symbols": []
     },
     {
-      "title": "‘I Don’t Need to Care About Nvidia’: Dan Niles Says He’s Avoiding Jensen Huang’s Chip Giant — Reveals Wha",
-      "source": "Benzinga",
-      "pub_date": "2026-12-30 14:17",
-      "epoch": 1798611477,
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR3FLRk1tTWh1Z0I3RG5adUNXNWVobVdCVjBrcjgzVm5FVGlzVGlfR2FPaUVxWmw2aDRNbXZjZ2FuMmZXaHFMbVRiWXp2cTZvT1AxN2xpOVVCNm1NT0tKVVktcEZtcU8wSmFtbXM3emZrZDhvODlJR0ItMnZqcDRKUzdvODRGakhRamUtZV9fN3RIQXc0d0xXNVBpMURxcTc0QkZrYWNqMm9VSU5ZcjdLNFM3STdUbHlPNGxhTk0xbms1a2Qwa1VhY3hqelpsVEtaRno2QVpONnloYU5fbjZsaFNhemNoZUh2bllONF83dWExdGliQTlDbDVsbFQ5TVMy?oc=5",
+      "title": "Indonesia prepares AI computing rules, defends Nvidia chip use amid US export curbs",
+      "source": "MLex",
+      "pub_date": "2026-12-31 10:49",
+      "epoch": 1798685371,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZnAwd3VjZEl2TTBPa0N4QkNzYlFWUUNVQjNCbDFISUh6VnNRLVdhY2I2eXBzTEJfS2lBcVdpaVlRWHpsZ0ZqNFNuMjU0R0wwSW9WeGZPUUxuT3FYbWtESU9WaWhGa2MtbmctSklFSVotUGhtWS1ESmtiWFFaNXVaZlFwaTRacTloZGFpXzVaa1VsMXpSNThKcEwzdXdkWG9DdS11VWNxMllMdF9hVnYyNFAtVEZkdmphVnhzVXpaZUFPWUXSAVpBVV95cUxPX3dBUFRjVUp5SE5OdTBfWGpMNUM1TmFSaHdMUXI2ZXUxQlZoTXlubzJTVXhuUHNCc2hnOUJlRVBjeFRkcnFueUljU2gzRXF0UDM2MkUzNGxYMnc?oc=5",
       "symbols": []
     },
     {
-      "title": "Broadcom Loan to Oracle for OpenAI Chips: Terms",
-      "source": "CASRAI",
-      "pub_date": "2026-12-30 14:12",
-      "epoch": 1798611156,
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhdTFzVEJxdmJHbXRJaG8wbDhkcU9lMGtfQkdOTUJzcTgybFV2dmdMSzgwZTNXNGFKdjVPWnc0ZWl5MDRWSlRaeFF3aEJrNHBlVy13aHppai1VbUc2VFdjaWc5OGZjVWl0cnNmQ1g2NTZsVml4dUx0aHJn?oc=5",
+      "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-31 10:33",
+      "epoch": 1798684382,
+      "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand",
+      "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
+      "pub_date": "2026-12-31 10:31",
+      "epoch": 1798684266,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVBGcWpCamRycUJ2Q2ZkeW9tNWk4SHMzcE0tWUZoN2M5ckVlVDV6Rm1DdDJ6NTFxZU9pM1lQcHdtSkRCaExSN1VfcXlJT1F2TG05RFNoRy1GMjRLbklZX0JQWjM0eFdsdzRvSjNIbmQtVVlTblZ4bnlXN0UwaEZVbQ?oc=5",
       "symbols": []
     },
     {
-      "title": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
+      "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 14:06",
-      "epoch": 1798610767,
-      "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
+      "pub_date": "2026-12-31 10:25",
+      "epoch": 1798683912,
+      "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "source": "The New York Times",
+      "pub_date": "2026-12-31 10:09",
+      "epoch": 1798682975,
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Why AI hardware wins or loses before customers ever use it",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-31 10:03",
+      "epoch": 1798682580,
+      "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+      "symbols": [
+        "AMD"
+      ]
+    },
+    {
+      "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-31 09:46",
+      "epoch": 1798681588,
+      "url": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Ed Yardeni Sees NVDA Posing A New Threat To OpenAI And Anthropic — Says Wall Street’s Bearish Mood Is Bullish For 2027",
+      "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 14:00",
-      "epoch": 1798610447,
-      "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-nvda-new-threat-openai-anthropic-wall-street-bearish-mood-bullish-2027/cNdypb9Rafv?.tsrc=rss",
+      "pub_date": "2026-12-31 09:37",
+      "epoch": 1798681020,
+      "url": "https://www.thestreet.com/investing/stocks/rapid7-nvidia-linked-stock-hits-52-week-high-despite-declining-revenue?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade",
+      "title": "Broadcom vs. Dell Technologies: Which AI-Driven Stock Is a Better Buy for 2027?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 13:50",
-      "epoch": 1798609802,
-      "url": "https://www.fool.com/investing/2026/12/30/2-consumer-stocks-down-more-than-50-to-buy-now-and-hold-for-the-next-decade/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 13:29",
-      "epoch": 1798608563,
-      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-be-gev-eose-trump-ai-ambitions-power-snag-america-largest-grid-operator-2027-risks/cNdyoEgRaft?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "5 Stocks I Like More Than Nvidia for 2027",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 13:20",
-      "epoch": 1798608002,
-      "url": "https://www.fool.com/investing/2026/12/30/5-stocks-i-like-more-than-nvidia-for-2027/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Oracle Reportedly Seeks $16B Loan To Buy OpenAI’s AI Chips After Saying No More Capital Raises Till 2030 – ORCL Stock Heads For Worst Year Since 2001",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 13:05",
-      "epoch": 1798607104,
-      "url": "https://stocktwits.com/news-articles/markets/equity/oracle-reportedly-seeks-16b-loan-to-buy-openais-ai-chips/cNdy8kXRafq?.tsrc=rss",
+      "pub_date": "2026-12-31 09:20",
+      "epoch": 1798680003,
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/30/broadcom-vs-dell-technologies-which-ai-driven-stock-is-a-better-buy-for-2027/?.tsrc=rss",
       "symbols": [
         "AVGO"
       ]
     },
     {
-      "title": "How China’s illicit Nvidia chip trade intersects with its AI industry",
-      "source": "Financial Times",
-      "pub_date": "2026-12-30 13:00",
-      "epoch": 1798606804,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5",
+      "title": "Rapid7 NVIDIA garak integration: RPD hits 52-week high",
+      "source": "OrcaRouter",
+      "pub_date": "2026-12-31 09:19",
+      "epoch": 1798679967,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2tLaUx6TGI2TUg5akJqNUpBV0N1cTVwZlBnb1o2SldiUV9kV2d4TTNsbXowek1PMld0Q1JUVFFYNTlJdm9fZ05XMG15dlVFS3pnU3ZjX3RPYTNpZjRpT3o4RWJJTEVOTFJvX3V4WWFuSUoyTHdFY0lJUllQSXE2Y3BuNTU5cVZ0Zmk1N0RaQU5xM2FucVdTOTRTZXgtV0JrTVZV?oc=5",
       "symbols": []
     },
     {
-      "title": "I’m an investing expert. Here’s where I’d put £20,000 in 2027",
+      "title": "What Is Nvidia (NVDA) CEO Jensen Huang Set To Tell Congress On AI?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 13:00",
-      "epoch": 1798606800,
-      "url": "https://uk.finance.yahoo.com/news/m-investing-expert-where-d-050000737.html?.tsrc=rss",
+      "pub_date": "2026-12-31 09:09",
+      "epoch": 1798679364,
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Oracle to Borrow $15.7B From Broadcom for OpenAI Jalapeño Chips",
-      "source": "AI Weekly",
-      "pub_date": "2026-12-30 12:58",
-      "epoch": 1798606703,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON1VBeHdDbTFNN2JIWWtaYTVQOXZtbHNDSkhEMGhlODBLcWJxRXlISFhINHVxc0plNXdCczh3VXVmTldsVEM2bXpXSGJJSEoyVmtkZ1RSbE5OSjRmMHFCcGthRlZERWx5RDBVSFp5RW92akh4U3diN3JQd2pYaElvaUVQd1BHYURsMDdaZFF3QXg?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Hybrids, Robotaxis And Nvidia’s China Headache Are Hot Topics In 2027?",
-      "source": "Forbes",
-      "pub_date": "2026-12-30 12:57",
-      "epoch": 1798606647,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNamJIN2JnTm5ZNEdnZU55NmxQWkJtb2NoemhGaHdRNUU0ejhhY0xqSHR2TDhMcGFWMlhlTkk3VzJ2Slh5X0dMaUNhTUhQTEVoNF9yamNOY3pJd3VKeW5WRXF1SlNaVlByZURQTHpIVWhBS1ZQMHRpQzJ4amFBeUsyclRya0tzeUl3bjZ5QWNEV3loNmNodWxYSFZnMlIxU2c1MWhxNHFvdlFiSThocE1UNkZraEo2bEVyaFE?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+      "title": "CGDV's Perfect Dip Record Says Less Than It Seems",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 12:44",
-      "epoch": 1798605867,
-      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chips-were-never-lever-044427931.html?.tsrc=rss",
+      "pub_date": "2026-12-31 09:09",
+      "epoch": 1798679359,
+      "url": "https://www.trefis.com/stock/cgdv/articles/639870/cgdv-etf-has-looked-like-this-before-what-happened-next/2026-12-30?.tsrc=rss",
+      "symbols": [
+        "AVGO"
+      ]
+    },
+    {
+      "title": "LG ELECTRONICS TO UNVEIL LG ONSPIRE AT CES 2027, PUTTING AI AT THE HEART OF THE VEHICLE",
+      "source": "Yahoo Finance",
+      "pub_date": "2026-12-31 09:00",
+      "epoch": 1798678800,
+      "url": "https://finance.yahoo.com/technology/ai/articles/lg-electronics-unveil-lg-onspire-010000475.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Prediction: Down 60%, This Is What a $10,000 Investment in IonQ Could Be Worth by Year-End 2027",
+      "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 12:35",
-      "epoch": 1798605302,
-      "url": "https://www.fool.com/investing/2026/12/29/prediction-down-60-this-is-what-a-usd10-000-investment-in-ionq-could-be-worth-by-year-end-2027/?.tsrc=rss",
+      "pub_date": "2026-12-31 08:52",
+      "epoch": 1798678321,
+      "url": "https://www.fool.com/investing/2026/12/30/should-you-buy-broadcom-stock-after-it-reportedly-agreed-to-lend-oracle-up-to-usd15-7-billion/?.tsrc=rss",
       "symbols": [
-        "NVDA"
+        "AVGO"
       ]
     },
     {
-      "title": "Investigations deepen around Nvidia and Jensen Huang",
-      "source": "The Verge",
-      "pub_date": "2026-12-30 12:32",
-      "epoch": 1798605170,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "title": "Google expects to roughly match Nvidia's AI-chip production in 2027, Reuters reports",
+      "source": "Superpower Daily",
+      "pub_date": "2026-12-31 08:47",
+      "epoch": 1798678020,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHl5SUZoMFZNWFhtQVZ5T2FVbkRUTnV3SFNvRXQ1UzVhZkN4dUFkTWdxamtvTXpkSUtRbEFsU2tibi04WlVtV256dGw2cU1VaEZTOWJjRmhiSDI4QktBUGExYVZiYTJNYXVvc19JVkJtb2h5U2t4WkRrU3AxeUdpUnd2Q1JybkdJYUR2SGIzU0FYQmtfRjcyS2h2TXRVYWtoSTV4aWtvY3pINnNvYnVyb1NuNEJ4MVBi?oc=5",
       "symbols": []
     },
     {
-      "title": "Dan Ives Flags ‘Black Cloud’ Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell’s Path To China",
+      "title": "Elon Musk’s Nvidia post misses a big 2027 stock warning",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-30 12:22",
-      "epoch": 1798604563,
-      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-black-cloud-nvda-stock-ces-2027-probes-blackwell-path-china/cNdynW5Rafo?.tsrc=rss",
+      "pub_date": "2026-12-31 08:37",
+      "epoch": 1798677420,
+      "url": "https://www.thestreet.com/investing/stocks/elon-musk-nvidia-post-misses-2027-stock-warning?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
-    },
-    {
-      "title": "[News] Google Closes In on NVIDIA, with 2027 TPU Production Reportedly to Match the Chip Giant’s AI GPU Volumes",
-      "source": "TrendForce",
-      "pub_date": "2026-12-30 12:02",
-      "epoch": 1798603343,
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcGRTWnhVS1BrWW4yb2h4TXdHLU9wWVhtbjdhRUpnVjFPYWxjbWNlVTVRR0RLLUQ1Z3dYTWdGdEtzblNXenJsTnk0SVJ3SFpsV3BuTndxRHZOUzJlRzhaS3F1OUNLX0EzS3pnVjQ5c01zQTZIbURuTjRTY2pvRmJ0eFVwU3QtaHhCT3hqTFdOMGNYWFliQUhPbkRSaTBjY1JOOFFIa2oyWEpya0J1R0Q4RVI4M2dNXzE2UzVrY2xiamVKSmJXakwtUUpUZ0hFVUZnVDNRUGF1NWtNbVhNLWVEbklKRTdOdw?oc=5",
-      "symbols": []
     }
   ]
 }
