@@ -1,152 +1,180 @@
 {
-  "held_at": "2026-12-30 15:19:56",
+  "held_at": "2026-12-31 15:19:09",
   "mode": "watchlist_plan",
   "trading_allowed": false,
   "engine": "gemini",
-  "model": "gemini-3-flash-preview",
+  "model": "gemini-3.5-flash",
   "account_before": {
-    "total_equity": 933679,
+    "total_equity": 937179,
     "cash": 756179
   },
   "account_after": {
-    "total_equity": 933679,
+    "total_equity": 937179,
     "cash": 756179,
-    "return_pct": -6.63,
+    "return_pct": -6.28,
     "holdings": 1
   },
   "goal": {
     "low_target": 1100000,
     "high_target": 1200000,
-    "gap_to_low": 166321,
-    "gap_to_high": 266321,
+    "gap_to_low": 162821,
+    "gap_to_high": 262821,
     "low_progress_pct": 0.0,
     "high_progress_pct": 0.0,
-    "days_left": 1,
-    "cash_pct": 81.0
+    "days_left": 0,
+    "cash_pct": 80.7
   },
   "candidates": [
     {
       "stock_id": "1503",
       "name": "士電",
       "held": true,
-      "score": 1,
+      "score": 0,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "盤整趨勢",
-      "price": 177.5
+      "price": 181.0
     },
     {
-      "stock_id": "8299",
-      "name": "群聯",
+      "stock_id": "2609",
+      "name": "陽明",
+      "held": false,
+      "score": 8,
+      "signal": "⏳ 高於買進價・等待回檔",
+      "zhu_trend": "多頭趨勢",
+      "price": 62.7
+    },
+    {
+      "stock_id": "4979",
+      "name": "華星光",
       "held": false,
       "score": 7,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "盤整趨勢",
-      "price": 1805.0
+      "price": 305.0
     },
     {
-      "stock_id": "2345",
-      "name": "智邦",
-      "held": false,
-      "score": 6,
-      "signal": "🎯 達建議買進價",
-      "zhu_trend": "盤整趨勢",
-      "price": 1705.0
-    },
-    {
-      "stock_id": "2615",
-      "name": "萬海",
-      "held": false,
-      "score": 6,
-      "signal": "⏳ 高於買進價・等待回檔",
-      "zhu_trend": "盤整趨勢",
-      "price": 108.5
-    },
-    {
-      "stock_id": "1519",
-      "name": "華城",
+      "stock_id": "2603",
+      "name": "長榮",
       "held": false,
       "score": 5,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "盤整趨勢",
-      "price": 650.0
+      "price": 271.0
     },
     {
-      "stock_id": "6488",
-      "name": "環球晶",
+      "stock_id": "2357",
+      "name": "華碩",
       "held": false,
       "score": 5,
+      "signal": "👀 接近買進價 (差距1.5%內)",
+      "zhu_trend": "多頭趨勢",
+      "price": 801.0
+    },
+    {
+      "stock_id": "2395",
+      "name": "研華",
+      "held": false,
+      "score": 4,
       "signal": "⏳ 高於買進價・等待回檔",
       "zhu_trend": "多頭趨勢",
-      "price": 571.0
+      "price": 801.0
     }
   ],
-  "reflection": "昨日看空大盤卻因低檔乖離過大反彈 0.78%，應修正為空頭趨勢下不盲目追空，需等收盤確認。",
+  "reflection": "盤後時段嚴禁下單交易，明日為2026年最後交易日，維持80%高現金水位守住超額報酬。",
   "members": {
-    "maga": "費半指數收跌 1.9%，MU 重挫 4.5% 拖累記憶體板塊，美股龍頭普遍回檔。川普政策預期雖在，但短期半導體設備與晶片股承壓，台股對應供應鏈明日開盤需防範跳空壓力，尤其是 TSM ADR 溢價收斂風險。",
-    "news": "群聯受美股 MU 跌勢影響，記憶體報價回升題材恐被抵銷。萬海受惠運價支撐與航運強勢，題材面較穩。智邦 12 月營收預期與法說會展望仍是焦點，但目前市場對 2027 Guidance 仍有預期差，需謹慎看待。",
-    "chips": "群聯外資急翻 4 次且有隔日沖嫌疑，投信雖連買但需防倒貨。智邦外資轉賣 302 張，投信連買 3 日鎖碼度提升。萬海融資持續減少且五檔外盤主動買進，籌碼結構轉佳。華城外資急翻 5 次，單一持股上限需降至 10%。",
-    "kline": "大盤仍處空頭趨勢。群聯出現晨星轉折但乖離率 +10.4% 偏高。智邦維持盤整，未見明顯轉折 K。萬海晨星轉折且站上 MA5/10/20，趨勢轉強。士電持股跌破五日線，若明日未站回 177.69 則需考慮移動停利。"
+    "maga": "隔夜費半下跌1.5%、NVDA重挫2.5%、AMAT跌2.3%，美股科技股持續承壓。加權指數今日收38,835.27點跌0.62%，跌破MA5但仍守住MA20（38,497.7）。美股龍頭股普遍回檔，台股供應鏈暫缺乏強勢推升動能。",
+    "news": "華碩收801元微漲0.12%，題材面無特別新催化劑。士電今日收181元漲1.97%，綠能重電話題支撐股價。華星光拉回至305元跌3.17%，伺服器光通訊題材短期遭遇獲利了結壓制。",
+    "chips": "1503士電外資連日賣超後今日小賣66張，但五檔比0.97且外盤主動買進。2609陽明投信連買10日達13,508張，外資買超6,995張但急翻3次疑有隔日沖。2603長榮投信連買6日，籌碼鎖碼度高。華星光五檔比高達5.39且內盤賣壓沉重，融資續退。",
+    "kline": "持倉1503士電形成長紅吞噬，攻克MA5/10/20且月線乖離+8.9%未達+10%天花板，趨勢偏多，停損點隨K線上移至MA5（176.0元）。2609陽明呈紅三兵多頭排列。2395研華日K出現長上影線墓碑線且月線乖離+10.1%觸及天花板線，不宜追高。"
   },
   "chairman": {
-    "challenge": "點名 K 線技術人與新聞達人昨日看多士電與華城失敗，忽略了高位階的隔日沖賣壓。目前大盤空頭且現金水位要求 70%，智邦雖達買點但美股對應產業跌幅大，違反鐵律 10 禁止加碼。萬海雖強但距離年底僅剩一天，風報比需嚴格執行。",
-    "summary": "目前總淨值 933,679，現金水位 81% 符合鐵律。因大盤空頭且美股費半重挫，明日僅針對強勢轉折且籌碼穩定的標的列入觀察，嚴禁追高。士電持股上移停損至 170.0 以鎖定獲利。群聯與智邦受美股拖累，明日開盤若未站穩 VWAP 則不進場。"
+    "challenge": "K線技術人與籌碼王注意，研華月線乖離已達+10.1%天花板線且現墓碑線，盲目看多風險極高；華星光內盤賣壓高達5.39倍，不可急於摸底。目前盤後嚴禁下單，全數設為觀察。",
+    "summary": "非交易時段依規定下達 WATCHLIST_PLAN 指令。目前總淨值 937,179 元，現金 756,179 元（占比 80.7%），滿足 >50% 硬性鐵律。持有一檔 1503 士電 1000 股（均價 173.15 元），隨獲利推進將移動停損點上移至 176.0 元防守，鎖住獲利。"
   },
   "decisions": [
     {
       "stock_id": "1503",
       "proposed_action": "WATCHLIST_PLAN",
       "proposed_shares": 1000,
-      "reason": "目前獲利 2.12%，依鐵律 12 上移停損至 170.0 確保不轉盈為虧。明日若跌破 173.4 (MA5) 則減碼一半。",
-      "team_view": "K線技術人看盤整，籌碼王警示外資急翻風險。",
+      "reason": "明日開盤若守住 176.0 元與 VWAP 180.83 元則繼續持有；若跌破 176.0 元則按技術人建議執行移動停利防禦。",
+      "team_view": "全體認同士電趨勢向上，籌碼穩定，移動停損點隨月線與日K高點同步上移。",
       "status": "plan",
       "shares": null,
-      "price": 177.5,
-      "stop_loss": 170.0,
+      "price": 181.0,
+      "stop_loss": 176.0,
       "target_price": 198.0,
       "rr": null,
       "note": "風控預審通過，明日盤中可執行"
     },
     {
-      "stock_id": "2615",
+      "stock_id": "2609",
       "proposed_action": "WATCHLIST_PLAN",
-      "proposed_shares": 1500,
-      "reason": "觸發條件：開盤 15 分鐘站穩 107.63 (VWAP) 且五檔比 < 0.8。晨星轉折配合航運族群轉強，風報比 1.71 符合標準。",
-      "team_view": "K線技術人與籌碼王共識轉多，巴董事長提醒注意年底結帳壓力。",
+      "proposed_shares": 2000,
+      "reason": "明日開盤若拉回 59.6–60.8 元區間且 15 分鐘內站回 VWAP 62.43 元，且五檔外盤買盤增強，為預計買進觸發點。",
+      "team_view": "投信連 10 日鎖碼共識高，但外資急翻 3 次需防範隔日沖倒貨。",
       "status": "plan",
-      "shares": null,
-      "price": null,
-      "stop_loss": 101.5,
-      "target_price": 114.0,
-      "rr": null,
-      "note": "風控預審未通過：風報比 0.79 < 1.5（停利目標 +15%、硬性停損 −8%）"
+      "shares": 1900,
+      "price": 62.7,
+      "stop_loss": 61.8,
+      "target_price": 65.9,
+      "rr": 3.56,
+      "note": "風控預審通過，明日盤中可執行"
     },
     {
-      "stock_id": "8299",
+      "stock_id": "2603",
       "proposed_action": "WATCHLIST_PLAN",
-      "proposed_shares": 100,
-      "reason": "觸發條件：回檔至 1735.0 附近且不跌破。受 MU 下跌影響預期低開，需等賣壓消化後觀察支撐。",
-      "team_view": "新聞達人看好題材，籌碼王嚴防外資隔日沖倒貨。",
+      "proposed_shares": 500,
+      "reason": "明日開盤若回檔至 258.0–260.5 元支撐區且五檔外盤比持續小於 0.8、站穩 VWAP 268.1 元方考慮進場。",
+      "team_view": "四線多頭排列且投信連 6 日買超，籌碼相對穩健。",
       "status": "plan",
       "shares": null,
       "price": null,
-      "stop_loss": 1625.0,
-      "target_price": 1915.0,
+      "stop_loss": 258.3,
+      "target_price": 285.0,
       "rr": null,
-      "note": "風控預審未通過：風報比 0.76 < 1.5（停利目標 +15%、硬性停損 −8%）"
+      "note": "風控預審未通過：風報比 1.10 < 1.5（停利目標 +15%、硬性停損 −8%）"
     },
     {
-      "stock_id": "2345",
+      "stock_id": "2357",
       "proposed_action": "WATCHLIST_PLAN",
-      "proposed_shares": 100,
-      "reason": "觸發條件：站穩 1705.0 且投信持續買超。雖達建議買進價，但受美股拖累，首筆買進量減半並觀察 15 分鐘。",
-      "team_view": "籌碼王看好投信鎖碼，K線技術人憂心無轉折紅K。",
+      "proposed_shares": 200,
+      "reason": "接近買進價區間，明日開盤若拉回至 774.0–790.0 元且開盤 15 分鐘站回 VWAP 799.0 元再行觀察入場。",
+      "team_view": "投信連買4日，但美股費半跌1.5%壓制科技股開盤表現。",
       "status": "plan",
       "shares": null,
       "price": null,
-      "stop_loss": 1647.8,
-      "target_price": 1890.0,
+      "stop_loss": 773.6,
+      "target_price": 821.0,
       "rr": null,
-      "note": "風控預審未通過：可用預算 102,604 元（保留 70% 現金、單檔上限 186,736）買不到 100 股"
+      "note": "風控預審未通過：風報比 0.73 < 1.5（停利目標 +15%、硬性停損 −8%）"
+    },
+    {
+      "stock_id": "2395",
+      "proposed_action": "WATCHLIST_PLAN",
+      "proposed_shares": 200,
+      "reason": "月線乖離達 +10.1% 觸及天花板線且日K爆長上影線墓碑線，外資急翻 5 次，明日需等回檔至 727.0 元 MA20 支撐。",
+      "team_view": "技術面過熱且籌碼有急翻疑慮，成員共識暫不追高。",
+      "status": "plan",
+      "shares": null,
+      "price": null,
+      "stop_loss": 727.0,
+      "target_price": 855.0,
+      "rr": null,
+      "note": "風控預審未通過：風報比 0.84 < 1.5（停利目標 +15%、硬性停損 −8%）"
+    },
+    {
+      "stock_id": "4979",
+      "proposed_action": "WATCHLIST_PLAN",
+      "proposed_shares": 500,
+      "reason": "五檔內盤賣壓 5.39 倍過大，美股 NVDA 重挫，明日需觀察能否止跌回升並重回 311.37 元 VWAP 之上。",
+      "team_view": "賣壓沉重且短線失守短期均線，多方動能受阻需等待轉折紅K。",
+      "status": "plan",
+      "shares": 500,
+      "price": 305.0,
+      "stop_loss": 300.0,
+      "target_price": 350.75,
+      "rr": 9.15,
+      "note": "風控預審通過，明日盤中可執行"
     }
   ]
 }
