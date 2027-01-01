@@ -2,23 +2,22 @@
   "last_run_started_at": "2026-11-10 14:11:21",
   "host": "cloud_tick_cli",
   "can_trade": false,
-  "morning_done_date": "2026-12-31",
+  "morning_done_date": "2027-01-01",
   "last_run": {
-    "finished_at": "2026-12-31 15:19:09",
-    "phase": "CLOSE",
-    "elapsed_sec": 169.1,
+    "finished_at": "2027-01-01 12:05:28",
+    "phase": "TRADING",
+    "elapsed_sec": 193.3,
     "host": "github_actions",
-    "trades_today": 0,
+    "trades_today": 1,
     "errors": [],
     "log_tail": [
-      "[15:16:19] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 🧾 收盤後（結算、新聞 TOP 10、明日建議買進價）",
-      "[15:16:20] 💓 Streamlit 輕量 Ping：HTTP 200",
-      "[15:16:20] 🧾 模擬室收盤結算：更新收盤價、寫入 sim_nav_history、五人準確率對帳",
-      "[15:16:24] ✅ 結算完成：總淨值 937179（-6.28%）",
-      "[15:16:24] 📰 今日財經新聞 TOP 10、收盤重點、明日 20 強建議買進價定錨",
-      "[15:17:22] 🎯 Potential TOP 20：{'0050核心': 17, '高潛力動能': 3}｜保留模擬持倉 ['1503']",
-      "[15:17:22] 📚 補課：今天沒有任何投決會紀錄（盤中排程可能延遲或漏掉），補跑一次當日行情掃描與五人投決會評估（已收盤，只產出明日開盤預備劇本，不下單）",
-      "[15:19:09] ✅ 補課完成：明日預備劇本 0 檔（gemini）"
+      "[12:02:13] ☁️ 雲端單次排程（github_actions・cloud_master・gemini）｜目前 ⚡ 盤中（檢查報價與進出場）",
+      "[12:02:14] 💓 Streamlit 輕量 Ping：HTTP 200",
+      "[12:04:31] ⚡ Tick 完成：總淨值 937078｜持倉 2 檔｜耗時 1.26 秒｜投決會（🎯 達建議買進價 2382）成交 0 筆、否決 0 筆",
+      "[12:04:31] 🤫 沒有成交：盤中靜默，不 commit",
+      "[12:04:31] 📚 補課：今日 07:35 川大帝MAGA 早報沒有完成（排程延遲或漏掉），現在補跑一次",
+      "[12:04:31] 🦅 川大帝MAGA：抓取美股收盤（費半、TSM ADR 折溢價、NVDA/MU/VRT、美股新聞）",
+      "[12:05:28] ✅ 早報完成：美股 TOP 10（gemini），已鎖定今日早報"
     ]
   },
   "close_reports_date": "2026-12-31"

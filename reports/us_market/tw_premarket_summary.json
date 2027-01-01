@@ -1,117 +1,119 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2026-12-31 15:17:16",
-  "sox_chg_pct": -1.49,
-  "tsm_adr_chg_pct": -0.35,
-  "tsm_premium_pct": 4.96,
+  "generated_at": "2027-01-01 12:05:27",
+  "sox_chg_pct": -1.6,
+  "tsm_adr_chg_pct": -0.67,
+  "tsm_premium_pct": 4.45,
   "us_key_drivers": [
-    "美股科技股高檔震盪，費半與輝達連袂拉回，機構高檔獲利了結壓理明顯。",
-    "TSM ADR溢價率收窄至+4.96%，顯示外資對權值股短期追高意願降溫，轉為觀望。",
-    "AI資本支出長期擴張長敘事未變，但短線遭遇司法調查與大買家減碼傳聞，引發預期差修正。"
+    "美股科技權值股年末結帳賣壓沉重，SOX大跌1.60%，機構在獲利豐厚板塊進行部位去槓桿。",
+    "市場對AI資本支出(CapEx)與實質變現能力的預期差擴大，避險基金開始公開看空高擁擠度晶片股。",
+    "台積電ADR溢價率收窄至4.45%，外資現貨連續大賣215億元，外資買盤動力暫時不足。"
   ],
-  "tw_index_forecast": "預測加權指數下一交易日呈低檔震盪整理，關鍵支撐38500點（月線位置），上方壓力39000點。",
-  "opening_strategy": "開盤若跳空低開接近38500元月線支撐不追空；現階段維持觀望，可用現金保持在高位，暫不進行左側抄底。",
+  "tw_index_forecast": "加權指數下一交易日開盤受美股拖累將開低，預估區間介於月線38,497點至38,900點之間震盪，關鍵防守點為月線38,497點，跌破則回測38,000點整數關卡。",
+  "opening_strategy": "開盤若跳空開低不追空，依修正原則空方訊號需收盤確認且低檔乖離過大不宜殺跌；建議維持可用現金水位50%以上，跌破月線38,497點則減碼弱勢AI硬體股。",
   "holdings_alert": [],
   "top_sector_picks": {
     "favor": [
-      "矽晶圓/載板：受惠Nvidia注資載板擴產消息與強勢抗跌表現"
+      "電網設備：受惠全球基礎設施訂單積壓(N3)且相對避開半導體回檔賣壓",
+      "矽晶圓：內資投信與盤面抗跌相對強勢，具補漲防守特性"
     ],
     "avoid": [
-      "AI散熱與CPO：美股Vertiv及輝達走弱，盤面資金加速撤出弱勢族群"
+      "AI散熱：Vertiv大跌2.46%且族群籌碼轉弱，短線修正壓力大",
+      "AI伺服器：輝達回檔與機構減碼AI言論發酵，外資持續調節大型權值"
     ]
   },
   "us_top10": [
     {
       "ref": "Q1",
-      "title": "費城半導體指數下跌1.49%",
-      "point": "費半指數回檔修正，壓制台股半導體供應鏈短期走勢",
+      "title": "費城半導體指數跌1.60%",
+      "point": "半導體整體估值面臨結算修正，直接壓抑台股電子權值股走勢。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/%5ESOX",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 06:15"
+      "pub_date": "2027-01-01 06:15"
     },
     {
       "ref": "Q2",
-      "title": "台積電 ADR收341.38美元，溢價+4.96%",
-      "point": "TSM ADR維持正溢價，提供台積電(2330)下檔支撐力道",
-      "tag": "利多",
+      "title": "台積電ADR收跌0.67%但維持4.45%溢價",
+      "point": "溢價收斂但仍提供下檔緩衝，預估台積電(2330)開盤承壓但跌幅受限。",
+      "tag": "中性",
       "url": "https://finance.yahoo.com/quote/TSM",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 05:00"
+      "pub_date": "2027-01-01 05:00"
     },
     {
       "ref": "Q3",
-      "title": "輝達跌2.46%收136.67美元",
-      "point": "AI龍頭回檔修正，連帶影響台股AI伺服器與組裝廠表現",
+      "title": "輝達下跌1.33%至134.85美元",
+      "point": "AI晶片領頭羊短線拉回，拖累台股AI伺服器代工族群如廣達(2382)、緯創(3231)。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/NVDA",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 05:00"
+      "pub_date": "2027-01-01 05:00"
     },
     {
       "ref": "Q7",
-      "title": "美光跌1.98%收698.22美元",
-      "point": "記憶體巨擘拉回，短線影響台股記憶體與矽晶圓族群氣氛",
+      "title": "美光重挫2.61%收680.03美元",
+      "point": "記憶體大廠走弱，對台股記憶體與模組族群如南亞科(2408)、華邦電(2344)形成下行壓力。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/MU",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 05:00"
+      "pub_date": "2027-01-01 05:00"
     },
     {
       "ref": "Q11",
-      "title": "Vertiv下跌1.56%收180.58美元",
-      "point": "液冷伺服器散熱指標走弱，不利台股AI散熱族群表現",
+      "title": "Vertiv下跌2.46%收176.13美元",
+      "point": "散熱與電力基礎設施股價回檔，壓抑台股AI散熱族群如奇鋐(3017)、雙鴻(3324)。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/VRT",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 05:00"
-    },
-    {
-      "ref": "N1",
-      "title": "Nvidia注資三星電機推進AI晶片載板擴產",
-      "point": "高階載板需求強勁，利好台股ABF載板龍頭欣興(3037)、南電(8046)",
-      "tag": "利多",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5",
-      "source": "KED Global",
-      "pub_date": "2026-12-31 14:55"
-    },
-    {
-      "ref": "N3",
-      "title": "Michael Burry對輝達股票釋出強烈訊號",
-      "point": "機構大老持股態度轉趨警惕，增加AI極端估值股波動風險",
-      "tag": "利空",
-      "url": "https://www.thestreet.com/investing/stocks/michael-burry-nvidia-stock-investors-message?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 14:07"
-    },
-    {
-      "ref": "N11",
-      "title": "SemiAnalysis看好AMD於2027年前展現強勁潛力",
-      "point": "AMD供應鏈轉強，利多台股晶圓代工與測試介面概念股",
-      "tag": "利多",
-      "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 12:43"
+      "pub_date": "2027-01-01 05:00"
     },
     {
       "ref": "Q5",
-      "title": "博通下跌1.08%收393.69美元",
-      "point": "客製化晶片與網通走弱，影響台股網通IC與矽智財族群",
+      "title": "博通收跌1.74%至386.85美元",
+      "point": "網通與ASIC大廠拉回，對台股CPO光通訊及高階網通IC供應鏈形成比價壓力。",
       "tag": "利空",
       "url": "https://finance.yahoo.com/quote/AVGO",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 05:00"
+      "pub_date": "2027-01-01 05:00"
     },
     {
-      "ref": "Q8",
-      "title": "威騰逆勢上漲0.55%收352.82美元",
-      "point": "傳統儲存族群抗跌，對台股儲存控制晶片廠形成支撐",
-      "tag": "利多",
-      "url": "https://finance.yahoo.com/quote/WDC",
+      "ref": "N2",
+      "title": "Michael Burry點名AI晶片分歧與輝達回檔風險",
+      "point": "機構資金開始分歧減碼過度擁擠的AI個股，不利台股高本益比AI硬體族群。",
+      "tag": "利空",
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 05:00"
+      "pub_date": "2027-01-01 10:30"
+    },
+    {
+      "ref": "N3",
+      "title": "Quanta Services積壓訂單達637億美元",
+      "point": "電網與電力基礎設施長線需求強勁，支撐台股重電與電網設備族群如華城(1519)。",
+      "tag": "利多",
+      "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 09:57"
+    },
+    {
+      "ref": "N5",
+      "title": "白宮召集OpenAI、輝達等巨頭商討AI發展",
+      "point": "政府層級推動AI基礎建設與政策規範，長期有利AI資料中心與伺服器供應鏈維持資本支出。",
+      "tag": "中性",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5",
+      "source": "AI Weekly",
+      "pub_date": "2027-01-01 09:56"
+    },
+    {
+      "ref": "N7",
+      "title": "Michael Burry警告AI最大爆發期已過",
+      "point": "機構唱空情緒加劇市場對CapEx回報率的審視，壓抑台股高估值AI概念股買盤。",
+      "tag": "利空",
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 09:30"
     }
   ],
   "generated_by": "fast_team_runner（gemini）",
-  "us_top10_updated_at": "2026-12-31 15:17:16"
+  "us_top10_updated_at": "2027-01-01 12:05:27"
 }

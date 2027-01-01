@@ -1,234 +1,244 @@
 {
-  "updated_at": "2026-12-31 15:16:28",
+  "updated_at": "2027-01-01 12:04:32",
   "errors": [],
   "count": 25,
   "news": [
     {
-      "title": "Nvidia to invest $6.8 billion in Samsung Electro-Mechanics’ AI chip substrate expansion",
-      "source": "KED Global",
-      "pub_date": "2026-12-31 14:55",
-      "epoch": 1798700138,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5",
+      "title": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
+      "source": "Livemint",
+      "pub_date": "2027-01-01 10:37",
+      "epoch": 1798771031,
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUXJCNnlUM2FTNEtrTFExNjJiV1FDV016eFpOOGZ5b19aNnFiTDZiejR4X0NNazdQdVdZQjRZdFdZazdNVUJuTGtwVWVRMXN6NnNQNzI3RFNsYmVjRWFhYUlCM3NIaEVLQURKNkJXTUxuMHVZeEtiM1VnUzMydDh2TGFkRWNuMWJCRzlBcDc1YVkzUkhuQ01NbUhwSlY1S3EtYm1fajUtZzBIUlo0SW9ZZDdQVFdwWG40OWxxT3Y0bzA4T2t2WF9LM1JCakxlTnU2aXFkOTg1RnRTMjZ5cy1kNWo0d0JYY1dqVVdtTTBRVHFQOE1zS1NlVU9vdFFoYlhrckHSAYcCQVVfeXFMTzYzV2xxSFUyMG9xQ1U4T05DVnpXeXFaVkg0NkJ2VEU0ZjlFZGdhc1JZcldZS0hkQ1RoSXIzVkNCXzdIQWFEVTV0NVF6dXBKY0MtX0I2STlMak44ZG9qQVgyZGxQWWJxa0stZ2plNnkyX3lRalRNSHRWb05CdDNFdnNjWlVqVTQ3TVdpWWJJTWJrTWFTd0JvUUNSUWtsT0hIU1lQdUNGRkxCbDY4Z0hiMkhOV1VwNFRkdy1ncVd3eHVHbEgwQWhxTUl1dnFhby1rTnFpMlNEVnh5Mkw1R0pRMjJUQTZIb2laNHZqLTM0UlVuVE1MOVBUeWpxRDV0eDlQbk5ESXhubms?oc=5",
       "symbols": []
     },
     {
-      "title": "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.",
+      "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 14:23",
-      "epoch": 1798698181,
-      "url": "https://www.fool.com/investing/2026/12/31/nvidia-stock-is-down-about-25-this-year-but-vanguard-s-tech-etf-is-up-about-15-here-s-my-pick/?.tsrc=rss",
+      "pub_date": "2027-01-01 10:30",
+      "epoch": 1798770605,
+      "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Michael Burry sends a strong signal to Nvidia stock investors",
+      "title": "Quanta Services' $63.7 Billion Backlog, Explained",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 14:07",
-      "epoch": 1798697220,
-      "url": "https://www.thestreet.com/investing/stocks/michael-burry-nvidia-stock-investors-message?.tsrc=rss",
+      "pub_date": "2027-01-01 09:57",
+      "epoch": 1798768621,
+      "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Nvidia Chip Smuggling Lawsuit Alleges Inspector Payoff",
-      "source": "remio",
-      "pub_date": "2026-12-31 13:52",
-      "epoch": 1798696379,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNREJqcFUtRXpuZWoxQ2dYZjIzUjZmdDhfcU43T2NFUk9EdFBaWVU2R1FWMnZUNl8wZVU5Q3p6dEozR2ZXZjNCa2xNd2d1dG1MVVRnRzVUWnVsLVRtdUFYX3Q4S1NSTVRRZVEzYklJRHdoVDUtWWMzV2FGT3Y0bW8yeGVmTFBTQ2tGeUUxcA?oc=5",
+      "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 09:57",
+      "epoch": 1798768621,
+      "url": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline",
+      "source": "AI Weekly",
+      "pub_date": "2027-01-01 09:56",
+      "epoch": 1798768618,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5",
       "symbols": []
     },
     {
-      "title": "Episode 481 — The Nvidia Update: DOJ Lays the First Brick and Huang Returns to Capitol Hill",
-      "source": "JD Supra",
-      "pub_date": "2026-12-31 13:33",
-      "epoch": 1798695214,
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXNiejBSbG9xRTZSY0Njb3RfZjI0WV9ZaFpJZEhTOTlrTC03ZjRPZEtzTGtpOUdQa3NEaFpRcV9jaV94enpWYnAyR2NlT2ctZWNkLXZPNXUxQnY2QXdZa3hkVTl2NXdiTjUySWhVM2RMaXpfajdlc01ldTd6SUVSdUJlaFlPR0JickpPNk93MTMwdlc3NDZOZA?oc=5",
+      "title": "Why JetBlue Stock Dived by Almost 14% Today",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 09:30",
+      "epoch": 1798767035,
+      "url": "https://www.fool.com/investing/2026/12/31/why-jetblue-stock-dived-by-almost-14-today/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 09:30",
+      "epoch": 1798767004,
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?",
+      "source": "TechRadar",
+      "pub_date": "2027-01-01 09:12",
+      "epoch": 1798765923,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUG1ZTVZGbWRicUw1QWFBSXZUQ0dXTXV6djFWN0hLNHd5UVdYVm5ST0huX2ZoRXFRYzZqa1hDWkdULW00QUQ2bTQxNHl6VXdVVERNaU9zR2NsbjFFUEg3M1oyQ1NQUnFBbkZYcFM5TkVTTDloSVhuampGU0tNUEdTOUNsc3FuQS11WFc5eFZzYmZic0Jnb0swMl9lT3BoZnRfZjZFa01pcFViYkpjcDFPMllUYlZkUQ?oc=5",
       "symbols": []
     },
     {
-      "title": "Indonesian Minister Denies Allowing the Re-export of Frontier Nvidia AI Chips",
-      "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "pub_date": "2026-12-31 13:33",
-      "epoch": 1798695203,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQTQ1Vm9ITWR6R0FEMWdIWmVwaDl2Z3dFdEV1bV9PVVp2WTRxeE9wSjdPeDVSSFFMNGR1dmZaLVVUT01DTlNzYUxFQ2MtMTNNYlRiMnZ4SHZzSk5BaTNVVGk0ejhyNU1vYXJ0ME9uMjVwbm8tYldKSFptVHhzUlZmNXdXMUtQekZENnNNLXlkUTBjenVPemJsSGZrNDBJSjNUY0Y5UWpfLUlNQVZyQThv?oc=5",
+      "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 08:56",
+      "epoch": 1798764962,
+      "url": "https://www.fool.com/investing/2026/12/31/intel-stock-is-up-about-50-in-2026-and-amd-s-has-more-than-doubled-my-choice-between-them-for-2027-comes-down-to-price/?.tsrc=rss",
+      "symbols": [
+        "AMD"
+      ]
+    },
+    {
+      "title": "This Is the Biggest Lesson for Investors After a Month of Stock Market Volatility",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 08:50",
+      "epoch": 1798764602,
+      "url": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Why Savara Stock Flatlined on Thursday",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 08:24",
+      "epoch": 1798763061,
+      "url": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 08:05",
+      "epoch": 1798761901,
+      "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Dowagiac data center update: NVIDIA, sound barriers and resident response",
+      "source": "WNDU",
+      "pub_date": "2027-01-01 07:33",
+      "epoch": 1798759980,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ2ZZVWh4X3dqWHI0dHlFUU9ONFJvN0c4MU44SWhiaFZwOXF2R3hGN1VtS1lqaGdVcU5vSE10eDFxYTlUNjVnM2R6THRnd3Z2WnFDWjJEaEFNMnEtMnRBb1ZiOU1CdlRRQnFRdVZHWWRMOWZwSXh2U1hyMnBpOFl1bUVBQkxVS3d4S0puU0RMOV9TN0pLb1JOTExfdGtTSXdBeGfSAbYBQVVfeXFMTTFobXY2a18xQXJjaVN2cXI1a2JhUlVTYWZTaUstUHFKTzIyZ25Yd0ItY0VsQnN2XzM1ZEtPUjBFVDRoU0RSc0FZY0xzWDVvR0hQU2MxcFJuYmFQdFh6d1EyTks5Q0JPd0JGSWotZGRWNTFoRmhmSzBsNDhYN0hXX2NVME9XQjdYMVFHei11UkpVQ1p3U1JwN2F4U3J6Z3VzX0Ewal9zeXNWWW44a0lYcnYxZXdxWFE?oc=5",
       "symbols": []
     },
     {
-      "title": "IREN Co-CEO Touts Microsoft, Nvidia Wins As Bitcoin Mining Era Winds Down — So Why Are Investors Still Worried?",
+      "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 13:29",
-      "epoch": 1798694988,
-      "url": "https://stocktwits.com/news-articles/markets/equity/iren-ceo-touts-microsoft-nvidia-wins-bitcoin-mining-era-winds-down-investors-worried/cN3GwOMRaXj?.tsrc=rss",
+      "pub_date": "2027-01-01 06:53",
+      "epoch": 1798757581,
+      "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Schwab's Dividend ETF Is Beating the S&P 500 by Its Widest Annual Margin Ever. Here's Which One I Expect to Win in 2027.",
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 13:24",
-      "epoch": 1798694641,
-      "url": "https://www.fool.com/investing/2026/12/31/schwab-s-dividend-etf-is-beating-the-s-and-p-500-by-its-widest-annual-margin-ever-here-s-which-one-i-expect-to-win-in-2027/?.tsrc=rss",
+      "pub_date": "2027-01-01 06:39",
+      "epoch": 1798756761,
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "The Smartest Dividend Stocks to Buy With $2,000 Right Now",
+      "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 13:20",
-      "epoch": 1798694402,
-      "url": "https://www.fool.com/investing/2026/12/31/the-smartest-dividend-stocks-to-buy-with-usd2-000-right-now/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 13:00",
-      "epoch": 1798693200,
-      "url": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "AMD Could Steal The Spotlight From Nvidia And Intel In 2027, Says SemiAnalysis — Sees AI’s ‘Most Underappreciated’ Trade Taking Off",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 12:43",
-      "epoch": 1798692211,
-      "url": "https://stocktwits.com/news-articles/markets/equity/amd-steal-spotlight-nvidia-intel-2027-semianalysis-ai-most-underappreciated-trade-taking-off/cN3GHcuRaXK?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 12:28",
-      "epoch": 1798691282,
-      "url": "https://www.fool.com/investing/2026/12/30/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2-gemini-models/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia Employee Allegedly Paid to Overlook Chip Smuggling to China: Report",
-      "source": "Open Magazine",
-      "pub_date": "2026-12-31 11:46",
-      "epoch": 1798688811,
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS1hPZlBQQ2xQV1NXR0pEMHJucFZSNEc5ek5Xay1LZWVWc0Q0eDVhTFc3Y0dDVXJBdzFuMldWU0ZnWUVtZzJYOGU2Sm96WnlnTHRUTUwzejR4YVYtYlh2UXdoc3JOa2tZUGdYdEhEazRHWVhZSmN5V21VMU5ZZjFzLTY2cEpEQ2VsaHNNMmF1cHNxTGs4QUJWbm1OUHJUdlZsaDhUNzNQZzBFMVk?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "MU, SKHY, SNDK In Focus As TrendForce Says Soaring Memory Costs Dent Gadget Sales — Flags January 2027 Demand Risks",
-      "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 11:39",
-      "epoch": 1798688372,
-      "url": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-trendforce-soaring-memory-costs-dent-gadget-sales-january-2027-demand-risks/cN3GtgPRaXX?.tsrc=rss",
+      "pub_date": "2027-01-01 06:36",
+      "epoch": 1798756588,
+      "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
       "symbols": [
         "MU"
       ]
     },
     {
-      "title": "NVIDIA’s Financing Loop Is under Pressure from Both Ends",
-      "source": "TrendForce",
-      "pub_date": "2026-12-31 11:21",
-      "epoch": 1798687318,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GdUROekNydGFmUjV3SmJReUppU0R4dE96eDRiR3pTcEF0SWdJczI0UVZIbWZ5VHhCTm5sUDdQZ05EQUhGUTdmVDE1X2xRWW52Nk8xbHB2WVd1SE4tdWpFM1hjbW1xWWpzaUFiQ3ROVUZ1S2EtLUtDMDJhbjkzREU?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Is Nvidia the Best \"Magnificent Seven\" Stock to Buy Heading Into 2027?",
+      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 11:20",
-      "epoch": 1798687202,
-      "url": "https://www.fool.com/investing/2026/12/30/is-nvidia-the-best-magnificent-seven-stock-to-buy-heading-into-2027/?.tsrc=rss",
+      "pub_date": "2027-01-01 06:36",
+      "epoch": 1798756562,
+      "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
+      "title": "Anthropic's privacy problem just hit Wall Street",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 11:20",
-      "epoch": 1798687202,
-      "url": "https://www.fool.com/investing/2026/12/30/is-visa-stock-a-buy-sell-or-hold-within-5-of-its-52-week-high/?.tsrc=rss",
+      "pub_date": "2027-01-01 06:07",
+      "epoch": 1798754849,
+      "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch",
+      "title": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 11:13",
-      "epoch": 1798686808,
-      "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-other-ai-chip-031328676.html?.tsrc=rss",
+      "pub_date": "2027-01-01 06:02",
+      "epoch": 1798754578,
+      "url": "https://finance.yahoo.com/video/gop-aide-house-democrats-ai-agenda-will-be-very-aggressive-220258519.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "These Were the Hottest S&P 500 Stocks of 2026",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 05:57",
+      "epoch": 1798754256,
+      "url": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026?.tsrc=rss",
       "symbols": [
         "MU"
       ]
     },
     {
-      "title": "Trump downplayed Nvidia CEO’s affair with alleged spy to protect chip sales: Report",
-      "source": "Anadolu Ajansı",
-      "pub_date": "2026-12-31 10:56",
-      "epoch": 1798685790,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSTByMENWV3F5c2tndzBfWi1KUG1ZQjcxNkVIVkVKUHJuU1FxdnVsUzlHOS11RERXdlVrU0RhR2RlV1FCRjJydkZNRUh2RXpYWlpnT2NFNmVNb3NGUWhEaWFzNW5ldnNYc3Qxb1RsWDlrQWdlY280Wm5Vc25SbGJRYW9OZlFDRUxRSWJOdnhPRTBPNEE5c2Y4S2YxdzMwbHplSk9tWm95aXhPdFd5dy1Ic1FkdW5LQk0tWk9wVkRR?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Indonesia prepares AI computing rules, defends Nvidia chip use amid US export curbs",
-      "source": "MLex",
-      "pub_date": "2026-12-31 10:49",
-      "epoch": 1798685371,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZnAwd3VjZEl2TTBPa0N4QkNzYlFWUUNVQjNCbDFISUh6VnNRLVdhY2I2eXBzTEJfS2lBcVdpaVlRWHpsZ0ZqNFNuMjU0R0wwSW9WeGZPUUxuT3FYbWtESU9WaWhGa2MtbmctSklFSVotUGhtWS1ESmtiWFFaNXVaZlFwaTRacTloZGFpXzVaa1VsMXpSNThKcEwzdXdkWG9DdS11VWNxMllMdF9hVnYyNFAtVEZkdmphVnhzVXpaZUFPWUXSAVpBVV95cUxPX3dBUFRjVUp5SE5OdTBfWGpMNUM1TmFSaHdMUXI2ZXUxQlZoTXlubzJTVXhuUHNCc2hnOUJlRVBjeFRkcnFueUljU2gzRXF0UDM2MkUzNGxYMnc?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-      "source": "The New York Times",
-      "pub_date": "2026-12-31 10:43",
-      "epoch": 1798684983,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1JFbTVZb3JoRnpLWmltam1hQmpkUHV3QV9fb3dOVkhSM2RLWnRxUklZLTJQd1dNVU1rMjZCWlJUR21lNmhRWXlZRFNjaG1vVmVYY1VKa3l6dS1rc1FRX3E0S1QySFJ2aEI1UE5QTmY5aTVVWi1kSk5rVlhPMU9IaVFRU2xwVEExQWNER2lyZWtZRFBU?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+      "title": "Musk: “Dynamic Looping Is Next” for Grok. That’s Good News for SpaceX’s Serving Bill",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 10:33",
-      "epoch": 1798684382,
-      "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/?.tsrc=rss",
+      "pub_date": "2027-01-01 05:50",
+      "epoch": 1798753823,
+      "url": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g&.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
     },
     {
-      "title": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand",
-      "source": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
-      "pub_date": "2026-12-31 10:31",
-      "epoch": 1798684266,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVBGcWpCamRycUJ2Q2ZkeW9tNWk4SHMzcE0tWUZoN2M5ckVlVDV6Rm1DdDJ6NTFxZU9pM1lQcHdtSkRCaExSN1VfcXlJT1F2TG05RFNoRy1GMjRLbklZX0JQWjM0eFdsdzRvSjNIbmQtVVlTblZ4bnlXN0UwaEZVbQ?oc=5",
+      "title": "Brazos County commissioners get an earful about TSMC plans",
+      "source": "Bryan College Station Eagle",
+      "pub_date": "2027-01-01 05:47",
+      "epoch": 1798753620,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnVUcDNKRzBDMXdQTlg0ZzZEVW9pTmNEYmJxcENiNnpzWmNYMGlnMnYxZ1EzUTByUVBnbmhULVg4SXZpeEpVelVGMm94U1B6enotYmpCSW9IdGZwMXlJOGNHUjMtU1UtMy16bUE1cXMwdmJPNXd3UVZpX0VnZl9OQ05oWW5NMnZWV25Tc2RNTkJYMDE5LVlOTl91ZW4yU25ad0Zr?oc=5",
       "symbols": []
     },
     {
-      "title": "Chamath Palihapitiya Crowns Micron, Samsung And SK Hynix 2026’s Big Winners — Says MU CEO Made Investors Nearly $600B",
+      "title": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 10:25",
-      "epoch": 1798683912,
-      "url": "https://stocktwits.com/news-articles/markets/equity/chamath-palihapitiya-micron-samsung-sk-hynix-2026-winners-mu-ceo-investors-600b/cN3GAWxRaXI?.tsrc=rss",
+      "pub_date": "2027-01-01 05:45",
+      "epoch": 1798753503,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
       "symbols": [
-        "MU"
+        "NVDA"
       ]
     },
     {
-      "title": "Why AI hardware wins or loses before customers ever use it",
+      "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
       "source": "Yahoo Finance",
-      "pub_date": "2026-12-31 10:03",
-      "epoch": 1798682580,
-      "url": "https://www.thestreet.com/technology/ai-hardware-chip-verification-validation-critical-before-customers-ever-use-it?.tsrc=rss",
+      "pub_date": "2027-01-01 05:38",
+      "epoch": 1798753094,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 05:20",
+      "epoch": 1798752027,
+      "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss",
       "symbols": [
         "AMD"
       ]
