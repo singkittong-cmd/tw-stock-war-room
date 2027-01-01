@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31 15:17:23",
-  "radar_updated_at": "2026-12-31 15:17:23",
+  "updated_at": "2027-01-01 09:02:21",
+  "radar_updated_at": "2027-01-01 09:02:21",
   "alerts": [],
   "prey": [
     {
@@ -464,6 +464,6 @@
       "score": 0
     }
   ],
-  "elapsed_sec": 1.46,
+  "elapsed_sec": 0.61,
   "errors": []
 }

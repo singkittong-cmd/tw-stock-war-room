@@ -1582,5 +1582,29 @@
     "target_price": 198.0,
     "team_discussion": "團隊認同士電籌碼穩定且風報比極佳，惟巴董事長提醒需保留七成現金防範大盤空頭反彈承壓。",
     "buffett_verdict": "風報比高達5.15符合標準，均線向上且融資減法人買。買進金額17.3萬未超單檔20%上限，亦滿足70%現金水位要求。｜停損 164.55｜目標 198.0｜風報比 2.96"
+  },
+  {
+    "trade_id": "T0067",
+    "timestamp": "2027-01-01 09:04:15",
+    "stock_id": "2609",
+    "name": "陽明",
+    "action": "BUY",
+    "price": 62.6526,
+    "shares": 1900,
+    "gross_amount": 119040,
+    "board_shares": 1000,
+    "board_price": 62.7,
+    "odd_shares": 900,
+    "odd_price": 62.6,
+    "odd_price_source": "零股成交價",
+    "price_note": "【整張價 $62.7】×1,000 股＋【零股價 $62.6（零股成交價）】×900 股",
+    "fee_and_tax": 101,
+    "net_amount": -119141,
+    "realized_pnl": 0,
+    "cash_after": 637038,
+    "stop_loss": 61.8,
+    "target_price": 65.9,
+    "team_discussion": "籌碼王與K線技術人一致看多，認同投信鎖碼與紅三兵趨勢。",
+    "buffett_verdict": "投信連買11日籌碼極度穩定，且融資退場符合鎖碼邏輯。目前股價位於多頭排列初期，風報比符合要求，且未觸發禁止追高條款（漲幅0.32% < 3%）。｜停損 61.8｜目標 65.9｜風報比 3.56"
   }
 ]

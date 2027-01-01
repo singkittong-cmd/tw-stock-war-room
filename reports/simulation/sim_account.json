@@ -4,12 +4,12 @@
   "initial_capital": 1000000,
   "target_return_low_pct": 10.0,
   "target_return_high_pct": 20.0,
-  "cash_balance": 756179,
+  "cash_balance": 637038,
   "realized_pnl": -70674,
-  "unrealized_pnl": 7156,
-  "market_value": 181000,
-  "total_equity": 937179,
-  "total_return_pct": -6.28,
+  "unrealized_pnl": 6597,
+  "market_value": 300040,
+  "total_equity": 937078,
+  "total_return_pct": -6.29,
   "holdings": [
     {
       "stock_id": "1503",
@@ -19,7 +19,7 @@
       "cost_total": 173147,
       "entry_date": "2026-12-28",
       "current_price": 181.0,
-      "stop_loss": 164.55,
+      "stop_loss": 175.0,
       "target_price": 198.0,
       "buffett_thesis": "風報比高達5.15符合標準，均線向上且融資減法人買。買進金額17.3萬未超單檔20%上限，亦滿足70%現金水位要求。",
       "market_value": 181000,
@@ -27,10 +27,26 @@
       "unrealized_pct": 4.13,
       "change_pct": 1.97,
       "vwap": 180.83
+    },
+    {
+      "stock_id": "2609",
+      "name": "陽明",
+      "shares": 1900,
+      "avg_cost": 62.7058,
+      "cost_total": 119141,
+      "entry_date": "2027-01-01",
+      "current_price": 62.7,
+      "odd_price": 62.6,
+      "stop_loss": 61.8,
+      "target_price": 65.9,
+      "buffett_thesis": "投信連買11日籌碼極度穩定，且融資退場符合鎖碼邏輯。目前股價位於多頭排列初期，風報比符合要求，且未觸發禁止追高條款（漲幅0.32% < 3%）。",
+      "market_value": 119040,
+      "unrealized_pnl": -559,
+      "unrealized_pct": -0.47
     }
   ],
   "status_note": "🟢 模擬室盤中交易運作中",
-  "updated_at": "2026-12-31 15:17:22",
-  "last_trade_timestamp": "2026-12-28 09:33:23",
-  "last_trade_id": "T0066"
+  "updated_at": "2027-01-01 09:04:15",
+  "last_trade_timestamp": "2027-01-01 09:04:15",
+  "last_trade_id": "T0067"
 }

@@ -187855,8 +187855,31 @@
    "target_price": 296.0,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +2.5%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 283.5（+0.00%）",
+     "開盤跳空 -1.21%",
+     "開盤跌破均價線"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 285.5,
+     "high": 286.0,
+     "low": 282.5,
+     "last": 283.5,
+     "close": null,
+     "gap_pct": -1.21,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|2882|zhu_auto|2026-12-30 14:00:00",
@@ -187977,8 +188000,30 @@
    "target_price": 681.0,
    "rationale": "盤整趨勢｜四線多頭排列（5>10>20>60）｜葛蘭碧⑧正乖離過大（14.8%）｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -1.08,
+    "reasons": [
+     "預測後最新 642（-1.08%）",
+     "開盤跌破均價線"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 645.0,
+     "high": 660.0,
+     "low": 642.0,
+     "last": 642.0,
+     "close": null,
+     "gap_pct": -0.77,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|2303|zhu_auto|2026-12-30 14:00:00",
@@ -188017,8 +188062,30 @@
    "target_price": 959.0,
    "rationale": "盤整趨勢｜四線多頭排列（5>10>20>60）｜葛蘭碧⑧正乖離過大（22.2%）｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 3.56,
+    "reasons": [
+     "預測後最新 959（+3.56%）",
+     "開盤跳空 -1.42%"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 904.0,
+     "high": 959.0,
+     "low": 904.0,
+     "last": 959.0,
+     "close": null,
+     "gap_pct": -1.42,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|6187|zhu_auto|2026-12-30 14:00:00",
@@ -188097,8 +188164,31 @@
    "target_price": 1965.0,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑧正乖離過大（18.3%）｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": -5.14,
+    "reasons": [
+     "預測後最新 1845（-5.14%）",
+     "開盤跳空 -1.39%",
+     "開盤跌破均價線"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 1780.0,
+     "high": 1965.0,
+     "low": 1780.0,
+     "last": 1845.0,
+     "close": null,
+     "gap_pct": -1.39,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|3008|zhu_auto|2026-12-31 14:00:00",
@@ -188117,8 +188207,32 @@
    "target_price": 4740.0,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +6.4%），未觸發八大法則訊號｜長紅吞噬、跳空向上缺口",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -1.47,
+    "reasons": [
+     "預測後最新 4355（-1.47%）",
+     "開盤跳空 -1.43%",
+     "開盤跌破均價線",
+     "觸及停損價 4150"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 4150.0,
+     "high": 4470.0,
+     "low": 4150.0,
+     "last": 4355.0,
+     "close": null,
+     "gap_pct": -1.43,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|1216|zhu_auto|2026-12-31 14:00:00",
@@ -188137,8 +188251,29 @@
    "target_price": 79.6,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧②回測買點｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.51,
+    "reasons": [
+     "預測後最新 78.7（+0.51%）"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 78.3,
+     "high": 78.7,
+     "low": 77.7,
+     "last": 78.7,
+     "close": null,
+     "gap_pct": 0.38,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|3131|zhu_auto|2026-12-30 14:00:00",
@@ -188217,8 +188352,29 @@
    "target_price": 4185.0,
    "rationale": "多頭趨勢｜四線多頭排列（5>10>20>60）｜葛蘭碧⑧正乖離過大（19.4%）｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": -0.86,
+    "reasons": [
+     "預測後最新 4035（-0.86%）"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 3980.0,
+     "high": 4080.0,
+     "low": 3905.0,
+     "last": 4035.0,
+     "close": null,
+     "gap_pct": 0.0,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|3711|zhu_auto|2026-12-30 14:00:00",
@@ -188277,8 +188433,29 @@
    "target_price": 272.0,
    "rationale": "盤整趨勢｜四線多頭排列（5>10>20>60）｜位於月線之上（乖離 +3.8%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 1.12,
+    "reasons": [
+     "預測後最新 271（+1.12%）"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 269.5,
+     "high": 272.0,
+     "low": 262.5,
+     "last": 271.0,
+     "close": null,
+     "gap_pct": 0.0,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|1560|zhu_auto|2026-12-30 14:00:00",
@@ -188317,8 +188494,31 @@
    "target_price": 1890.0,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜葛蘭碧⑧正乖離過大（12.8%）｜跳空向上缺口",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 1875（+0.00%）",
+     "開盤跳空 +7.92%",
+     "觸及停損價 1750"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 1840.0,
+     "high": 1875.0,
+     "low": 1750.0,
+     "last": 1875.0,
+     "close": null,
+     "gap_pct": 7.92,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|8046|zhu_auto|2026-12-30 14:00:00",
@@ -188357,8 +188557,31 @@
    "target_price": 367.0,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +4.6%），未觸發八大法則訊號｜跳空向上缺口",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.97,
+    "reasons": [
+     "預測後最新 305（-0.97%）",
+     "開盤跳空 -1.75%",
+     "開盤跌破均價線"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 309.5,
+     "high": 318.5,
+     "low": 305.0,
+     "last": 305.0,
+     "close": null,
+     "gap_pct": -1.75,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|3231|zhu_auto|2026-12-30 14:00:00",
@@ -188397,8 +188620,31 @@
    "target_price": 4820.0,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之下（乖離 -4.4%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.75,
+    "reasons": [
+     "預測後最新 3965（-0.75%）",
+     "開盤跳空 -1.79%",
+     "開盤跌破均價線"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 3850.0,
+     "high": 4040.0,
+     "low": 3835.0,
+     "last": 3965.0,
+     "close": null,
+     "gap_pct": -1.79,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|2344|zhu_auto|2026-12-30 14:00:00",
@@ -188538,8 +188784,31 @@
    "target_price": 183.0,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +9.5%），未觸發八大法則訊號｜長紅吞噬",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": -0.55,
+    "reasons": [
+     "預測後最新 181（-0.55%）",
+     "開盤跳空 -1.41%",
+     "觸及停損價 175"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 175.0,
+     "high": 183.0,
+     "low": 175.0,
+     "last": 181.0,
+     "close": null,
+     "gap_pct": -1.41,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|2002|zhu_auto|2026-12-30 14:00:00",
@@ -188598,8 +188867,31 @@
    "target_price": 1690.0,
    "rationale": "盤整趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +4.4%），未觸發八大法則訊號｜晨星",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": -2.17,
+    "reasons": [
+     "預測後最新 1580（-2.17%）",
+     "開盤跳空 -3.03%",
+     "開盤跌破均價線"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 1600.0,
+     "high": 1625.0,
+     "low": 1580.0,
+     "last": 1580.0,
+     "close": null,
+     "gap_pct": -3.03,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|3034|zhu_auto|2026-12-30 14:00:00",
@@ -188706,8 +188998,30 @@
    "target_price": 821.0,
    "rationale": "多頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +3.2%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.38,
+    "reasons": [
+     "預測後最新 801（+0.38%）",
+     "開盤跳空 -1.00%"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 792.0,
+     "high": 804.0,
+     "low": 792.0,
+     "last": 801.0,
+     "close": null,
+     "gap_pct": -1.0,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|2609|zhu_auto|2026-12-31 14:00:00",
@@ -188726,8 +189040,29 @@
    "target_price": 63.0,
    "rationale": "多頭趨勢｜四線糾結（排列未定）｜位於月線之上（乖離 +6.3%），未觸發八大法則訊號｜近 3 日無關鍵轉折 K",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.32,
+    "reasons": [
+     "預測後最新 62.7（+0.32%）"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 62.0,
+     "high": 62.9,
+     "low": 61.8,
+     "last": 62.7,
+     "close": null,
+     "gap_pct": -0.8,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|2308|zhu_auto|2026-12-30 14:00:00",
@@ -188786,8 +189121,32 @@
    "target_price": 855.0,
    "rationale": "多頭趨勢｜四線多頭排列（5>10>20>60）｜葛蘭碧⑧正乖離過大（10.1%）｜墓碑線／長上影線、晨星",
    "target_date": "2027-01-01",
-   "status": "OPEN",
-   "grade": null
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "WRONG",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 801（+0.00%）",
+     "開盤跳空 -1.24%",
+     "開盤跌破均價線",
+     "觸及停損價 801"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 795.0,
+     "high": 830.0,
+     "low": 790.0,
+     "last": 801.0,
+     "close": null,
+     "gap_pct": -1.24,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   },
   {
    "id": "kline|2881|zhu_auto|2026-12-30 14:00:00",
@@ -189167,6 +189526,344 @@
    "target_date": "2027-01-01",
    "status": "OPEN",
    "grade": null
+  },
+  {
+   "id": "chairman|1503|sim_committee|2026-12-31 15:19:09",
+   "timestamp": "2026-12-31 15:19:09",
+   "session": "收盤後",
+   "stock_id": "1503",
+   "name": "士電",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 181.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 181.0,
+   "stop_loss": 176.0,
+   "target_price": 198.0,
+   "rationale": "明日開盤若守住 176.0 元與 VWAP 180.83 元則繼續持有；若跌破 176.0 元則按技術人建議執行移動停利防禦。",
+   "target_date": "2027-01-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "WRONG",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 181（+0.00%）",
+     "開盤跳空 -1.41%",
+     "觸及停損價 176"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 175.0,
+     "high": 183.0,
+     "low": 175.0,
+     "last": 181.0,
+     "close": null,
+     "gap_pct": -1.41,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2609|sim_committee|2026-12-31 15:19:09",
+   "timestamp": "2026-12-31 15:19:09",
+   "session": "收盤後",
+   "stock_id": "2609",
+   "name": "陽明",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 62.7,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 62.7,
+   "stop_loss": 61.8,
+   "target_price": 65.9,
+   "rationale": "明日開盤若拉回 59.6–60.8 元區間且 15 分鐘內站回 VWAP 62.43 元，且五檔外盤買盤增強，為預計買進觸發點。",
+   "target_date": "2027-01-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "WRONG",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 62.7（+0.00%）",
+     "觸及停損價 61.8"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 62.0,
+     "high": 62.9,
+     "low": 61.8,
+     "last": 62.7,
+     "close": null,
+     "gap_pct": -0.8,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2603|sim_committee|2026-12-31 15:19:09",
+   "timestamp": "2026-12-31 15:19:09",
+   "session": "收盤後",
+   "stock_id": "2603",
+   "name": "長榮",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 271.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": 258.3,
+   "target_price": 285.0,
+   "rationale": "明日開盤若回檔至 258.0–260.5 元支撐區且五檔外盤比持續小於 0.8、站穩 VWAP 268.1 元方考慮進場。",
+   "target_date": "2027-01-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 271（+0.00%）"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 269.5,
+     "high": 272.0,
+     "low": 262.5,
+     "last": 271.0,
+     "close": null,
+     "gap_pct": 0.0,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2357|sim_committee|2026-12-31 15:19:09",
+   "timestamp": "2026-12-31 15:19:09",
+   "session": "收盤後",
+   "stock_id": "2357",
+   "name": "華碩",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 801.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": 773.6,
+   "target_price": 821.0,
+   "rationale": "接近買進價區間，明日開盤若拉回至 774.0–790.0 元且開盤 15 分鐘站回 VWAP 799.0 元再行觀察入場。",
+   "target_date": "2027-01-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 801（+0.00%）",
+     "開盤跳空 -1.00%"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 792.0,
+     "high": 804.0,
+     "low": 792.0,
+     "last": 801.0,
+     "close": null,
+     "gap_pct": -1.0,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2395|sim_committee|2026-12-31 15:19:09",
+   "timestamp": "2026-12-31 15:19:09",
+   "session": "收盤後",
+   "stock_id": "2395",
+   "name": "研華",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 801.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": null,
+   "stop_loss": 727.0,
+   "target_price": 855.0,
+   "rationale": "月線乖離達 +10.1% 觸及天花板線且日K爆長上影線墓碑線，外資急翻 5 次，明日需等回檔至 727.0 元 MA20 支撐。",
+   "target_date": "2027-01-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 801（+0.00%）",
+     "開盤跳空 -1.24%",
+     "開盤跌破均價線"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 795.0,
+     "high": 830.0,
+     "low": 790.0,
+     "last": 801.0,
+     "close": null,
+     "gap_pct": -1.24,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|4979|sim_committee|2026-12-31 15:19:09",
+   "timestamp": "2026-12-31 15:19:09",
+   "session": "收盤後",
+   "stock_id": "4979",
+   "name": "華星光",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 305.0,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 305.0,
+   "stop_loss": 300.0,
+   "target_price": 350.75,
+   "rationale": "五檔內盤賣壓 5.39 倍過大，美股 NVDA 重挫，明日需觀察能否止跌回升並重回 311.37 元 VWAP 之上。",
+   "target_date": "2027-01-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "DEVIATED",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 305（+0.00%）",
+     "開盤跳空 -1.75%",
+     "開盤跌破均價線"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 309.5,
+     "high": 318.5,
+     "low": 305.0,
+     "last": 305.0,
+     "close": null,
+     "gap_pct": -1.75,
+     "open_below_vwap": true,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|2609|sim_committee|2027-01-01 09:04:15",
+   "timestamp": "2027-01-01 09:04:15",
+   "session": "盤中",
+   "stock_id": "2609",
+   "name": "陽明",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 62.65,
+   "stance": "看多",
+   "action": "買進",
+   "buy_zone": 62.6526,
+   "stop_loss": 61.8,
+   "target_price": 65.9,
+   "rationale": "投信連買11日籌碼極度穩定，且融資退場符合鎖碼邏輯。目前股價位於多頭排列初期，風報比符合要求，且未觸發禁止追高條款（漲幅0.32% < 3%）。",
+   "target_date": "2027-01-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "WRONG",
+    "return_pct": 0.08,
+    "reasons": [
+     "預測後最新 62.7（+0.08%）",
+     "觸及停損價 61.8"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 62.0,
+     "high": 62.9,
+     "low": 61.8,
+     "last": 62.7,
+     "close": null,
+     "gap_pct": -0.8,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
+  },
+  {
+   "id": "chairman|1503|sim_committee|2027-01-01 09:04:15",
+   "timestamp": "2027-01-01 09:04:15",
+   "session": "盤中",
+   "stock_id": "1503",
+   "name": "士電",
+   "member": "chairman",
+   "member_name": "巴董事長",
+   "source": "sim_committee",
+   "price_at_prediction": 181.0,
+   "stance": "觀望",
+   "action": "續抱",
+   "buy_zone": null,
+   "stop_loss": null,
+   "target_price": null,
+   "rationale": "持股未實現獲利+4.13%，昨日長紅吞噬確立支撐。今日雖受大盤影響回檔，但仍守在MA5之上，依據鐵律12上移停損至175元實施移動停利。",
+   "target_date": "2027-01-01",
+   "status": "PROVISIONAL",
+   "grade": {
+    "result": "CORRECT",
+    "return_pct": 0.0,
+    "reasons": [
+     "預測後最新 181（+0.00%）",
+     "開盤跳空 -1.41%"
+    ],
+    "graded_at": "2027-01-01 09:04:15",
+    "actual": {
+     "date": "2027-01-01",
+     "open": 175.0,
+     "high": 183.0,
+     "low": 175.0,
+     "last": 181.0,
+     "close": null,
+     "gap_pct": -1.41,
+     "open_below_vwap": false,
+     "close_at_low": false,
+     "foreign_net": null,
+     "trust_net": null,
+     "inst_unit": null
+    }
+   }
   }
  ],
  "member_stats": {
@@ -189246,5 +189943,5 @@
    }
   }
  },
- "updated_at": "2026-12-31 15:17:22"
+ "updated_at": "2027-01-01 09:04:15"
 }
