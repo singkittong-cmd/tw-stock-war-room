@@ -1,8 +1,96 @@
 {
-  "updated_at": "2027-01-01 12:04:32",
+  "updated_at": "2027-01-01 15:35:47",
   "errors": [],
   "count": 25,
   "news": [
+    {
+      "title": "TSMC’s US investment proves Taiwan not part of China, Lai says",
+      "source": "Taipei Times",
+      "pub_date": "2027-01-01 14:57",
+      "epoch": 1798786672,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JXzJsMHhGNkFyVDF6VUxSZ2U3X2ZfR3FOanFiNW1TV3RqTEVWVkdTSkFtLW9vWjZMeVVaMWhiR0paQmh0R1MzcFVIQmZKb085UHNLcjdDRnFVMVlXaDctQ2JLbUNER0JNdHlPNk9uVzlpbW1BTDI4OHlB?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Our five-step guide to smart investing in 2027",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 14:00",
+      "epoch": 1798783200,
+      "url": "https://uk.finance.yahoo.com/news/five-step-guide-smart-investing-060000352.html?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Memory Wins Despite Halved Stock Prices as Nvidia Falls and Apple Rises",
+      "source": "조선일보",
+      "pub_date": "2027-01-01 13:49",
+      "epoch": 1798782572,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnozLXJVM245NHo4cDdtNTJXR2lBQlF3aGdSUl9adlBuLWZkb0ROUlZyT01tdW4zQ0ZicUhxNG5oSDdSUmsxZzJCWjRnMlNLZ2lfQWxWb1kxT1ZoaEFOWmgxZWdJbHBlNnJpcUFJWTc4dW9DOHdZMktWaDdQZktRZmgxX0IzNGpE?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Should You Forget IonQ and Buy This Other Quantum Computing Stock Instead?",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 13:20",
+      "epoch": 1798780803,
+      "url": "https://www.fool.com/investing/2027/01/01/should-you-forget-ionq-and-buy-this-other-quantum-computing-stock-instead/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative?",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 13:09",
+      "epoch": 1798780140,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/did-ai-demand-export-curbs-050900651.html?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 13:01",
+      "epoch": 1798779661,
+      "url": "https://www.fool.com/investing/2026/12/31/should-you-buy-micron-stock-after-its-longest-losing-streak-since-2015/?.tsrc=rss",
+      "symbols": [
+        "MU"
+      ]
+    },
+    {
+      "title": "Nvidia responds to report that its CEO was allegedly targeted in Chinese spy plot",
+      "source": "ABC7 Los Angeles",
+      "pub_date": "2027-01-01 12:47",
+      "epoch": 1798778849,
+      "url": "https://news.google.com/rss/articles/CBMi9g9BVV95cUxQV1FmT3QwVGEyRzg2WmR4cWtveWJ2VmoyQ1JYVHFxZEw2Z1V2UU1wRjM3ZTdvX3Y4d2JweGNuc0tTQlZUaGF5WHBpaEZiZnZOM3VTWXZaaVBPNTJGcFM3ajRJYjNlLUdPWU95bGVKLVhUMmN2cFZpUl9xRVNUY1B6UW55M0dTTEdSWWhQRjVjRUFqLUFKM1V2LWNIVDNxb1BLMEh5Y1dZSG1haVd4NEJzZzh1YzdjSGF1Z3RMSEV2MTNNbzBRZXp3UUk4ZkdTMG9mVzFYdThnOWRaeHN2RURwa3dVVUxVYVd6RFF4VGpJb2F0YjhXY1NGNldIY01qQ1dxN2hQODlLUlppVXpXQkF1bTR3dGMxVzdzZGFVS1NzQlNNNjVzNnNheWZDZTFxalFrODh2VUNtdDBtWFdndUVsMzFhZE1FanJTa2toSUctQko5dEt5SzFIell6MUFQWkZEM0tuREdoT1dPZVBkNUxqLUxyWWZ2TjV0c2hjdEJ4NmFMYlY2WmJadnJKX2doYk5MalgxSFdZUXV0RHNKem91Qy1vX2liVEZKbG5saW9Va0JWVTZ2aTk5S2UxemRRbV9TTlpleWN1RW9EZkNQaGdpalpiUzBYVHBINzd6VV9WS1p6SkREd0xMQWExQWhFXzFEYTFpQ2FTZlZ2Wkp2MG5fY3ZrVDRjUG8zcFlXMXA4d2NMNm1EWWxFV1U2WFE0VjE5akxpSDhNcGF3M1pHVU4tUFRjc29TSngyNXF2WThFaE1DYkk1T1JQTmZ3NGlrR0FHS0VoRkZDOHBYWFpaaEMwY1ltWC1JUFAwV1BlRjc0djZRUDdidW1qSzNubG1WUGk1MjFFN3ZfWk0ybmlneGJ5bjFNMHJ1dVVYNjgyYTN2UTBUR1FxNGlNQnZmMnNRdm0wTFRTUkFkT2EzN2JGd2hWakdGcUtpYXZBQ2cxYWg3dlY2U2VNYkc3T3pnWjNHQ2hUTUZMR2ZsbE1paFB5alpGVG9NcWp0aS1RTkQwajhFSzc0X05JYlNVSHd0Uk9DQXVTWUxfYnFrWEZqTmJQYmdGWEJvTExRQTc4dFRXMS04Y3hZSnNqd0piaUhDX29mbG1panVuV1o5WUUxT2xmaDBOUE4xUC00VlJMU0t1UFpjeXBlUnNtOUxjMDlPbVNoN0kzYWhwMjZWMnByM2hSUTlkSFNQYUxlcE5wLXpyUmxGazR3cTNBN3Y5Qm9zNHFJdGlOUTlXMXEzSVlLYlFURmJBeVFiWkszZHdwZmREVlhJZWpKLUdJNU8za3NFdDUtY0J1ZnBPRHZOTUJLbUtRRGk0OVZybjZZcnVyS0VQNnNDdWN5MkZMcXNsOHRHWkFNNkFBcm5XdEt3T3puWFZHbUoxNHhndjJZUXZ2cHFnX0JNRVdqR0NxNGlkQWVJcDlDM2ptNUR4alpZN29SV0VtczJiSjBWdkFPcEFkb19xMTNpQmZEV1ZzWEFPdmtlMF92MFNzZFE0OWpfbjJMaGNCcXM0b3RLYnZqRmd2RGo3WmNJUm43bEdqOE8wbjN1bm02aWhQQWFQMk5iVGd3ZmpEakx4SEpGbEFFbjdLSEtlZHBSRXJJbGRGcHNjbTFvS19VcTdIWjNXVWFSUTlLaUpDTFkzellaWV82eE10T2t0UUh3ejNldWxtM1c1eHhlQWp6V3hXU19xM1dKTl95SlVNcmNzeVhOQnF5ZVIwZjM2MEM4b2lvLXI0d3psT2dLTWFOaDQtYXB3UGJDV0ZqTWE1TE5ablY3WXRBa1J4ZmEwWVM5QlRjaHpXUlpYSWEtNEJPd1VRUzRxWWtSM21VTEdHSzIyS0puVTVJWjRKYlVOaktGbjloNEpnR0FTdW04aW12aTJpVlEyX01BSW5JVU5zek84dWJkS21Sc201RXVhZ1o2MExVRmxacnFuMFhUOVMyVXdWMXZvMEpmQW1TdV85ZDFWamsyS0hJMGNCdkQyaHZzWFJaWTFEM0ttVjFjWVg1QWtJYTNUMG9fRndkNHpxS28zNzVzQ2U0dDdkN1hpWUR4UXZFNGlZbk96Q3c4dXQyLUh0SWs2d1JuX001WmZlNDExNGU3VFpkcEo4VGNHS2hkX0RrbzlDVWp3STJ0OW1EOHFTVXF4dlMycWlyMV9wU1F2UjFWalIyN25YSW5uN3hRcjRHNEhyREIxM0lpZ0RlaVpTZERIcWpVUGFSbHpkanpiVl9fWGdiQUR1WHZ3ZlF3cjJfbzh6QlNVTWprSXdMWEVldVpCX2Vka3hMWmVxczg0ZGZwR3ZVN3dhVlBObUFKVWIzN2NQcEVfVVJTWGZRQUhNS3BRTjlfVG4tU3htTVBOcThGS3B3SjVUNG5aSW41d1BfQ0MwNE93bFRZQmUyUVZMZzBuMk1GaE1LaGJvVlhjV0E2RjdtZlZJNHFYM1NqaW4zNXFldHpHYlUwd3VoQmhSUXNUajVzSENjNHptSDM0aWFCTE5lSlNXZnFGbU82V3JBemtXZkZpMkEyQk8wb0t3Q2VoWUFmaDNIS2lueGhCTmxLVnlKM1liQWZhcHh3ajQwVVdmTUEyS2ZEbGw2UmFSVWlPdTBGbGE3VGJkRzNDVXB6RXpUNXNLdnRJQlF2YjJsVkhVcW16WFE2TEw2cW5oM0lMU1NuNmhIUnFOQU12Sm1hb0ljaEN4bzJUcjJ0UEhKM3ZQTGVRYjlONkJhZ1A4X2Z4R3Zn?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone",
+      "source": "Seeking Alpha",
+      "pub_date": "2027-01-01 12:29",
+      "epoch": 1798777740,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOGxDdTV1dmI5QlZDTWVpeFA1QWI1UEdjczZmMXd0cEZGYXZ0VjlfNHJnU2pMdUxsNkdaWWt0UUZVYTBtSzhCT3RGMnFxeHNqSlktdjJka1kzMlhVUXM3eVFfVDl5M0ZIaWFNYWwwdEZJb1plSUk0RlBaZ0g1M2NiMnFqT1EtLUtzdVg0alE3MGZ4ejlzSFFtZjM3cUhaT1FROW1tSFlueUk?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "Singapore says Megaspeed to be charged after Nvidia chips diversion allegations",
+      "source": "AFP.com",
+      "pub_date": "2027-01-01 12:27",
+      "epoch": 1798777651,
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NcFBKN2lvMkVUbFlYNWtJdENsdVRGTWlYMF9NU0kwRG9ZZHQ0eDJ4a1JTWWtlTTRhVGlmYmY0MmFJWEVkUC1iaUxhdw?oc=5",
+      "symbols": []
+    },
+    {
+      "title": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+      "source": "Focus Taiwan",
+      "pub_date": "2027-01-01 12:19",
+      "epoch": 1798777140,
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uZ1NIbkpvYWtmVmN2b3dmRWh5VTRPVDEwQTJPX0xGeU1iMFJOOGlkMUVUQk1XS3pWNkN3SFZLdWJZc3JmdlBmMks4Vlhsa0IwNlNRM0w1UQ?oc=5",
+      "symbols": []
+    },
     {
       "title": "US markets today: Nvidia, Broadcom to Anthropic – Which AI stocks ended 2026 with biggest gains and losses?",
       "source": "Livemint",
@@ -42,14 +130,6 @@
       ]
     },
     {
-      "title": "White House Says OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon and Microsoft Met Dec 31 AI-Safety Auditor Deadline",
-      "source": "AI Weekly",
-      "pub_date": "2027-01-01 09:56",
-      "epoch": 1798768618,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOGVyM3EycFZvaGlfakVYa3hmczMzdlJ2ZU5BRjc3M1FjQkZwcnRmdVlkZkFCTnAwanYzNFJROWdKWkppSWh0aDRKRnFrVnZ2ekpHbWNORkk2ZEZRRWIwYmxWQmZKZnZHbUx4elJsZnJIZjU4Tl92SFZnRTBEdWxMajBweGNFNGF6UWMxYjg4bXpIMlRoWkVJNzBNcjgtUQ?oc=5",
-      "symbols": []
-    },
-    {
       "title": "Why JetBlue Stock Dived by Almost 14% Today",
       "source": "Yahoo Finance",
       "pub_date": "2027-01-01 09:30",
@@ -70,14 +150,6 @@
       ]
     },
     {
-      "title": "Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?",
-      "source": "TechRadar",
-      "pub_date": "2027-01-01 09:12",
-      "epoch": 1798765923,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUG1ZTVZGbWRicUw1QWFBSXZUQ0dXTXV6djFWN0hLNHd5UVdYVm5ST0huX2ZoRXFRYzZqa1hDWkdULW00QUQ2bTQxNHl6VXdVVERNaU9zR2NsbjFFUEg3M1oyQ1NQUnFBbkZYcFM5TkVTTDloSVhuampGU0tNUEdTOUNsc3FuQS11WFc5eFZzYmZic0Jnb0swMl9lT3BoZnRfZjZFa01pcFViYkpjcDFPMllUYlZkUQ?oc=5",
-      "symbols": []
-    },
-    {
       "title": "Intel Stock Is Up About 50% in 2026, and AMD's Has More Than Doubled. My Choice Between Them for 2027 Comes Down to Price.",
       "source": "Yahoo Finance",
       "pub_date": "2027-01-01 08:56",
@@ -93,6 +165,16 @@
       "pub_date": "2027-01-01 08:50",
       "epoch": 1798764602,
       "url": "https://www.fool.com/investing/2026/12/31/biggest-lesson-for-investors-after-month-of-stock-market-volatility/?.tsrc=rss",
+      "symbols": [
+        "NVDA"
+      ]
+    },
+    {
+      "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
+      "source": "Yahoo Finance",
+      "pub_date": "2027-01-01 08:30",
+      "epoch": 1798763403,
+      "url": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027?.tsrc=rss",
       "symbols": [
         "NVDA"
       ]
@@ -116,6 +198,14 @@
       "symbols": [
         "NVDA"
       ]
+    },
+    {
+      "title": "Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm",
+      "source": "Stocktwits",
+      "pub_date": "2027-01-01 07:48",
+      "epoch": 1798760880,
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMHNzYk81bzJnaVNLLW1IVXNmMU92OG5xMkFUSTFTWTYxaHluZi1UclZLMlVuWEZ0WHdxQUg3eUxzVElKeWtScWh0RDFMMlFVN3NDM3pnbTdGcVdhZ29XUWUyaXNha0FyaTdiM1N6bXFsUnVKcm1uVlR2Ni1CMFdRMG5GSF9XR2ZfRlRUaklaVTZmVUs1Y1hxTTJSWEl5ME5Ma1IwTkFnSnpTUWlPTmVNSWV1UmI5QVVQZmhLRW9lQ2hYMWt1WEFaMUJlS1IxNUZTdzMzV2h3MThudTFPaTRhTW5BejV1TlB3LVpIei1WS2ZzaUhJTVBZMVFSSjZFR0JBdC1VYQ?oc=5",
+      "symbols": []
     },
     {
       "title": "Dowagiac data center update: NVIDIA, sound barriers and resident response",
@@ -143,104 +233,6 @@
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
       "symbols": [
         "NVDA"
-      ]
-    },
-    {
-      "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 06:36",
-      "epoch": 1798756588,
-      "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 06:36",
-      "epoch": 1798756562,
-      "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Anthropic's privacy problem just hit Wall Street",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 06:07",
-      "epoch": 1798754849,
-      "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 06:02",
-      "epoch": 1798754578,
-      "url": "https://finance.yahoo.com/video/gop-aide-house-democrats-ai-agenda-will-be-very-aggressive-220258519.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "These Were the Hottest S&P 500 Stocks of 2026",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 05:57",
-      "epoch": 1798754256,
-      "url": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026?.tsrc=rss",
-      "symbols": [
-        "MU"
-      ]
-    },
-    {
-      "title": "Musk: “Dynamic Looping Is Next” for Grok. That’s Good News for SpaceX’s Serving Bill",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 05:50",
-      "epoch": 1798753823,
-      "url": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g&.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Brazos County commissioners get an earful about TSMC plans",
-      "source": "Bryan College Station Eagle",
-      "pub_date": "2027-01-01 05:47",
-      "epoch": 1798753620,
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnVUcDNKRzBDMXdQTlg0ZzZEVW9pTmNEYmJxcENiNnpzWmNYMGlnMnYxZ1EzUTByUVBnbmhULVg4SXZpeEpVelVGMm94U1B6enotYmpCSW9IdGZwMXlJOGNHUjMtU1UtMy16bUE1cXMwdmJPNXd3UVZpX0VnZl9OQ05oWW5NMnZWV25Tc2RNTkJYMDE5LVlOTl91ZW4yU25ad0Zr?oc=5",
-      "symbols": []
-    },
-    {
-      "title": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 05:45",
-      "epoch": 1798753503,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 05:38",
-      "epoch": 1798753094,
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html?.tsrc=rss",
-      "symbols": [
-        "NVDA"
-      ]
-    },
-    {
-      "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans “at Building Businesses” Before Zuckerberg Testifies",
-      "source": "Yahoo Finance",
-      "pub_date": "2027-01-01 05:20",
-      "epoch": 1798752027,
-      "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4&.tsrc=rss",
-      "symbols": [
-        "AMD"
       ]
     }
   ]

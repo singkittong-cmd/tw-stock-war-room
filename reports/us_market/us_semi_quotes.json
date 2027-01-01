@@ -1,7 +1,7 @@
 {
   "mode": "morning_close",
-  "fetched_at": "2027-01-01 12:04:31",
-  "tw_trading_date": "2027-01-01",
+  "fetched_at": "2027-01-01 15:35:47",
+  "tw_trading_date": "2027-01-04",
   "tsm_adr": {
     "tsm_price_usd": 339.09,
     "usd_twd": 33.114,
@@ -231,7 +231,7 @@
       "prev_close": 393.69000244140625,
       "change_pct": -1.74,
       "day_high": 391.845,
-      "day_low": 385.25,
+      "day_low": 385.26,
       "volume": 14133989,
       "volume_ratio": 0.44,
       "post_market_price": 387.0726,
